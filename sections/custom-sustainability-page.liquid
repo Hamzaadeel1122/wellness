@@ -1,0 +1,229 @@
+{{ 'page-sustainability.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'page-sustainability.js' | asset_url }}" defer="defer"></script>
+{% style  %}
+  {% if page.url == '/pages/sustainability' %}
+    .sticky-top
+    {
+        position: relative !important;
+    }
+    .sustainability-page-container p{
+        font-weight: normal !important;
+    }
+  {% endif %}
+{% endstyle %}
+
+    <div class="sustainability-page-container">
+    <div class="container">
+      <div class="sidebar">
+        <h2>Table of contents</h2>
+        <ul>
+          <li class="tab active" href="#tab1">1. Ethical Formulations</li>
+          <li class="tab" href="#tab2">2. Accreditation & Recognition</li>
+          <li class="tab" href="#tab3">3. B Corp Certification</li>
+          <li class="tab" href="#tab4">4. EWG Rated</li>
+          <li class="tab" href="#tab5">5. Leaping Bunny Certification</li>
+          <li class="tab" href="#tab6">6. The Non-Toxic Project</li>
+          <li class="tab" href="#tab7">7. Packaging Ethos</li>
+          <li class="tab" href="#tab8">8. Climate Action</li>
+          <li class="tab" href="#tab9">9. Social Impact</li>
+        </ul>
+      </div>
+      <div class="content">
+        <div id="tab1" class="tab-content active">
+          <h1>{{ section.settings.add_formulations_heading }}</h1>
+          <p>
+            {{ section.settings.addformulations_text }}
+          </p>
+          <img
+            src="{{ section.settings.formulations_image | img_url:'master' }}"
+            widths="200,400,800,1200"
+            loading="lazy"
+            alt="Green Leaves in Hand"
+          >
+
+          <p>{{ section.settings.addformulations_text_2 }}</p>
+        </div>
+
+        <div id="tab2" class="tab-content">
+          <h1>{{ section.settings.add_accreditation_heading }}</h1>
+          <p>{{ section.settings.add_accreditation_text }}</p>
+        </div>
+        <div id="tab3" class="tab-content">
+          <h1>{{ section.settings.add_certification_heading }}</h1>
+          <p>{{ section.settings.add_certification_text }}</p>
+        </div>
+        <div id="tab4" class="tab-content">
+          <h1>{{ section.settings.add_rated_heading }}</h1>
+          <p>{{ section.settings.add_rated_text }}</p>
+        </div>
+        <div id="tab5" class="tab-content">
+          <h1>{{ section.settings.add_bunny_heading }}</h1>
+          <p>{{ section.settings.add_bunny_text }}</p>
+        </div>
+        <div id="tab6" class="tab-content">
+          <h1>{{ section.settings['add_non-toxic_heading'] }}</h1>
+          <p>{{ section.settings['addnon-toxic_text'] }}</p>
+        </div>
+        <div id="tab7" class="tab-content">
+          <img
+            src="{{ section.settings.packaging_image | img_url: '800x' }}"
+            srcset="
+              {{ section.settings.packaging_image | img_url: '200x' }} 200w,
+              {{ section.settings.packaging_image | img_url: '400x' }} 400w,
+              {{ section.settings.packaging_image | img_url: '800x' }} 800w,
+              {{ section.settings.packaging_image  | img_url: '1200x' }} 1200w
+            "
+            sizes="(max-width: 600px) 200px, (max-width: 900px) 400px, (max-width: 1200px) 800px, 1200px"
+            loading="lazy"
+            alt="Green Leaves in Hand"
+          >
+          <h1>{{ section.settings.add_packaging_heading }}</h1>
+          <p>{{ section.settings.add_packaging_text }}</p>
+        </div>
+        <div id="tab8" class="tab-content">
+          <h1>{{ section.settings.add_action_heading }}</h1>
+          <p>{{ section.settings.add_action_text }}</p>
+          <img
+            src="{{ section.settings.action_image | img_url: '800x' }}"
+            srcset="
+              {{ section.settings.action_image | img_url: '200x' }} 200w,
+              {{ section.settings.action_image | img_url: '400x' }} 400w,
+              {{ section.settings.action_image | img_url: '800x' }} 800w,
+              {{ section.settings.action_image | img_url: '1200x' }} 1200w
+            "
+            sizes="(max-width: 600px) 200px, (max-width: 900px) 400px, (max-width: 1200px) 800px, 1200px"
+            loading="lazy"
+            alt="Green Leaves in Hand"
+          >
+        </div>
+        <div id="tab9" class="tab-content">
+          <h1>{{ section.settings.add_impact_heading }}</h1>
+          <p>{{ section.settings.add_impact_text }}</p>
+        </div>
+      </div>
+    </div>
+    </div>
+{% schema %}
+{
+  "name": "sustainability-page",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "richtext",
+      "label": "Add Ethical Formulations Text",
+      "id": "addformulations_text"
+    },
+    {
+      "type": "image_picker",
+      "label": "Formulations Image",
+      "id": "formulations_image"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Ethical Formulations Heading",
+      "id": "add_formulations_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Ethical Formulations Lower Text",
+      "id": "addformulations_text_2"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Accreditation & Recognition Text",
+      "id": "add_accreditation_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Accreditation & Recognition Heading",
+      "id": "add_accreditation_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add B Corp Certification Text",
+      "id": "add_certification_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add B Corp Certification Heading",
+      "id": "add_certification_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add EWG Rated Text",
+      "id": "add_rated_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add EWG Rated Heading",
+      "id": "add_rated_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Leaping Bunny Certification Text",
+      "id": "add_bunny_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Leaping Bunny Certification Heading",
+      "id": "add_bunny_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add The Non-Toxic Project Text",
+      "id": "addnon-toxic_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add The Non-Toxic Project Heading",
+      "id": "add_non-toxic_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Packaging ethos Text",
+      "id": "add_packaging_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Packaging ethos Heading",
+      "id": "add_packaging_heading"
+    },
+    {
+      "type": "image_picker",
+      "label": "Packaging Image",
+      "id": "packaging_image"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Climate action Text",
+      "id": "add_action_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Climate action Heading",
+      "id": "add_action_heading"
+    },
+    {
+      "type": "image_picker",
+      "label": "Action Image",
+      "id": "action_image"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Social impact Text",
+      "id": "add_impact_text"
+    },
+    {
+      "type": "richtext",
+      "label": "Add Social impact Heading",
+      "id": "add_impact_heading"
+    }
+  ],
+  "blocks": [],
+  "presets": [
+    {
+      "name": "Custom Sustainbility Page"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,27 @@
+.recommended-products .product-list {
+  display: flex;
+  gap: 1rem;
+}
+
+.recommended-products .product-item {
+  flex: 0 0 auto;
+  min-width: 200px; /* Minimum card width */
+  max-width: 100%;
+}
+
+@media (max-width: 576px) {
+  .recommended-products .product-item {
+    min-width: 160px; /* Slightly smaller on mobile */
+  }
+}
+
+.recommended-products .splide__slide {
+  height: auto;
+}
+
+/* Ensure images maintain aspect ratio */
+.recommended-products .product-item img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+} 

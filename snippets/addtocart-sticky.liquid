@@ -1,0 +1,149 @@
+{% if template contains 'product'%}
+<script src="{{ 'cart.js' | asset_url }}" async></script>
+{% assign subscription_product = product.metafields.subscriptions %}
+{% assign subscription_id = subscription_product.subscription_id %}
+{% assign variant_map = subscription_product.original_to_hidden_variant_map | default: false %}
+{% if variant_map %}
+  {% capture variant_to_duplicate %}{% for variant in variant_map %}{% if variant[1]['discount_variant_id'] %}{{ variant[1]['discount_variant_id'] }}{% endif %}{% endfor %}{% endcapture %}
+  {% capture variant_to_price %}{% for variant in product.variants %}{{ variant.price }}{% endfor %}{% endcapture %}
+  {% capture duplicate_to_price %}{% for variant in variant_map %}{% if variant[1]['discount_variant_id'] %}{{ variant[1]['discount_variant_price'] | replace: ".", "" }}{% endif %}{% endfor %}{% endcapture %}
+{% endif %}
+<div id="addtocart-sticky">
+  <div class="addtocart_sticky_wrap page-width">
+    <div class="sticky_item_info">
+      <div class="sticky_item_img">
+        <img 
+          src="{{ product.featured_image | img_url: 'small' }}" 
+          loading="lazy"
+          alt="{{ product.featured_image.alt | default: product.title | escape }}"
+        >
+      </div>
+      <div class="sticky_item_titles">
+        <h3>{{ product.title }}</h3>
+        <h5>{{ product.metafields.descriptors.subtitle }}</h5>
+      </div>
+    </div>
+    <form method="post" action="/cart/add" accept-charset="UTF-8" class="addToCart_form shopify-product-form" enctype="multipart/form-data" onsubmit="onSubmitAtcForm(this, event)">
+    <input type="hidden" name="price" value="{{ product.first_available_variant.price }}">
+    <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+    <input min="1" type="number" id="quantity" name="quantity" value="1">
+    <input type="hidden" name="quantity" value="1">
+    <button
+        class="btn-atc btn btn-md btn-primary w-100" 
+        type="submit"
+        name="add"
+        data-text-add-to-cart="Add To Cart">
+        Add To Cart
+    </button>
+</form>
+  </div>
+</div>
+<style>
+  #addtocart-sticky {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    z-index: 9;
+    background: #fff;
+    padding-top: 5.5px;
+    padding-bottom: 6px;
+    border-top: 1px solid #e2e2e2;
+    transition: 0.25s all ease-in-out;
+  }
+  .addtocart_sticky_wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .addtocart_sticky_wrap form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 13%;
+  }
+  #addtocart-sticky button {
+    font-size: 1em;
+    line-height: 1.72em;
+    height: auto;
+    vertical-align: middle;
+    padding: 12px 24px 12px !important;
+    background-color:#df6459;
+    color: #ffffff;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 0;
+  }
+  #addtocart-sticky input {
+    display: none;
+  }
+  #addtocart-sticky button {
+    padding: 0 25px;
+    font-weight: 700;
+  }
+  #addtocart-sticky span {
+    font-weight: 700;
+    display: inline;
+    padding-right: 30px;
+  }
+  .sticky_item_info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 15%;
+  }
+
+  .sticky_item_info h1 {
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 5px 0;
+  }
+
+  .sticky_item_info h5 {
+    font-weight: 400;
+    font-size: 14px;
+    margin: 0;
+  }
+
+  .sticky_item_img {
+    padding-right: 20px;
+  }
+
+  @media only screen and (max-width: 1024px) {
+    .addtocart_sticky_wrap form {
+      margin-bottom: 6px;
+    }
+    .sticky_item_info {
+      margin-bottom: 6px;
+    }
+  }
+  @media only screen and (max-width: 767px) {
+    #addtocart-sticky {
+      display: none !important;
+    }
+  }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var addToCartStickyWrap = document.querySelector('.addtocart_sticky_wrap');
+    var navTabs = document.querySelector('.prod_benefit');
+
+    function handleScroll() {
+      var scrollY = window.scrollY || window.pageYOffset;
+      if (navTabs && scrollY >= navTabs.offsetTop ) {
+        addToCartStickyWrap.style.display = 'flex';
+      } else {
+        addToCartStickyWrap.style.display = 'none';
+      }
+    }
+    handleScroll();
+    window.addEventListener('scroll', handleScroll);
+  });
+</script>
+{% endif %}
+
+
+

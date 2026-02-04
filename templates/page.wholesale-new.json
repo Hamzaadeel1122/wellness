@@ -1,0 +1,837 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "parallax_image_DPiijn": {
+      "type": "parallax-image",
+      "custom_css": [
+        "h1 {color: #008383;}",
+        "p {color: #000000;}",
+        "h1 {font-weight: bold;}"
+      ],
+      "settings": {
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "img_mobile": "shopify://shop_images/Untitled_Instagram_Post_45.png",
+        "img_mobile_opacity": 1,
+        "img_mobile_blur": 0,
+        "img_mobile_orientation": "down",
+        "img_mobile_scale": 100,
+        "img_mobile_min_height": "500",
+        "img_desktop": "shopify://shop_images/Untitled_design_-_2025-05-28T201928.303.webp",
+        "img_desktop_opacity": 1,
+        "img_desktop_blur": 0,
+        "img_desktop_orientation": "down",
+        "img_desktop_scale": 100,
+        "img_desktop_min_height": "500",
+        "max_width": "1080",
+        "subtitle": "",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "title": "WHOLESALE INQUIRIES",
+        "seo_heading": "h1",
+        "title_font_size_mobile": 8,
+        "title_font_size_desktop": 10,
+        "description": "<p>Born from a commitment to protect families from toxins in personal care, Wellnesse now serves more than a million households worldwide with safe, effective, responsibly sourced products. We’re excited to partner with like-minded businesses to help share Wellnesse with your community.</p>",
+        "description_font_size_mobile": 1,
+        "description_font_size_desktop": 1,
+        "btn_text": "APPLY NOW",
+        "btn_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ2NvT2tj_krHF97mcsOtluStZQw9EeKT7RM98ZpgRO3WSog/viewform?usp=sf_link",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "richtext_zQXpGd": {
+      "type": "richtext",
+      "custom_css": [
+        "h2 {color: #008383;}",
+        "h2 {font-weight: bold;}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Our Mission",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Infused with everything you need, and nothing you don’t.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 9,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_Rn7Vq7": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/Untitled_Instagram_Post_45_1.png",
+        "img_mobile_width": "900",
+        "img_mobile_height": "1200",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/Wholesale_Page_Updates_1.png",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "custom_image_with_text_gQ4VXy": {
+      "type": "custom-image-with-text",
+      "blocks": {
+        "heading_JxzjhQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Becoming a Wellnesse Wholesale Partner Is Simple",
+            "heading_size": "h1"
+          }
+        },
+        "text_PW8emj": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Whether you’re a dental practice, health store, or wellness boutique, getting access to our discounted, non-toxic essentials is easy:</p><ol><li>Fill out our quick wholesale application</li><li>If we feel like it's a good fit for both parties, we will reach out!</li><li>Once approved, you can start placing discounted orders right away</li><li>Stock your shelves with products your customers will love, made with safe, sustainable ingredients</li></ol>",
+            "text_style": "body"
+          }
+        },
+        "button_Hh9XbU": {
+          "type": "button",
+          "settings": {
+            "button_label": "APPLY NOW",
+            "button_link": "https://docs.google.com/forms/d/e/1FAIpQLSfJ2NvT2tj_krHF97mcsOtluStZQw9EeKT7RM98ZpgRO3WSog/viewform?usp=sf_link",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_JxzjhQ",
+        "text_PW8emj",
+        "button_Hh9XbU"
+      ],
+      "custom_css": [
+        ".btn {background-color: #fa6378;}",
+        "h2 {font-weight: bold;}",
+        "h2 {color: #008383;}"
+      ],
+      "settings": {
+        "custom_bg_color": true,
+        "add-custom-text-color": false,
+        "custom-text-color": "",
+        "custom-link-color": "",
+        "padding_top_mob": false,
+        "enlarge_heading": true,
+        "paragraph_spacing": true,
+        "full_width_sec": true,
+        "remove_left_margin": true,
+        "remove_right_margin": true,
+        "remove_top_margin": true,
+        "bg_color": "#ffffff",
+        "zero_spacing": true,
+        "logo": false,
+        "enlarge_text": false,
+        "image": "shopify://shop_images/Shopify_Product_Page-8_1.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "left",
+        "section_css": ""
+      }
+    },
+    "single_product_EKGphx": {
+      "type": "single-product",
+      "blocks": {
+        "title_GX3qpc": {
+          "type": "title",
+          "settings": {
+            "title_font_size_mobile": 7,
+            "title_font_size_desktop": 9,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "price_wTgeAt": {
+          "type": "price",
+          "settings": {
+            "font_size_mobile": 4,
+            "font_size_desktop": 4,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "description_Vh8tmH": {
+          "type": "description",
+          "settings": {
+            "title": "Details",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "variant_selector_pk8cFW": {
+          "type": "variant_selector",
+          "settings": {
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "buy_buttons_Ypf4i8": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_qty_field": true,
+            "qty_field_position": "inline",
+            "show_buy_btn": true,
+            "show_dynamic_buttons": false,
+            "atc_btn_show_price": true,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "text_racwtW": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "title_text_transform": "text-capitalize",
+            "description": "<p>Add an optional description for this block</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_text_transform": "",
+            "mt": 3,
+            "mb": 3
+          }
+        }
+      },
+      "block_order": [
+        "title_GX3qpc",
+        "price_wTgeAt",
+        "description_Vh8tmH",
+        "variant_selector_pk8cFW",
+        "buy_buttons_Ypf4i8",
+        "text_racwtW"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "ecomify-mug",
+        "collection": "",
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "max_width": "",
+        "text_align": "text-start",
+        "hide_thumbnails": false,
+        "gallery_img_orientation": "square",
+        "gallery_img_thumbnail": "img-thumbnail",
+        "gallery_mobile_full_width": true,
+        "gallery_show_thumbnails_mobile": true,
+        "btn_text": "Learn more",
+        "btn_color": "btn-outline-primary",
+        "btn_size": "btn-md",
+        "pt": 11,
+        "pb": 12,
+        "mt": 0,
+        "mb": 0,
+        "remove-top-mobile-padding": false,
+        "skio-selected-purchase-background": "",
+        "skio-selected-radio-btn-color": "",
+        "skio-save-benefit-text-one": "",
+        "skio-save-benefit-text-two": "",
+        "skio-save-benefit-text-three": ""
+      }
+    },
+    "cards_with_image_cgAPqf": {
+      "type": "cards-with-image",
+      "blocks": {
+        "item_k8zRgY": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-center",
+            "shadow": "shadow-none",
+            "card_bg_color": "rgba(0,0,0,0)",
+            "border_color": "",
+            "border_width": 0,
+            "img": "shopify://shop_images/ewg_verified_mark_720-300x287.png",
+            "img_orientation": "landscape",
+            "enable_crop": true,
+            "img_crop": "center",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "EWG CERTIFIED",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "title_color": "#78dad2",
+            "description": "<p>Ensures ingredients are environmentally friendly and highly rated for consumer safety.</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 1,
+            "description_color": "#000000",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "enable_title_style": true,
+            "title_weight": 600,
+            "enable_desc_style": false,
+            "desc_weight": 400,
+            "add-custom-size-image": true,
+            "custom-width": 130,
+            "custom-height": 120
+          }
+        },
+        "item_wAGadM": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-center",
+            "shadow": "shadow-none",
+            "card_bg_color": "rgba(0,0,0,0)",
+            "border_color": "",
+            "border_width": 0,
+            "img": "shopify://shop_images/2018-B-Corp-Logo-Black-L.png_copy.png",
+            "img_orientation": "potrait",
+            "enable_crop": true,
+            "img_crop": "center",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "CERTIFIED B CORP",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "title_color": "#78dad2",
+            "description": "<p>This indicates that we meet the highest standards of social and environmental performance.</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 1,
+            "description_color": "#000000",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "enable_title_style": true,
+            "title_weight": 600,
+            "enable_desc_style": false,
+            "desc_weight": 400,
+            "add-custom-size-image": true,
+            "custom-width": 110,
+            "custom-height": 130
+          }
+        },
+        "item_39kgme": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-center",
+            "shadow": "shadow-none",
+            "card_bg_color": "rgba(0,0,0,0)",
+            "border_color": "",
+            "border_width": 0,
+            "img": "shopify://shop_images/Leaping_Bunny_Logo.png",
+            "img_orientation": "landscape",
+            "enable_crop": true,
+            "img_crop": "center",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "LEAPING BUNNY CERTIFIED",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "title_color": "#78dad2",
+            "description": "<p>Our products are truly cruelty-free. No animal testing on any of our individual ingredients OR finished products.</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 1,
+            "description_color": "#000000",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "enable_title_style": true,
+            "title_weight": 600,
+            "enable_desc_style": false,
+            "desc_weight": 400,
+            "add-custom-size-image": true,
+            "custom-width": 110,
+            "custom-height": 100
+          }
+        },
+        "item_kmVcRt": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-center",
+            "shadow": "shadow-none",
+            "card_bg_color": "rgba(0,0,0,0)",
+            "border_color": "",
+            "border_width": 0,
+            "img": "shopify://shop_images/non-toxic-project-366.jpg",
+            "img_orientation": "landscape",
+            "enable_crop": true,
+            "img_crop": "center",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "NON-TOXIC PROJECT",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "title_color": "#78dad2",
+            "description": "<p>We focus on making non-toxic, eco-friendly oral care products that promote health and sustainability.</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 1,
+            "description_color": "#000000",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "enable_title_style": true,
+            "title_weight": 600,
+            "enable_desc_style": false,
+            "desc_weight": 400,
+            "add-custom-size-image": true,
+            "custom-width": 100,
+            "custom-height": 130
+          }
+        }
+      },
+      "block_order": [
+        "item_k8zRgY",
+        "item_wAGadM",
+        "item_39kgme",
+        "item_kmVcRt"
+      ],
+      "custom_css": [],
+      "name": "Cards With Image",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_image_desktop": "shopify://shop_images/Wellnesse_Collections_Cover_Photos_93539e6b-93e5-4529-818c-fadaefaf04e1.jpg",
+        "bg_image_mobile": "shopify://shop_images/Wellnesse_Collections_Cover_Photos_93539e6b-93e5-4529-818c-fadaefaf04e1.jpg",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Our Certifications",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 7,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "breakpoint_xs_scroll": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 1,
+        "breakpoint_md": 4,
+        "breakpoint_lg": 4,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "pt": 13,
+        "pb": 13,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true,
+        "enable_overlay": true,
+        "overlay_color": "#ffffff",
+        "overlay_opacity": 0.9,
+        "overlay_blur": 5,
+        "enable_title_style": true,
+        "title_color": "#2e767e",
+        "title_weight": 600
+      }
+    },
+    "testimonials_PVPhHe": {
+      "type": "testimonials",
+      "blocks": {
+        "item_RgBCfm": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "border-secondary",
+            "border_width": 1,
+            "img": "shopify://shop_images/3_16eca7fc-5a3b-42d8-ab50-695c29b9d649.png",
+            "img_width": "100",
+            "img_height": "100",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "show_stars": false,
+            "star_color": "#ffb81c",
+            "description": "<p><strong>DR. GRIFFIN COLE</strong>,<strong> </strong>DDS NMD IBDM MIAOMT</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_XThkF4": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "border-secondary",
+            "border_width": 1,
+            "img": "shopify://shop_images/2_e02918f7-5f51-49da-a143-841a4a5dee55.png",
+            "img_width": "100",
+            "img_height": "100",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": false,
+            "star_color": "#ffb81c",
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_RgBCfm",
+        "item_XThkF4"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Testimonials",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Add on optional description to this section</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": true,
+        "btn_text": "Read all reviews",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_rkELi6": {
+      "type": "richtext",
+      "custom_css": [
+        "h2 {color: #008383;}",
+        "h2 {font-weight: bold;}"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Rooted in Science. Backed by Professionals.",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Our products come highly recommended by those who know best. This professional endorsement is not only a mark of quality but also a testament to the trust and reliability our brand offers.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_list_XfBYJM": {
+      "type": "image-list",
+      "blocks": {
+        "item_EaCTXH": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/3_16eca7fc-5a3b-42d8-ab50-695c29b9d649.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Griffin Cole",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DDS, NMD Lead Advisor</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_RqjP8y": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/2_e02918f7-5f51-49da-a143-841a4a5dee55.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Eric Roman",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DDS</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_aMcAze": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/5_14e2ee96-11d3-46fe-ad1a-6f6b333e42d0.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Meghna Dassani",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DMD</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_pcd6GT": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/4_256b7666-c89e-4ef7-ab9b-c6ea8cc33066.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Anthony Trovato",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>PhD, MSACN, MNM, BSNu, BHS</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        }
+      },
+      "block_order": [
+        "item_EaCTXH",
+        "item_RqjP8y",
+        "item_aMcAze",
+        "item_pcd6GT"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 5,
+        "description": "",
+        "description_font_size_mobile": 1,
+        "description_font_size_desktop": 2,
+        "animation": "animate__fadeInRight",
+        "animation_speed": "animate__fast",
+        "breakpoint_xs": 3,
+        "breakpoint_sm": 3,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 5,
+        "breakpoint_xl": 5,
+        "breakpoint_xxl": 5,
+        "gap_xs": 4,
+        "gap_sm": 6,
+        "gap_lg": 8,
+        "pt": 6,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "link_behavior": "button"
+      }
+    },
+    "richtext_with_image_WFVPPG": {
+      "type": "richtext-with-image",
+      "settings": {
+        "bg_color": "",
+        "bg_color_hex": "",
+        "container": "container-fluid",
+        "main_title": "",
+        "main_title_color": "#000000",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_color": "#000000",
+        "title_font_size_desktop": 6,
+        "description": "<p>Learn more about our experts who help guide our product development</p><p><a href=\"/pages/dental-advisory-board\" title=\"Dental Advisory Board\"><strong>DENTAL ADVISORY BOARD</strong></a></p>",
+        "description_color": "#000000",
+        "left_align_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "shopify://pages/dental-advisory-board",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "pt": 6,
+        "pb": 1,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_gNWCGM": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/Wholesale_Page_Wave.png",
+        "img_mobile_width": "1080",
+        "img_mobile_height": "600",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/Wholesale_Page_Wave.png",
+        "img_desktop_width": "1800",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_with_buttons_awqNbY": {
+      "type": "richtext-with-buttons",
+      "blocks": {
+        "button_Uc77gF": {
+          "type": "button",
+          "settings": {
+            "btn_text": "APPLY NOW",
+            "btn_url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ2NvT2tj_krHF97mcsOtluStZQw9EeKT7RM98ZpgRO3WSog/viewform?usp=sf_link",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "button_Uc77gF"
+      ],
+      "custom_css": [
+        ".btn {background-color: #fa6378;}",
+        "h2 {color: #008383;}",
+        "h2 {font-weight: bold;}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-dark",
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Thank you for your interest in our products!",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 6,
+        "description": "<p>For next steps, please fill out the below form and our team will be in touch with you shortly.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "list_pretext": "",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "access_guests": true,
+        "access_members": true,
+        "pt": 12,
+        "pb": 13,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "parallax_image_DPiijn",
+    "richtext_zQXpGd",
+    "image_Rn7Vq7",
+    "custom_image_with_text_gQ4VXy",
+    "single_product_EKGphx",
+    "cards_with_image_cgAPqf",
+    "testimonials_PVPhHe",
+    "richtext_rkELi6",
+    "image_list_XfBYJM",
+    "richtext_with_image_WFVPPG",
+    "image_gNWCGM",
+    "richtext_with_buttons_awqNbY"
+  ]
+}

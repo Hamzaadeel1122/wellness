@@ -1,0 +1,1055 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "richtext_Nk9iX8": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "The Dental Advisory Board",
+        "seo_heading": "h1",
+        "title_font_size_mobile": 8,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 8,
+        "pb": 2,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_cimUhP": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/Untitled_design_-_2025-07-22T180002.960.png",
+        "img_mobile_width": "1080",
+        "img_mobile_height": "600",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/Untitled_design_-_2025-07-22T175614.706.png",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 0,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_tjyqCQ": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Meet Our Board",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 8,
+        "description": "<p>Our Dental Advisory Board is an integral part of why Wellnesse stands out in the oral care market. The feedback and input from our Dental experts ensure that you receive the highest quality products, backed by the trust and knowledge of top dental professionals. When you choose Wellnesse, you’re not just choosing an oral care product—you’re choosing a product that has been crafted with care, precision, and the highest professional standards. </p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_AApjiF": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_QyJKEB": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/griffincole_pic_fullsize.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/griffincole_pic_fullsize_93f1f73c-9eb2-4cbc-80c3-e855f0910b82.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_x6zRUF": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "Dental Advisory Board Lead",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Dental Advisory Board Lead, Griffin Cole, DDS NMD IBDM MIAOMT",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 6,
+            "description": "<p>Dr. Cole received his DDS from the University of Texas Health Science Center in San Antonio in 1993 and practiced biological dentistry for 28 years in Austin, TX. He became ozone certified in 2006 and received both his Board Certification in Naturopathic Medicine and his degree in Integrative Biological Dental Medicine in 2010 from the School of Integrative Biological Dental Medicine (ACIMD).<br/><br/>Dr. Cole received his Mastership in the International Academy of Oral Medicine and Toxicology in 2013 and drafted the Academy’s Fluoridation Brochure and the official Scientific Review on Ozone use in root canal therapy. He is a past President of the IAOMT and serves on the Board of<br/>Directors, the Mentor Committee, the Fluoride Committee, the Conference Committee (as Chairman) and is the Fundamentals Course Director.<br/><br/>He has been featured on numerous radio and television programs including World News Tonight with Diane Sawyer. He has been published in numerous national peer reviewed publications for his restorative and cosmetic dentistry and in 2013 became the first dentist to be published in a peer reviewed journal for his case study treatment of Bisphosphonate-Related Osteonecrosis of the Jaw utilizing ozone therapy for successful treatment of this disease. He was recently published in Public Health Challenges for his co-authored study on the true costs related to water fluoridation. Dr. Cole is considered one of the current fluoride experts in the country and has lectured and testified before numerous US councils and legislatures. He lectures to health professionals on practice management and biological dentistry and is the Co-founder and President of the Center for Advanced Dental Disciplines.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_QyJKEB",
+        "text_x6zRUF"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_39wfdE": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_frYJEp": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Eric_2022_Headshot_Full_Upper_Body_with_Jacket.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Eric_2022_Headshot_Full_Upper_Body_with_Jacket_df2d44b1-ba32-48c5-84ab-e530daf037d4.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_VtbMbt": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Dr. Eric Roman, DDS",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 6,
+            "description": "<p>Dr. Eric J. Roman has served the dental industry as both a clinician and an executive leader.  After obtaining his Doctorate of Dental Surgery from the University of North Carolina at Chapel Hill, Dr. Roman pursued an Advanced Education in General Dentistry and later achieved the coveted Fellowship status from the Academy of General Dentistry. This designation is earned by less than 2% of practicing dentists over a career, and Dr. Roman achieved it in the minimum number of years possible. Upon entering practice, he immediately began training dentists and growing his multi-location dental group.   </p><p>Clinically, his principles of care focused on how dental providers can be the best partners to their patients, respecting the consumer’s wishes in the healthcare journey. Since exiting practice and executive leadership in 2019, Dr. Roman has focused on coaching and thought-leadership.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_frYJEp",
+        "text_VtbMbt"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_9ip7Ed": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_8aTf4W": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Me.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Me_1323e043-ad2f-49af-b34c-af0c85aa37c9.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_HitCyP": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Dr. Meghna Dassani, DMD",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 6,
+            "description": "<p>Dr. Dassani received her initial training from the University of Mumbai, India, where she graduated in 1996 with a Bachelor of Dental Surgery (BDS). She established and operated her own practice in Mumbai, India, for six years before moving to the United States, where she earned her DMD at Boston University Goldman School of Dental Medicine. Dr. Dassani relocated to Houston and practiced dentistry as an associate before she opened Dassani Dentistry in 2011.</p><p>Dr. Dassani’s commitment to continuing education has expanded her catalog of dental procedures, including placement and restoration of dental implants, aesthetic dentistry, treatment of TMJ/TMD dysfunction, and – most notably – sleep apnea treatment for adults and children.</p><p>Her professional organizations include:</p><ul><li>Fellow and Member, International Congress of Implantologists</li><li>Associate Fellow, World Clinical Laser Institute</li><li>International Academy of Biological Dentistry and Medicine</li><li>International Academy of Oral Medicine and Toxicology</li><li>American Academy of Dental Sleep Medicine</li><li>American Academy of Physiological Medicine and Dentistry</li><li>American Academy of Sleep Medicine</li><li>American Dental Association</li><li>Academy of General Dentistry</li><li>Texas Dental Association</li><li>Greater Houston Dental Society</li><li>2023 Forbes Business Council</li></ul>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_8aTf4W",
+        "text_HitCyP"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_R8fpbP": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_JnDeWG": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/d47d7d7f-0dc8-44bf-b5bf-531df45ee609.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/d47d7d7f-0dc8-44bf-b5bf-531df45ee609.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_38Ykqm": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Dr. Anthony Trovato, PhD, MSACN, MNM",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 6,
+            "description": "<p>Dr. Trovato is a 2009 graduate of La Salle University in Philadelphia, Pennsylvania, with a Bachelor of Science in Nutrition with a Pre-Bio concentration. Anthony was awarded Outstanding Nutrition Program Graduate. Between his undergraduate and graduate studies, Anthony earned a license in Massage Therapy from Cortiva in King of Prussia, Pennsylvania, in 2010. He obtained a Master of Science in Clinical Nutrition through the New York Chiropractic College in 2012.  In 2016, he completed his second Bachelors degree in Health Sciences from Quantum University and went on to earn a Masters in Natural Medicine in 2017 from the same university.  Three years and a 130-page dissertation later, Anthony earned a Doctorate and PhD in Natural Medicine in 2020.  The dissertation was written on oral health, specifically how to prevent and reverse decay.</p><p>He has been the on-site nutritionist and biologic dental assistant at Meetinghouse Dental Care since 2003. He travels almost monthly with Dr. Louis Trovato, attending continuing education seminars all over the U.S. on alternative medicine, full-body wellness, biologic dentistry, and advanced nutrition.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_JnDeWG",
+        "text_38Ykqm"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_37xQ6n": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_AzMPF6": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/2020.05.22.McCann-20_copy.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/2020.05.22.McCann-20_copy.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_PaTgKN": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Dr. Katie Lee, DDS",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 6,
+            "description": "<p>Dr. Katie Lee is a leading expert in oral-systemic health care, dedicated to bridging the gap between dentistry and whole-body wellness. Her passion for infertility care stems from her own nine-year journey as a fertility patient, undergoing six rounds of treatment before exploring health-based solutions that led to a successful outcome. As a dentist, author, and speaker, she combines professional expertise with personal experience to educate others on the critical connections between oral health, fertility, and overall well-being. Through her work, she empowers both patients and professionals to take a proactive approach to health and disease prevention.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_AzMPF6",
+        "text_PaTgKN"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "richtext_BYdDGq": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Why Our Dental Advisory Board Matters to You",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 6,
+        "description": "<p>At Wellnesse, we are committed to bringing you the best in oral care. That’s why we’ve established a Dental Advisory Board made up of leading dental professionals.</p>",
+        "description_font_size_mobile": 3,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 4,
+        "pb": 4,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_7UVYBn": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_hTXkT9": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Products You Can Trust",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 5,
+            "description": "<p>When it comes to oral care, you deserve products that you can rely on. Our Dental Advisory Board’s input and endorsement means that every product we offer is backed by the expertise and approval of top dentists. This ensures you’re using products that are safe, effective, and designed to meet the highest standards of dental care.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_DizWCR": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/TravelBag_7of12.jpg",
+            "mobile_img_orientation": "square",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/TravelBag_7of12.jpg",
+            "desktop_img_orientation": "square",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_hTXkT9",
+        "image_DizWCR"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_Mp8F9t": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_DF4Hfx": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/KidswithToothbrushes_9of15_1_2034f116-4160-4b58-b2ba-91cb24587a1c.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/KidswithToothbrushes_9of15_1_2034f116-4160-4b58-b2ba-91cb24587a1c.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_6aFCT7": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Safety First",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "description": "<p>Your health and safety are our top priorities. With the guidance of our Dental Advisory Board, we rigorously ensure that all our products meet the necessary regulatory and safety standards. You can use our products with confidence, knowing they have been thoroughly vetted by professionals.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_DF4Hfx",
+        "text_6aFCT7"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 5,
+        "pb": 0,
+        "mt": 0,
+        "mb": 11,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_DtMDwF": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_PGcrCM": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Cutting-Edge Innovation",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "description": "<p>Our Dental Advisory Board helps us stay at the forefront of dental innovation. Their diverse perspectives and experiences allow us to develop new, groundbreaking products that keep your oral care routine effective and up-to-date with the latest advancements in dental science. They guide our product development with their clinical insights, ensuring that we are not only innovative but also address your real-life oral care needs. This expertise guarantees that you’re getting the best care possible.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_tk3JDK": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Untitled_design_-_2024-12-12T102502.927.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Untitled_design_-_2024-12-12T102502.927.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_PGcrCM",
+        "image_tk3JDK"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 5,
+        "pb": 0,
+        "mt": 0,
+        "mb": 9,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_8grjaC": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_8FxPYJ": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/flouride-free-image_2x_c0c2cdf3-5a2c-4305-b549-3e193e6fc2e1_1.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/flouride-free-image_2x_1_074996fb-9db2-4b51-8108-76bb12744a98.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_PjiWYk": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Understanding Your Needs",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "description": "<p>Our Dental board members are in daily contact with patients, giving them a unique understanding of what you need from your oral care products. Their insights into current trends and patient preferences help us create products that truly resonate with you and fit seamlessly into your lifestyle.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_8FxPYJ",
+        "text_PjiWYk"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 5,
+        "mt": 0,
+        "mb": 10,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_r6MBTa": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_RBbV4D": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Professional Endorsement",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "description": "<p>When a dentist endorses a product, it speaks volumes. Our Dental Advisory Board’s support means that our products come highly recommended by those who know best. This professional endorsement is not only a mark of quality but also a testament to the trust and reliability our brand offers.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_6QL89a": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Untitled_design_-_2024-12-12T103559.772.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Untitled_design_-_2024-12-12T103559.772.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_RBbV4D",
+        "image_6QL89a"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 5,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_hDJNEn": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_QnzzRy": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Untitled_design_14.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Untitled_design_14.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_iqJHy9": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Guiding Our Vision",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 5,
+            "description": "<p>The strategic guidance from our Dental Advisory Board ensures that we stay aligned with the future of dental care. They help us anticipate changes, adapt to new technologies, and stay ahead of the curve so that we can continue to offer you the best in oral health products.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_QnzzRy",
+        "text_iqJHy9"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "advanced_image_with_text_LNQXNY": {
+      "type": "advanced-image-with-text",
+      "blocks": {
+        "item_d6ecRj": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/we_re-real-graphics_2x_11zon_f5fc665a-fc6c-4034-8229-ef7c79c0d3fa.png",
+            "img_width": "1000",
+            "img_height": "1000",
+            "img_thumbnail": "",
+            "shadow": "shadow-none"
+          }
+        }
+      },
+      "block_order": [
+        "item_d6ecRj"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h4 {color: #df6459;}"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_image_desktop": "shopify://shop_images/real-bg-image_2x_12016f48-1b57-4a5d-a595-8aa9fbfad533.png",
+        "bg_image_mobile": "shopify://shop_images/real-bg-image_2x_11zon.png",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "media_align": "flex-row",
+        "text_align_mobile": "text-center",
+        "text_align_desktop": "text-lg-start",
+        "subtitle": "",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<h4><strong>Reliable</strong></h4><p>Only the best ingredients will do.</p><h4><strong>Empathetic</strong></h4><p>To our customers' wellbeing and true needs.</p><h4><strong>Accountable</strong></h4><p>We never create a product that we don't believe in.</p><h4><strong>Loyal</strong></h4><p>To our people & to our planet.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 3,
+        "btn_text": "SHOP NOW",
+        "btn_url": "shopify://collections/oral-care",
+        "btn_color": "btn-primary",
+        "btn_size": "",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "eg_counter_UNmac8": {
+      "type": "eg-counter",
+      "blocks": {
+        "word_cMiwNB": {
+          "type": "word",
+          "settings": {
+            "text": "MORE"
+          }
+        },
+        "word_A3dehf": {
+          "type": "word",
+          "settings": {
+            "text": "THAN A"
+          }
+        },
+        "word_c7bCRm": {
+          "type": "word",
+          "settings": {
+            "text": "MILLION"
+          }
+        },
+        "word_yRbm6n": {
+          "type": "word",
+          "settings": {
+            "text": "TUBES"
+          }
+        },
+        "word_gBfRXF": {
+          "type": "word",
+          "settings": {
+            "text": "SOLD"
+          }
+        }
+      },
+      "block_order": [
+        "word_cMiwNB",
+        "word_A3dehf",
+        "word_c7bCRm",
+        "word_yRbm6n",
+        "word_gBfRXF"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Our Best-Selling Whitening Toothpaste",
+        "heading_custom": true,
+        "heading_font": "poppins_n4",
+        "heading_size": 48,
+        "heading_size_mobile": 32,
+        "heading_height": 130,
+        "heading_align": "center",
+        "counter_mt": 32,
+        "counter_delay": 3.5,
+        "counter_card_radius": 16,
+        "counter_card_radius_mobile": 10,
+        "counter_custom": true,
+        "counter_font": "poppins_n4",
+        "text": "At Wellnesse, we create safe, high quality and responsibly sourced personal care products, with the goal of maximizing economic, environmental, and social value for our customers, communities, and planet.",
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 22,
+        "text_size_mobile": 20,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 32,
+        "heading_color": "#000000",
+        "card_bg_color": "#333232",
+        "card_text_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#e9ecef",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "richtext_with_buttons_KcaJi8": {
+      "type": "richtext-with-buttons",
+      "blocks": {
+        "button_9xkgHk": {
+          "type": "button",
+          "settings": {
+            "btn_text": "TEAM BIOS",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "button_9xkgHk"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "",
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "MEET THE TEAM!",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Wellnesse calls the Sunshine State home, but our tight-knit, fully remote team is spread across 7 states and 5 time zones! If you want to get to know our team better or put a face to a name, check out our team bios <a href=\"https://wellnesse.com/pages/meet-our-team\" title=\"MEET OUR TEAM!\">here!</a></p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "list_pretext": "",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "access_guests": true,
+        "access_members": true,
+        "pt": 11,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_zg4prz": {
+      "type": "image",
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/team-images-mobile_1.png",
+        "img_mobile_width": "1300",
+        "img_mobile_height": "600",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/1_52dc1da1-401c-40e9-bb13-9368f3d0dbf9.webp",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 6,
+        "pb": 12,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "featured_products_3X7iwB": {
+      "type": "featured-products",
+      "blocks": {
+        "block_WazecF": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "charcoal-toothpaste",
+              "toothpaste",
+              "concentrated-mouthwash",
+              "floss-picks",
+              "probiotic-mints"
+            ],
+            "collection": "",
+            "limit": 6,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_WazecF"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-center",
+        "title": " MOST POPULAR ",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "richtext_Nk9iX8",
+    "image_cimUhP",
+    "richtext_tjyqCQ",
+    "image_with_text_AApjiF",
+    "image_with_text_39wfdE",
+    "image_with_text_9ip7Ed",
+    "image_with_text_R8fpbP",
+    "image_with_text_37xQ6n",
+    "richtext_BYdDGq",
+    "image_with_text_7UVYBn",
+    "image_with_text_Mp8F9t",
+    "image_with_text_DtMDwF",
+    "image_with_text_8grjaC",
+    "image_with_text_r6MBTa",
+    "image_with_text_hDJNEn",
+    "advanced_image_with_text_LNQXNY",
+    "eg_counter_UNmac8",
+    "richtext_with_buttons_KcaJi8",
+    "image_zg4prz",
+    "featured_products_3X7iwB"
+  ]
+}

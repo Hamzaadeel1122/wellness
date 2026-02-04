@@ -1,0 +1,226 @@
+.skio-plan-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 0;
+    border: 0;
+  }
+  
+  .skio-group-container {
+    display: none;
+  }
+  .skio-group-container--available {
+    display: block;
+  }
+  
+  /* Hide frequency if not selected */
+  /* .skio-group-container:not(.skio-group-container--selected) .skio-frequency {
+    display: none;
+  } */
+  
+  .skio-group-input {
+    display: none;
+    cursor: pointer;
+  }
+  .skio-group-input:checked ~ .skio-group-label .skio-radio-svg--checked {
+    display: block;
+  }
+  .skio-group-input:checked ~ .skio-group-label .skio-radio-svg--unchecked {
+    display: none;
+  }
+  .skio-group-input:not(:checked) ~ .skio-group-label .skio-radio-svg--checked {
+    display: none;
+  }
+  .skio-group-input:not(:checked) ~ .skio-group-label .skio-radio-svg--unchecked {
+    display: block;
+  }
+  
+  .skio-group-label {
+    display: flex;
+    cursor: pointer;
+  }
+  
+  .skio-radio-svg__container {
+    margin-right: 10px;
+    margin-top: 5px;
+  }
+  
+  .skio-frequency {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+
+/* custom */
+
+.skio-plan-picker .hidden{
+  display: none;
+}
+
+.skio-plan-picker {
+  margin-top: 14px;
+}
+
+.skio-plan-picker .one-time-main.skio-group-container{
+  cursor: pointer;
+}
+
+.one-time-main.skio-group-container--selected{
+    box-shadow: 0 0 1px .5px #e15e54;
+    transition: .25s all ease;
+}
+
+.skio-plan-picker .skio-group-label{
+  width: 100%;
+}
+
+.skio-plan-picker .skio-group-label div:not(.skio-radio-svg__container){
+  width: 100%;
+  max-width: 300px;
+}
+
+.skio-plan-picker .input-label .skio-group-input{
+  width: 18px;
+  height: 17px;
+}
+
+.skio-plan-picker .one-time-main .input-label{
+  gap: 8px;
+  align-items: center;
+  width: 100%
+}
+
+.skio-plan-picker .one-time-main .skio-group-label div:not(.skio-radio-svg__container){
+  display: flex;
+  justify-content: space-between;
+  width: 100%
+}
+
+.skio-plan-picker .one-time-main .skio-group-label div span{
+  position: relative;
+  right: 20px;
+}
+
+.skio-plan-picker .save-main{
+  position: relative;
+  padding-top: 30px;
+  cursor: pointer;
+}
+
+.skio-plan-picker .save-main .input-label{
+  gap: 8px;
+  width: 100%
+}
+
+.skio-plan-picker .save-main .input-label .skio-group-input{
+  position: relative;
+  top: 3px;
+}
+
+.skio-plan-picker .save-main .input-label .skio-group-label .skio-discount-badge{
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-radius: 0 10px;
+  font-size: 10px;
+  background: #e15e54;
+  color: #fff;
+  padding: 6px 16px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+.skio-plan-picker .save-main .input-label .skio-group-label .skio-discount-price{
+  float: right;
+  padding-right: 12px;
+}
+
+.skio-plan-picker .save-main .input-label .skio-frequency{
+  margin-top: 8px;
+  margin-bottom: 10px;
+  display: none;
+  position: relative;
+}
+
+.skio-plan-picker .skio-frequency .delivery-input{
+  width: 100% !important;
+  right: 0;
+  margin-left: 0;
+  -webkit-appearance: none;
+  outline: none;
+}
+
+.skio-plan-picker .skio-frequency .custom-dropdown-icon {
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  right: 14px;
+}
+
+.skio-plan-picker .delivery-list{
+  padding-left: 24px;
+  margin-bottom: 0;
+}
+
+.skio-plan-picker .delivery-list li {
+  font-size: 12px !important;
+}
+
+.skio-plan-picker .delivery-list .combination-list .icon{
+  width: 22px;
+}
+
+.skio-plan-picker .delivery-list .combination-list .icon svg{
+  width: 22px;
+}
+.skio-plan-picker .delivery-list .combination-list .icon img{
+  width: 22px;
+}
+
+input.skio-group-input[type='radio']:checked+label.skio-group-label .skio-frequency {
+  display: flex;
+}
+
+@media screen and (max-width: 989px){
+  .skio-plan-picker .skio-frequency .delivery-input{
+    right: 24px;
+  }
+  .skio-plan-picker .skio-frequency .custom-dropdown-icon {
+    right: 12%;
+  }
+  
+  .skio-plan-picker .delivery-list{
+    padding-left: 0px;
+  }
+  .skio-plan-picker .delivery-list li {
+    font-size: 10px !important;
+  }
+}
+
+@media screen and (min-width: 768px){
+  .skio-plan-picker .save-main{
+    padding-top: 18px;
+  }
+  
+  .skio-plan-picker .skio-group-label div:not(.skio-radio-svg__container){
+    max-width: 320px;
+  }
+  
+  .skio-plan-picker .save-main .input-label .skio-group-label .skio-discount-badge{
+    min-width: 50px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+    .skio-plan-picker .skio-group-label div:not(.skio-radio-svg__container){
+      max-width: 440px;
+    }
+}
+
+
+@media screen and (min-width: 1380px) {
+    .skio-plan-picker .skio-group-label div:not(.skio-radio-svg__container){
+      max-width: 500px;
+    }
+}

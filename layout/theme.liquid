@@ -1,0 +1,710 @@
+{%- comment -%}
+  This file has been modified by the Yoast SEO for Shopify app.
+  You can learn more about this (and learn how to cleanly revert these changes) at https://yoa.st/removing-theme-changes.
+{%- endcomment -%}
+<!doctype html>
+<html
+  {% if settings.browser_tab_enable %}
+    data-inactive-tab-text="{{ settings.browser_tab_text }}"
+  {% endif %}
+  dir="{% if settings.rtl_languages contains request.locale.iso_code %}rtl{% else %}ltr{% endif %}"
+  lang="{{ request.locale.iso_code }}"
+>
+  <head>
+    <!-- Google Consent Mode V2 Consentmo -->
+    {% render 'gcm-integration-script' %}
+
+    <script src="{{ '_proteus-utils.js' | asset_url }}" defer></script>
+    <script src="{{ '_proteus-treatments.js' | asset_url }}" defer></script>
+
+    <!-- [Proteus Digital Lab] Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-K7QP7VJD');</script>
+    <!-- End Google Tag Manager -->  
+
+    <!--
+      <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="ce37a082-3e23-462f-947c-d4095b8dc00f" data-blockingmode="auto" type="text/javascript"></script>
+    -->
+    {% render 'skio-head' %}
+    {% render 'yoast-seo' %}
+    <script>
+      if (window.location.pathname === '/pages/hair-care-offer') {
+        var query = window.location.search;
+        window.location.href = '/products/restoring-hair-care-set' + query;
+      }
+    </script>
+
+    {% if template.name == 'product' %}
+      <link
+        rel="preload"
+        href="https://wellnesse.com/cdn/shop/files/Untitled_design_16.png?format=webp&v=1728577339&width=650"
+        as="image"
+        fetchpriority="high"
+      >
+
+      <link
+        rel="preload"
+        href="https://wellnesse.com/cdn/shop/files/Untitled_design_16.png?format=webp&v=1728577339&width=500"
+        as="image"
+        fetchpriority="high"
+      >
+    {% endif %}
+
+    {% render 'speed-booster' %}
+    <script async="" src="https://cdn.hyperspeed.me/script/tag.globalcoin.distilled.untitledfirm.com"></script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="{{ settings.color_primary }}">
+
+    {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
+    {%- if disabled_by_yoast_seo -%}
+      <link rel="canonical" href="{{ canonical_url }}">
+      {%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+    {%- endif -%}
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+
+    {%- unless settings.favicon == blank -%}
+      <link
+        rel="icon"
+        type="image/png"
+        sizes="16x16"
+        href="{{ settings.favicon | image_url: width: 16, height: 16, crop: 'center' }}"
+      >
+      <link
+        rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="{{ settings.favicon | image_url: width: 32, height: 32, crop: 'center' }}"
+      >
+      <link
+        rel="apple-touch-icon"
+        sizes="180x180"
+        href="{{ settings.favicon | image_url: width: 180, height: 180, crop: 'center' }}"
+      >
+    {%- endunless -%}
+
+    {%- comment -%}Auto-disabled. Yoast plugin is taking care of SEO output.{%- endcomment -%}
+    {%- if disabled_by_yoast_seo -%}
+      <title>
+        {{ page_title }}
+        {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+        {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+      </title>
+      {%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+    {%- endif -%}
+
+    {% if page_description %}
+      {%- comment -%}Auto-disabled. Yoast plugin is taking care of Meta Tags output.{%- endcomment -%}
+      {%- if disabled_by_yoast_seo -%}
+        <meta name="description" content="{{ page_description | escape }}">
+        {%- comment -%} End Yoast auto-disable. {%- endcomment -%}
+      {%- endif -%}
+    {% endif %}
+
+    {% render 'meta-tags' %}
+    {% render 'breadcrumb-json-ld' %}
+    {%- render 'header-scripts.zipifypages', renderctx: 'thm', apprxhbl: zp_apprxhbl -%}
+    {{ content_for_header }}
+
+    {% if settings.rtl_languages contains request.locale.iso_code %}
+      <link
+        rel="preload"
+        href="{{ 'vendor-bootstrap-rtl.min.css' | asset_url }}"
+        as="style"
+        onload="this.onload=null;this.rel='stylesheet'"
+      >
+    {% else %}
+      <link
+        rel="preload"
+        href="{{ 'vendor-bootstrap.min.css' | asset_url }}"
+        as="style"
+        onload="this.onload=null;this.rel='stylesheet'"
+      >
+    {% endif %}
+
+    <style>
+      :root {
+          {% if settings.color_light.lightness > 50 %}
+              --bs-border-color: var(--bs-light-darken-10);
+          {% else %}
+              --bs-border-color: var(--bs-light-lighten-5);
+          {% endif %}
+      }
+      {% if settings.protect_enabled %}
+          body {
+              user-select: none;
+          }
+      {% endif %}
+    </style>
+
+    <link href="{{ 'vendor-splide.min.css' | asset_url }}" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="{{ 'vendor-animate.min.css' | asset_url }}" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="{{ 'variables.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'base.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'general-min.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'sections.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'collection-min.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'product.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'cart-min.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'animate.min.css' | asset_url }}" rel="stylesheet">
+
+    {% if settings.rtl_languages contains request.locale.iso_code %}
+      <link href="{{ 'rtl.css' | asset_url }}" rel="stylesheet">
+    {% endif %}
+
+    <link href="{{ 'custom.css' | asset_url }}" rel="stylesheet">
+    <link href="{{ 'proteus-styles.css' | asset_url }}" rel="stylesheet">
+
+    <script>
+      Shopify.money_format = '{{ shop.money_format }}'
+      window.theme = {
+          product: {
+              addToCart: '{{ 'product.add_to_cart' | t }}',
+              addedToCart: '{{ 'product.added_to_cart' | t }}',
+              soldOut: '{{ 'product.sold_out' | t }}',
+              unavailable: '{{ 'product.unavailable' | t }}',
+              priceRegular: '{{ 'product.price_regular' | t }}',
+              priceFrom: '{{ 'product.price_from' | t }}',
+              priceSale: '{{ 'product.price_sale' | t }}',
+              save: '{{ 'product.save' | t }}',
+          }
+      }
+      {% if settings.protect_enabled %}
+          document.addEventListener('contextmenu', event => event.preventDefault());
+      {% endif %}
+      {% if request.design_mode %}
+          // WARNING: DO NOT REMOVE THIS CODE OTHERWISE YOUR THEME MIGHT STOP WORKING
+          window.ecomify_license_key = '{{ settings.license_key }}'
+      {% endif %}
+    </script>
+
+    {% if request.page_type == 'collection' %}
+      <link
+        href="{{ 'vendor-nouislider.min.css' | asset_url }}"
+        rel="stylesheet"
+        media="print"
+        onload="this.media='all'"
+      >
+      <script src="{{ 'vendor-nouislider.min.js' | asset_url }}" defer></script>
+    {% endif %}
+
+    {% if request.page_type == 'product' %}
+      <link
+        href="{{ 'vendor-glightbox.min.css' | asset_url }}"
+        rel="stylesheet"
+        media="print"
+        onload="this.media='all'"
+      >
+      <script src="{{ 'vendor-glightbox.min.js' | asset_url }}" defer></script>
+    {% endif %}
+
+    <script src="{{ 'shopify_common.js' | shopify_asset_url }}" defer></script>
+    <script src="{{ 'vendor-bootstrap.bundle.min.js' | asset_url }}" defer></script>
+    <script src="{{ 'vendor-splide.min.js' | asset_url }}" defer></script>
+    <script src="{{ 'base.js' | asset_url }}" defer></script>
+    <script src="{{ 'general.js' | asset_url }}" defer></script>
+    <script src="{{ 'search.js' | asset_url }}" defer></script>
+    <script src="{{ 'sections.js' | asset_url }}" defer></script>
+    <script src="{{ 'collection.js' | asset_url }}" defer></script>
+    <script src="{{ 'product.js' | asset_url }}" defer></script>
+    <script src="{{ 'cart.js' | asset_url }}" defer></script>
+    <script src="{{ 'custom.js' | asset_url }}" defer></script>
+
+    {% if settings.wishlist_enable %}
+      <script src="{{ 'wishlist.js' | asset_url }}" defer></script>
+    {% endif %}
+
+    <script src="https://js.afterpay.com/afterpay-1.x.js" async></script>
+
+    {% render 'shogun-head' %}
+
+    <link rel="preconnect dns-prefetch" href="https://api.config-security.com/" crossorigin>
+    <link rel="preconnect dns-prefetch" href="https://conf.config-security.com/" crossorigin>
+    <link rel="preconnect dns-prefetch" href="https://whale.camera/" crossorigin>
+    <script>
+      /* >> TriplePixel :: start*/
+      (window.TriplePixelData = {
+        TripleName: 'mywellnesse.myshopify.com',
+        ver: '2.12',
+        plat: 'SHOPIFY',
+        isHeadless: false,
+      }),
+        (function (W, H, A, L, E, _, B, N) {
+          function O(U, T, P, H, R) {
+            void 0 === R && (R = !1),
+              (H = new XMLHttpRequest()),
+              P ? (H.open('POST', U, !0), H.setRequestHeader('Content-Type', 'text/plain')) : H.open('GET', U, !0),
+              H.send(JSON.stringify(P || {})),
+              (H.onreadystatechange = function () {
+                4 === H.readyState && 200 === H.status
+                  ? ((R = H.responseText), U.includes('.txt') ? eval(R) : P || (N[B] = R))
+                  : (299 < H.status || H.status < 200) && T && !R && ((R = !0), O(U, T - 1, P));
+              });
+          }
+          if (((N = window), !N[H + 'sn'])) {
+            (N[H + 'sn'] = 1),
+              (L = function () {
+                return Date.now().toString(36) + '_' + Math.random().toString(36);
+              });
+            try {
+              A.setItem(H, 1 + (0 | A.getItem(H) || 0)),
+                (E = JSON.parse(A.getItem(H + 'U') || '[]')).push({
+                  u: location.href,
+                  r: document.referrer,
+                  t: Date.now(),
+                  id: L(),
+                }),
+                A.setItem(H + 'U', JSON.stringify(E));
+            } catch (e) {}
+            var i, m, p;
+            A.getItem('"!nC`') ||
+              ((_ = A),
+              (A = N),
+              A[H] ||
+                ((E = A[H] =
+                  function (t, e, a) {
+                    return (
+                      void 0 === a && (a = []),
+                      'State' == t ? E.s : ((W = L()), (E._q = E._q || []).push([W, t, e].concat(a)), W)
+                    );
+                  }),
+                (E.s = 'Installed'),
+                (E._q = []),
+                (E.ch = W),
+                (B = 'configSecurityConfModel'),
+                (N[B] = 1),
+                O('https://conf.config-security.com/model', 5),
+                (i = L()),
+                (m = A[atob('c2NyZWVu')]),
+                _.setItem('di_pmt_wt', i),
+                (p = {
+                  id: i,
+                  action: 'profile',
+                  avatar: _.getItem('auth-security_rand_salt_'),
+                  time: m[atob('d2lkdGg=')] + ':' + m[atob('aGVpZ2h0')],
+                  host: A.TriplePixelData.TripleName,
+                  plat: A.TriplePixelData.plat,
+                  url: window.location.href,
+                  ref: document.referrer,
+                  ver: A.TriplePixelData.ver,
+                }),
+                O('https://api.config-security.com/event', 5, p),
+                O('https://whale.camera/live/dot.txt', 5)));
+          }
+        })('', 'TriplePixel', localStorage);
+      /* << TriplePixel :: end*/
+    </script>
+
+    <link rel="preconnect dns-prefetch" href="https://triplewhale-pixel.web.app/" crossorigin>
+    <link rel="preconnect dns-prefetch" href="https://triplewhale-pixel.web.app/" crossorigin>
+    <script>
+      window.Shopify.loadFeatures(
+        [
+          {
+            name: 'consent-tracking-api',
+            version: '0.1',
+          },
+        ],
+        function (error) {
+          if (error) {
+            return;
+          }
+
+          function initTriplePixel2() {
+            if (window.Shopify.customerPrivacy.userCanBeTracked()) {
+              /* >> TriplePixel :: start*/
+              (window.TriplePixelData = { TripleName: 'mywellnesse.myshopify.com', ver: '1.9.0' }),
+                (function (W, H, A, L, E, _, B, N) {
+                  function O(U, T, P, H, R) {
+                    void 0 === R && (R = !1),
+                      (H = new XMLHttpRequest()),
+                      P
+                        ? (H.open('POST', U, !0), H.setRequestHeader('Content-Type', 'application/json'))
+                        : H.open('GET', U, !0),
+                      H.send(JSON.stringify(P || {})),
+                      (H.onreadystatechange = function () {
+                        4 === H.readyState && 200 === H.status
+                          ? ((R = H.responseText), U.includes('.txt') ? eval(R) : P || (N[B] = R))
+                          : (299 < H.status || H.status < 200) && T && !R && ((R = !0), O(U, T - 1));
+                      });
+                  }
+                  if (((N = window), !N[H + 'sn'])) {
+                    N[H + 'sn'] = 1;
+                    try {
+                      A.setItem(H, 1 + (0 | A.getItem(H) || 0)),
+                        (E = JSON.parse(A.getItem(H + 'U') || '[]')).push(location.href),
+                        A.setItem(H + 'U', JSON.stringify(E));
+                    } catch (e) {}
+                    var i, m, p;
+                    A.getItem('"!nC`') ||
+                      ((_ = A),
+                      (A = N),
+                      A[H] ||
+                        ((L = function () {
+                          return Date.now().toString(36) + '_' + Math.random().toString(36);
+                        }),
+                        (E = A[H] =
+                          function (t, e) {
+                            return 'State' == t ? E.s : ((W = L()), (E._q = E._q || []).push([W, t, e]), W);
+                          }),
+                        (E.s = 'Installed'),
+                        (E._q = []),
+                        (E.ch = W),
+                        (B = 'configSecurityConfModel'),
+                        (N[B] = 1),
+                        O('//conf.config-security.com/model', 5),
+                        (i = L()),
+                        (m = A[atob('c2NyZWVu')]),
+                        _.setItem('di_pmt_wt', i),
+                        (p = {
+                          id: i,
+                          action: 'profile',
+                          avatar: _.getItem('auth-security_rand_salt_'),
+                          time: m[atob('d2lkdGg=')] + ':' + m[atob('aGVpZ2h0')],
+                          host: A.TriplePixelData.TripleName,
+                          url: window.location.href,
+                          ref: document.referrer,
+                          ver: window.TriplePixelData.ver,
+                        }),
+                        O('//api.config-security.com/', 5, p),
+                        O('//triplewhale-pixel.web.app/dot1.9.txt', 5)));
+                  }
+                })('', 'TriplePixel', localStorage);
+              /* << TriplePixel :: end*/
+            }
+          }
+
+          initTriplePixel2();
+
+          document.addEventListener('trackingConsentAccepted', initTriplePixel2);
+        }
+      );
+    </script>
+    <!-- Sitemana -->
+    <script type="text/javascript" async src="https://jsx.s3.us-west-2.amazonaws.com/mana.js"></script>
+    <!-- End Sitemana -->
+
+    <script>
+      /*
+    document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    if (Shopify.designMode) {
+      document.documentElement.classList.add('shopify-design-mode');
+    }
+    */
+    </script>
+
+    <script type="text/javascript">
+      var _support = _support || { ui: {}, user: {} };
+      _support['account'] = 'wellnesse';
+      _support['contact_custom_fields'] = _support['contact_custom_fields'] || {};
+      _support['contact_custom_fields']['rmz_form_id_22064'] = {};
+    </script>
+
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+
+    <script type="text/javascript">
+      var _support = _support || { ui: {}, user: {} };
+      _support['account'] = 'wellnesse';
+      _support['contact_custom_fields'] = _support['contact_custom_fields'] || {};
+      _support['contact_custom_fields']['rmz_form_id_22064'] = {};
+    </script>
+    {% render 'gsf-conversion-pixels' %}
+    <!-- Google Tag Manager (noscript) -->
+    <!--
+      <noscript
+          ><iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-MSNDTD8"
+            height="0"
+            width="0"
+            style="display:none;visibility:hidden"
+          ></iframe
+        ></noscript>
+      <!-- End Google Tag Manager (noscript)
+    -->
+    <meta name="facebook-domain-verification" content="id6g7z3cfnj8kaehf5n1pwg246awcz">
+
+    <!-- Hotjar Tracking Code for Wellnesse -->
+    <script>
+      window.Shopify.loadFeatures(
+        [
+          {
+            name: 'consent-tracking-api',
+            version: '0.1',
+          },
+        ],
+        function (error) {
+          if (error) {
+            throw error;
+          }
+
+          function initHotjar() {
+            if (window.Shopify.customerPrivacy.userCanBeTracked()) {
+              window.hj =
+                window.hj ||
+                function () {
+                  (window.hj.q = window.hj.q || []).push(arguments);
+                };
+              window._hjSettings = {
+                hjid: 1750891,
+                hjsv: 6,
+              };
+
+              var script = document.createElement('script');
+              script.async = true;
+              script.defer = true;
+              script.src =
+                'https://static.hotjar.com/c/hotjar-' + window._hjSettings.hjid + '.js?sv=' + window._hjSettings.hjsv;
+              document.head.appendChild(script);
+              console.log('Hotjar initialized with consent');
+            } else {
+              if (window.hj) {
+                delete window.hj;
+              }
+              if (window._hjSettings) {
+                delete window._hjSettings;
+              }
+              console.log('Hotjar blocked: user has not consented yet');
+            }
+          }
+
+          initHotjar();
+
+          document.addEventListener('trackingConsentAccepted', initHotjar);
+        }
+      );
+    </script>
+
+    <script>
+      // put this in the head of theme.liquid
+      if (window.location.pathname.startsWith('/tools/recurring')) {
+        window.location.href = '/a/account/login';
+      }
+    </script>
+
+    <script>
+      window.Shopify.loadFeatures(
+        [
+          {
+            name: 'consent-tracking-api',
+            version: '0.1',
+          },
+        ],
+        function (error) {
+          if (error) {
+            console.error('Consent tracking API error', error);
+            return;
+          }
+
+          function initReddit() {
+            !(function (w, d) {
+              if (!w.rdt) {
+                var p = (w.rdt = function () {
+                  p.sendEvent ? p.sendEvent.apply(p, arguments) : p.callQueue.push(arguments);
+                });
+                p.callQueue = [];
+                var t = d.createElement('script');
+                t.src = 'https://www.redditstatic.com/ads/pixel.js';
+                t.async = true;
+                var s = d.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(t, s);
+              }
+            })(window, document);
+
+            rdt('init', 'a2_f9cslwpgr29h');
+            rdt('track', 'PageVisit');
+            console.log('Reddit Pixel initialized');
+          }
+
+          if (Shopify.customerPrivacy.userCanBeTracked()) {
+            initReddit();
+          } else {
+            console.log('Reddit Pixel blocked: user has not consented yet.');
+          }
+
+          document.addEventListener('trackingConsentAccepted', initReddit);
+        }
+      );
+    </script>
+
+    <!-- DO NOT MODIFY UNLESS TO REPLACE A USER IDENTIFIER -->
+    <!-- End Reddit Pixel -->
+    <!-- Twitter conversion tracking base code -->
+    <script>
+      window.Shopify.loadFeatures([{ name: 'consent-tracking-api', version: '0.1' }], function (error) {
+        if (error) {
+          console.error('Error loading consent-tracking-api for Twitter Pixel', error);
+          return;
+        }
+
+        function initTwitterPixel() {
+          if (!window.Shopify.customerPrivacy.userCanBeTracked()) {
+            console.log('Twitter Pixel blocked: no consent yet.');
+            return;
+          }
+
+          if (!window.twq) {
+            (function (e, t, n, s, u, a) {
+              e.twq ||
+                ((s = e.twq =
+                  function () {
+                    s.exe ? s.exe.apply(s, arguments) : s.queue.push(arguments);
+                  }),
+                (s.version = '1.1'),
+                (s.queue = []),
+                (u = t.createElement(n)),
+                (u.async = true),
+                (u.src = 'https://static.ads-twitter.com/uwt.js'),
+                (a = t.getElementsByTagName(n)[0]),
+                a.parentNode.insertBefore(u, a));
+            })(window, document, 'script');
+          }
+
+          window.twq('config', 'onovh');
+          window.twq('event', 'tw-onovh-onp1e', {});
+          console.log('Twitter Pixel initialized with consent');
+        }
+
+        initTwitterPixel();
+
+        document.addEventListener('trackingConsentAccepted', initTwitterPixel);
+      });
+    </script>
+    <!-- End Twitter conversion tracking base code -->
+  </head>
+
+  <body
+    class="{{ request.page_type | prepend: 'page-type-' }}"
+    data-theme-version="production-3.4.2"
+    data-shopify-editor="6253269352530:120"
+  >
+    <!-- [Proteus Digital Lab] Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-K7QP7VJD"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Sitematch Pixel for PostPilot -->
+    <script type="text/javascript">
+      window.Shopify.loadFeatures(
+        [
+          {
+            name: 'consent-tracking-api',
+            version: '0.1',
+          },
+        ],
+        function (error) {
+          if (error) {
+            console.error('Consent tracking API failed to load:', error);
+            return;
+          }
+
+          if (Shopify.customerPrivacy.userCanBeTracked()) {
+            var script = document.createElement('script');
+            script.src = 'https://xp2023-pix.s3.amazonaws.com/px_acy5L.js';
+            document.getElementsByTagName('head')[0].appendChild(script);
+            console.log('PostPilot pixel initialized with consent');
+          } else {
+            console.log('PostPilot pixel blocked: user has not consented yet');
+          }
+
+          document.addEventListener('trackingConsentAccepted', function () {
+            var script = document.createElement('script');
+            script.src = 'https://xp2023-pix.s3.amazonaws.com/px_acy5L.js';
+            document.getElementsByTagName('head')[0].appendChild(script);
+            console.log('PostPilot pixel initialized after consent granted');
+          });
+        }
+      );
+    </script>
+
+    <a class="visually-hidden-focusable" href="#main">
+      {{ 'general.accessibility.skip_content' | t }}
+    </a>
+
+    {% sections 'header-group' %}
+
+    <main id="main">
+      {{ content_for_layout }}
+    </main>
+    {% render 'addtocart-sticky' %}
+    {% sections 'footer-group' %}
+
+    {% liquid
+      render 'offcanvas-cart'
+      render 'offcanvas-search'
+      render 'offcanvas-wishlist'
+      render 'ecomify-colors'
+    %}
+
+    <script type="text/javascript">
+      window.addEventListener('load', function () {
+        var _learnq = _learnq || [];
+        observeSelector('.product-buy-buttons, form[action="/cart/add"]', (buy_buttons) => {
+          let product_handle =
+            buy_buttons.getAttribute('data-handle') ||
+            buy_buttons.querySelector('input[name="product_handle"]').value ||
+            '';
+          let atc_button = buy_buttons.querySelector('button[type="submit"][name="add"]');
+
+          console.log('observing atc_button...');
+
+          atc_button.addEventListener('click', () => {
+            console.log('click atc_button...');
+
+            if (typeof item !== 'undefined') {
+              console.log('Added to Cart', item);
+              _learnq.push(['track', 'Added to Cart', item]);
+            } else {
+              fetch(`${window.location.origin}/products/${product_handle}.json`)
+                .then((response) => response.json())
+                .then((data) => {
+                  const product = data.product;
+
+                  // Build the `item` object
+                  let item = {
+                    Name: product.title,
+                    ProductID: product.id,
+                    Categories: product.tags.split(', '), // Tags as categories
+                    ImageURL: product.images.length > 0 ? product.images[0].src : '', // First image URL
+                    URL: window.location.href, // Current product page URL
+                    Brand: product.vendor, // Vendor name as brand
+                    Price: `$${(product.variants[0].price / 100).toFixed(2)}`, // Price in dollars
+                    Value: (product.variants[0].price / 100).toFixed(2), // Price as a numeric value
+                    CompareAtPrice: product.variants[0].compare_at_price
+                      ? `$${(product.variants[0].compare_at_price / 100).toFixed(2)}`
+                      : '$0.00', // Compare at price if available
+                  };
+
+                  console.log('Built item object:', item);
+                  console.log('Added to Cart', item);
+                  _learnq.push(['track', 'Added to Cart', item]);
+
+                  // You can now use this `item` object
+                })
+                .catch((error) => {
+                  console.error('Error fetching product data:', error);
+                });
+            }
+          });
+        });
+      });
+    </script>
+    <script src="{{ ‘speed-booster.js’ | asset_url }}" defer></script>
+    {%- render 'page-footer.zipifypages', renderctx: 'thm', ocuapp: oneclickupsellapp -%}
+  </body>
+</html>

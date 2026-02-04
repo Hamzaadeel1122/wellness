@@ -1,0 +1,849 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "promo_about_rERV9N": {
+      "type": "promo-about",
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "container": "container",
+        "title": "YOUR ONE-STOP-SHOP FOR ORAL MICROBIOME HEALTH",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "subtitle": "",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "image": "shopify://shop_images/Toothpaste_Oral_Probiotic_Set-14.jpg",
+        "img_width": "1200",
+        "img_height": "800",
+        "img_crop": "center",
+        "video": "",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "controls": true,
+        "description_left": "<p>Our Oral Probiotics contain four powerful, live, specially selected probiotics that fight oral pathogens, reduce the risk of gum disease, and destroy decay-causing bacteria. Paired with hydroxyapatite, our Wellnesse probiotics pack a balancing, freshening, remineralizing punch into one tiny, convenient tablet!</p>",
+        "description_left_color": "#000000",
+        "description_left_alignment_mobile": "left",
+        "description_right": "",
+        "description_right_color": "#000000",
+        "description_right_alignment_mobile": "left",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 4,
+        "access_guests": true,
+        "access_members": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 7,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "promo_about_pfMiNt": {
+      "type": "promo-about",
+      "disabled": true,
+      "custom_css": [
+        "@media screen and (min-width: 768px) {h2 {text-align: center; vertical-align: middle; }}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "container": "container",
+        "title": "One Ocean, One Mission",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 8,
+        "subtitle": "Doing our part to end the ocean plastic crisis",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "image": "shopify://shop_images/Screenshot_2025-02-05_at_10.21.46_AM.png",
+        "img_width": "1200",
+        "img_height": "600",
+        "img_crop": "center",
+        "video": "",
+        "autoplay": true,
+        "loop": true,
+        "muted": false,
+        "controls": true,
+        "description_left": "<p>Consider adding <strong>$2 at checkout</strong> to remove <strong>1 lb of trash from the ocean</strong> through our partnership with <strong>4ocean</strong>. You'll receive updates on your impact, including real-time photos of the cleanup made possible by your donation. <strong>100% of proceeds</strong> support their mission to restore our oceans, one pound at a time.</p>",
+        "description_left_color": "#000000",
+        "description_left_alignment_mobile": "center",
+        "description_right": "",
+        "description_right_color": "#000000",
+        "description_right_alignment_mobile": "left",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 3,
+        "access_guests": true,
+        "access_members": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "html_gtFAPR": {
+      "type": "html",
+      "disabled": true,
+      "settings": {
+        "html": "<a href=\"https://app.ecodrive.community/public-dashboard/808e68f9-bccc-4693-ae14-247587ec1061\">\n  <img src=\"https://ij0mlb3e7b.execute-api.us-east-1.amazonaws.com/Prod/impact-badge?businessId=808e68f9-bccc-4693-ae14-247587ec1061&orientation=horizontal&mainData=plastic&treesData=&plasticData=equivalent+bottles&kelpData=&textColor=%230E4433&iconsColor=%230E4433&statFillColor=%23FFFFFF&statStrokeColor=%23B7EFE9&backgroundColor=transparent&plasticIcon=PlasticBottle\" alt=\"Ecodrive Badge\" />\n</a>",
+        "bg_color": "bg-secondary text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "pt": 5,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_collapse_TaF4fV": {
+      "type": "richtext-collapse",
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "max_width": "768",
+        "btn_text": "See Full Text of ecomify",
+        "btn_color": "btn-primary",
+        "btn_size": "",
+        "description": "<p>Take your e-commerce game to the next level with Ecomify™ - where convenience and innovation come together.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 4,
+        "description_color": "#000000",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 6,
+        "pb": 3,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_7UVYBn": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_DizWCR": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Screenshot_2025-02-05_at_10.27.17_AM.png",
+            "mobile_img_orientation": "square",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Screenshot_2025-02-05_at_10.27.17_AM_735f8a29-3bd2-47c3-b771-a1a802f21f23.png",
+            "desktop_img_orientation": "square",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_hTXkT9": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Join the Clean Ocean Movement",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 7,
+            "description": "<p>We’re on a mission to end the ocean plastic and trash crisis and need your help to make it happen</p><h5><strong>The Problem We Face</strong></h5><p>A global crisis requires a global solution: 4ocean is one of the only companies in the world that directly manages a global ocean cleanup operation and employs professional, full-time captains and crews to recover plastic and trash from the world’s oceans, rivers, and coastlines seven days a week. </p><p></p><h5><strong>The Process</strong></h5><h6><strong>Daily clean ups</strong></h6><p>4ocean is one of the only companies in the world that hires full-time captains and crews to recover plastic waste and other man-made debris directly from the open ocean and environments where plastic and trash is at high risk of entering the ocean. This includes select rivers as well as vulnerable coastal ecosystems like mangrove forests, coral reefs, estuaries, and beaches. Thanks to you, we’re out here seven days a week.</p><h6><strong>Captains and crew</strong></h6><p>We believe in taking care of the people who are taking care of the ocean. All of our captains and cleanup crews are full-time employees who receive a fair living wage. Thanks to you, we also cover all health insurance costs and provide additional benefits and bonus incentives.</p><h6><strong>Sustainable development goals supported</strong></h6><p>The 17 global goals outlined by the UN are a blueprint for businesses like ours who are working to drive positive change. When you make an impact with us, we’re making a real progress towards these goals together!</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_DizWCR",
+        "text_hTXkT9"
+      ],
+      "disabled": true,
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "mp4_video_tErpyq": {
+      "type": "mp4-video",
+      "disabled": true,
+      "settings": {
+        "video_mobile": "shopify://files/videos/born.mp4",
+        "video_desktop": "shopify://files/videos/born.mp4",
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "ratio": "ratio-16x9",
+        "video_bg_color": "bg-black",
+        "autoplay": true,
+        "loop": true,
+        "muted": false,
+        "controls": true,
+        "pt": 0,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "eg_counter_UNmac8": {
+      "type": "eg-counter",
+      "blocks": {
+        "word_cMiwNB": {
+          "type": "word",
+          "settings": {
+            "text": "MORE"
+          }
+        },
+        "word_A3dehf": {
+          "type": "word",
+          "settings": {
+            "text": "THAN A"
+          }
+        },
+        "word_c7bCRm": {
+          "type": "word",
+          "settings": {
+            "text": "MILLION"
+          }
+        },
+        "word_yRbm6n": {
+          "type": "word",
+          "settings": {
+            "text": "TUBES"
+          }
+        },
+        "word_gBfRXF": {
+          "type": "word",
+          "settings": {
+            "text": "SOLD"
+          }
+        }
+      },
+      "block_order": [
+        "word_cMiwNB",
+        "word_A3dehf",
+        "word_c7bCRm",
+        "word_yRbm6n",
+        "word_gBfRXF"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Our Best-Selling Whitening Toothpaste",
+        "heading_custom": true,
+        "heading_font": "poppins_n4",
+        "heading_size": 48,
+        "heading_size_mobile": 32,
+        "heading_height": 130,
+        "heading_align": "center",
+        "counter_mt": 32,
+        "counter_delay": 3.5,
+        "counter_card_radius": 16,
+        "counter_card_radius_mobile": 10,
+        "counter_custom": true,
+        "counter_font": "poppins_n4",
+        "text": "At Wellnesse, we create safe, high quality and responsibly sourced personal care products, with the goal of maximizing economic, environmental, and social value for our customers, communities, and planet.",
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 22,
+        "text_size_mobile": 20,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 32,
+        "heading_color": "#000000",
+        "card_bg_color": "#333232",
+        "card_text_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#e9ecef",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "richtext_jfWBNe": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "DID YOU KNOW THAT CAVITIES AND DEMINERALIZATION AREN’T REALLY THE PROBLEM?",
+        "title_font_size_mobile": 3,
+        "title_font_size_desktop": 4,
+        "description": "<h4>THEY’RE THE SYMPTOMS!</h4><p>Most of us learned that brushing and flossing twice daily is the key to a bright, healthy smile. While these practices are <em>essential</em> parts of your oral care routine, they aren’t always enough on their own to prevent cavities, demineralization, gum disease, and other oral health concerns. </p><p>The mouth is its <em>own</em> microbiome of viruses, fungi, and good <em>and</em> bad bacteria. When the oral microbiome is thrown out of its delicate balance (by illness, poor diet, toxic products, etc.), the tongue, teeth, and gums become vulnerable to decay and disease. And no amount of brushing or flossing will help until your oral microbiome is restored!</p><p>Our Oral Probiotics contain powerful, <em>live</em> probiotic strains chosen specifically to strengthen, support, and <em>rebalance</em> your oral microbiome. These strains support good bacteria, eliminate bad bacteria, and soothe irritation for your happiest, healthiest mouth!</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 8,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_GAx3QE": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_H36mXi": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/probioticscarousel.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/probioticscarousel.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_D8CAUJ": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 4,
+            "subtitle_font_size_desktop": 2,
+            "title": "",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<h5>SAY GOODBYE TO CAVITIES, WEAK ENAMEL, AND BAD BREATH. SAY HELLO TO A STRONG, HEALTHY, BALANCED SMILE.</h5>",
+            "description_font_size_mobile": 5,
+            "description_font_size_desktop": 5,
+            "btn_text": "SHOP WELLNESSE",
+            "btn_url": "#affiliate_bundle",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_H36mXi",
+        "text_D8CAUJ"
+      ],
+      "custom_css": [
+        "div {color: #000000;}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-warning text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/3",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 7,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_3cPn8b": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_tbrNPj": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "ALL SMILES. NOTHING TO HIDE.",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Non-toxic, sustainable, and it really works. There’s no reason not to switch. Certified By: Leaping Bunny, B Corp Certified.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_pQqFJf": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/all-smiles-image_3_2.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/all-smiles-image_3_2.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_tbrNPj",
+        "image_pQqFJf"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/3",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_w8pDFn": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_xQ7Xew": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Untitled_design_17_95d37e01-fd5c-42f8-8c3a-d05377cd7c2d.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Untitled_design_17.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_6YYgGf": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "THE WELLNESSE DIFFERENCE",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>We knew there had to be a better alternative to store-bought probiotics filled with additives, preservatives, and low-quality probiotics (that are usually dead by the time you get them). So, we made our dream a reality!</p><p>Our Oral Probiotic tablets contain only the cleanest natural ingredients and four live probiotic strains chosen specifically for their oral benefits! Our strains fight decay, reduce the risk of gum disease, and support a healthier, more resistant oral microbiome.</p><p>We knew we had something great on our hands, but we took an extra step.</p><p>Hydroxyapatite is the remineralizing superstar ingredient of our best-selling Whitening Toothpaste. We (and you) love it so much that we decided to include it in our probiotic formula!</p><p>The final product?</p><p>An unstoppable live probiotic mix that strengthens, balances, and remineralizes all at once. It doesn’t get much better than that!</p><p>The best part? It comes as a mint you can easily pop into your mouth after brushing, eating, or drinking that first cup of coffee! Who knew one little mint could have such a big impact?</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "SHOP ORAL PROBIOTICS",
+            "btn_url": "#affiliate_bundle",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_xQ7Xew",
+        "text_6YYgGf"
+      ],
+      "custom_css": [
+        "div {color: #000000;}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-warning text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 7,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_jcJt6a": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "100",
+        "url": "",
+        "image_mobile": "shopify://shop_images/logo_2x_6549c91f-3bba-4453-9c27-b594e602ba7a.png",
+        "img_mobile_width": "80",
+        "img_mobile_height": "99",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/logo_2x_6549c91f-3bba-4453-9c27-b594e602ba7a.png",
+        "img_desktop_width": "80",
+        "img_desktop_height": "99",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 9,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "rich_text_landing_FajUFL": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "heading_hnXGhq": {
+          "type": "heading",
+          "settings": {
+            "heading": "YOUR ORAL CARE SECRET WEAPON",
+            "heading_size": "h1"
+          }
+        },
+        "text_cUUjFy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With our probiotics in your oral care arsenal, your oral health will <em>never</em> be the same. With Wellnesse products, you <em>never</em> have to worry about quality or effectiveness; our products contain only the cleanest, most effective, natural ingredients available. But don’t take our word for it! <a href=\"https://wellnesse.com/pages/ingredients\"><span style=\"text-decoration:underline\">Our complete ingredient list</span></a> is always available on our website, and our <strong>B Corp Certification</strong> ensures we meet the highest social and environmental performance standards.</p>"
+          }
+        },
+        "button_TgCUjB": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_hnXGhq",
+        "text_cUUjFy",
+        "button_TgCUjB"
+      ],
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": false,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "banner_enable": false,
+        "img_width_desk": 100,
+        "img_width_mobile": 100,
+        "overflow_y": false,
+        "overflow_size": 50,
+        "overflow_size_mob": 60,
+        "add-bottom-margin": 50
+      }
+    },
+    "testimonials_k9Gq4c": {
+      "type": "testimonials",
+      "blocks": {
+        "item_Kpmza9": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/1_2x_eb977561-ffb4-4277-93b8-3d91d8f8e131.jpg",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Aimee B",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#df6459",
+            "description": "<p>“The CHERRY ON TOP of my oral care routine!! The flavor plus the combo of heavy-hitting ingredients is incredible and something I haven’t seen anywhere else. So glad to have this for a midday boost to freshen my mouth!”</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_cw3jzx": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/3_2x_5d57095b-066c-431c-afdc-7469216e853c.jpg",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Janet P",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#df6459",
+            "description": "<p>“Breath mints with probiotics are like a party for your mouth! Not only do they freshen my breath instantly, but they also contribute to a healthier mouth. With their refreshing flavor and probiotic benefits, these mints have become a staple in my daily oral hygiene regimen.”</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_eHmAHL": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/2_2x_96e5f237-5375-40bb-90cf-f5f421dc0c60.jpg",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Frannie R",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#df6459",
+            "description": "<p>“Tasty AND effective! This product tops off my oral care routine. I love using it right before I head out for the day. I'm confident my breath is fresh, my teeth are getting even stronger, and my gut is happy! I'm in love!’</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_Kpmza9",
+        "item_cw3jzx",
+        "item_eHmAHL"
+      ],
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "OTHER TESTIMONIALS FROM REAL CUSTOMERS!",
+        "title_font_size_mobile": 4,
+        "title_font_size_desktop": 7,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "btn_show": false,
+        "btn_text": "Read all reviews",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 8,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "affiliate_page_choose_bundle_dQqUN9": {
+      "type": "affiliatePage-choose-bundle",
+      "settings": {
+        "logo": "shopify://shop_images/logo_2x_6549c91f-3bba-4453-9c27-b594e602ba7a.png",
+        "sup_heading": "THERE’S NO REASON NOT TO SWITCH.",
+        "heading": "NON-TOXIC, SUSTAINABLE, AND EFFECTIVE!",
+        "subheading": "With Wellnesse Oral Probiotics, you never have to sacrifice quality or effectiveness. Our probiotic formula contains only the cleanest, most effective ingredients with nothing extra. We packed our tablets in recyclable/reusable glass jars for zero negative environmental impact!"
+      }
+    },
+    "affiliate_page_collection_DAEE9M": {
+      "type": "affiliatePage-collection",
+      "blocks": {
+        "product_bFHtkh": {
+          "type": "product",
+          "settings": {
+            "product": "oral-probiotics-2-pack",
+            "discount": "",
+            "alternate_price": ""
+          }
+        },
+        "product_qbaQYT": {
+          "type": "product",
+          "settings": {
+            "product": "oral-probiotics-5-pack",
+            "discount": "",
+            "alternate_price": ""
+          }
+        },
+        "product_w3zWfX": {
+          "type": "product",
+          "settings": {
+            "product": "oral-probiotics-3-pack",
+            "discount": "",
+            "alternate_price": ""
+          }
+        }
+      },
+      "block_order": [
+        "product_bFHtkh",
+        "product_qbaQYT",
+        "product_w3zWfX"
+      ],
+      "settings": {
+        "collection": "",
+        "limit": 4,
+        "collection_style_2": false
+      }
+    },
+    "featured_products_3X7iwB": {
+      "type": "featured-products",
+      "blocks": {
+        "block_WazecF": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "charcoal-toothpaste",
+              "toothpaste",
+              "concentrated-mouthwash",
+              "floss-picks",
+              "probiotic-mints"
+            ],
+            "collection": "oral-care",
+            "limit": 6,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_WazecF"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Shop Bestsellers",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>and support our clean ocean initiative!</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 4,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "promo_about_rERV9N",
+    "promo_about_pfMiNt",
+    "html_gtFAPR",
+    "richtext_collapse_TaF4fV",
+    "image_with_text_7UVYBn",
+    "mp4_video_tErpyq",
+    "eg_counter_UNmac8",
+    "richtext_jfWBNe",
+    "image_with_text_GAx3QE",
+    "image_with_text_3cPn8b",
+    "image_with_text_w8pDFn",
+    "image_jcJt6a",
+    "rich_text_landing_FajUFL",
+    "testimonials_k9Gq4c",
+    "affiliate_page_choose_bundle_dQqUN9",
+    "affiliate_page_collection_DAEE9M",
+    "featured_products_3X7iwB"
+  ]
+}

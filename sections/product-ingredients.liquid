@@ -1,0 +1,285 @@
+<div class="prod_ingredients_wrap {% if section.settings.bottom_space != blank %}bottom_space{% endif %}" id="section-{{ section.id }}">
+    <div class="page-width">
+        <div class="ingredients_header space-type-{{ section.settings.header_width }}">
+            <h1>{{ section.settings.heading }}</h1>
+            {% if section.settings.text != blank %}
+                <p>{{ section.settings.text }}</p>
+            {% endif %}
+            {% if section.settings.all_label != blank %}
+                <a href="{{ section.settings.all_link }}">{{ section.settings.all_label }}</a>
+            {% endif %}
+        </div>
+    </div>
+    {% unless section.settings.img_full != blank %}
+    <div class="page-width">
+    {% endunless %}
+        <div class="dprod_ingredients {% if section.settings.enable_bottom_padding %} bottom__padding {% endif %}">
+            {% assign img = section.settings.d_img %}
+            <img 
+              srcset="{%- if img.width >= 375 -%}{{ img | image_url: width: 375 }} 375w,{%- endif -%}
+              {%- if img.width >= 550 -%}{{ img | image_url: width: 550 }} 550w,{%- endif -%}
+              {%- if img.width >= 750 -%}{{ img | image_url: width: 750 }} 750w,{%- endif -%}
+              {%- if img.width >= 1100 -%}{{ img | image_url: width: 1100 }} 1100w,{%- endif -%}
+              {%- if img.width >= 1500 -%}{{ img | image_url: width: 1500 }} 1500w,{%- endif -%}
+              {%- if img.width >= 1780 -%}{{ img | image_url: width: 1780 }} 1780w,{%- endif -%}
+              {%- if img.width >= 2000 -%}{{ img | image_url: width: 2000 }} 2000w,{%- endif -%}
+              {%- if img.width >= 3000 -%}{{ img | image_url: width: 3000 }} 3000w,{%- endif -%}
+              {%- if img.width >= 3840 -%}{{ img | image_url: width: 3840 }} 3840w,{%- endif -%}
+              {{ img | image_url }} {{ img.width }}w"
+              sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100  }}px, (min-width: 750px) calc(80vw - 10px), calc(100vw - 10px)"
+              loading="lazy" 
+              alt="{{ img.alt | escape }}"
+              width="{{ img.width }}"
+              height="{{ img.width | divided_by: img.aspect_ratio }}"
+              src="{{ img | img_url: '1376x710' }}">
+        </div>
+        <div class="mprod_ingredients">
+            {% assign img2 = section.settings.m_img %}
+            <img 
+              srcset="{%- if img2.width >= 375 -%}{{ img2 | image_url: width: 375 }} 375w,{%- endif -%}
+              {%- if img2.width >= 550 -%}{{ img2 | image_url: width: 550 }} 550w,{%- endif -%}
+              {%- if img2.width >= 750 -%}{{ img2 | image_url: width: 750 }} 750w,{%- endif -%}
+              {%- if img2.width >= 1100 -%}{{ img2 | image_url: width: 1100 }} 1100w,{%- endif -%}
+              {%- if img2.width >= 1500 -%}{{ img2 | image_url: width: 1500 }} 1500w,{%- endif -%}
+              {%- if img2.width >= 1780 -%}{{ img2 | image_url: width: 1780 }} 1780w,{%- endif -%}
+              {%- if img2.width >= 2000 -%}{{ img2 | image_url: width: 2000 }} 2000w,{%- endif -%}
+              {%- if img2.width >= 3000 -%}{{ img2 | image_url: width: 3000 }} 3000w,{%- endif -%}
+              {%- if img2.width >= 3840 -%}{{ img2 | image_url: width: 3840 }} 3840w,{%- endif -%}
+              {{ img2 | image_url }} {{ img2.width }}w"
+              sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100  }}px, (min-width: 750px) calc(80vw - 10px), calc(100vw - 10px)"
+              loading="lazy" 
+              alt="{{ img2.alt | escape }}"
+              width="{{ img2.width }}"
+              height="{{ img2.width | divided_by: img2.aspect_ratio }}"
+              src="{{ img2 | img_url: '470x325' }}">
+
+            {% if section.settings.description != blank %}
+                <div class="rte">
+                    {{ section.settings.description }}
+                </div>
+            {% endif %}
+        </div>
+    {% unless section.settings.img_full != blank %}
+    </div>
+    {% endunless %}
+    
+</div>
+
+<style>
+    .prod_ingredients_wrap h1{
+    font-family: 'poppinsMedium' !important;
+}
+.prod_ingredients_wrap p{
+    font-family: 'poppinsRegular' !important;
+}
+{% if section.settings.background %}
+#section-{{ section.id}}{
+    background:#E1E1E1;
+}
+{% endif %}
+
+.prod_ingredients_wrap {
+    text-align: center;
+    padding-top:65px;
+}
+
+.prod_ingredients_wrap.bottom_space {
+    margin-bottom: 90px;
+}
+
+.prod_ingredients_wrap img {
+    width: 100%;
+    height: 100%;
+    vertical-align: bottom;
+}
+
+.space-type-small{
+    max-width: 600px;
+    margin: 0 auto;
+}
+.space-type-medium{
+    max-width: 750px;
+    margin: 0 auto;
+}
+.space-type-large {
+    max-width: 950px;
+    margin: 0 auto;
+}
+.prod_ingredients_wrap h1 {
+    margin: 0 auto;
+    font-size: 34px;
+    padding-bottom: 25px;
+    font-family: 'centuryGothic-semibold';
+}
+.prod_ingredients_wrap h1 span {
+    color: #A1B96E;
+}
+.prod_ingredients_wrap p {
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+.prod_ingredients_wrap a {
+    text-decoration: none;
+    color: #e15e54;
+    position: relative;
+    margin-bottom:30px;
+    margin-top:30px;
+    display: inline-block;
+}
+.template-index .prod_ingredients_wrap a{
+    margin-bottom:0;
+    margin-top:20px;
+}
+.prod_ingredients_wrap a::before {content: '';height: 1px;width: 100%;border-top: 1px dashed black;position: absolute;bottom: -8px;}
+
+.prod_ingredients_wrap a::after {
+    content: '';
+    background: url(https://cdn.shopify.com/s/files/1/0080/8229/2789/files/down-arrow_b781d6af-a419-4716-86ed-201f7a9b18f3.png?v=1641283586);
+    background-repeat: no-repeat;
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    right: -28px;
+    bottom: 0px;
+    object-fit: contain;
+    transform: rotate(-90deg);
+}
+.mprod_ingredients{
+    display: none;
+}
+.bottom__padding{
+  padding-bottom: 35px;
+}
+/* bottom padding for restoring shampoo page only */
+.product-restoring-shampoo .prod_ingredients_wrap {
+    padding-bottom: 30px;
+}
+
+@media only screen and (max-width:749px){
+    .prod_ingredients_wrap{
+        padding-top:60px;
+    }
+    .prod_ingredients_wrap .page-width{
+        padding:0;
+    }
+    .prod_ingredients_wrap.bottom_space {
+        margin-bottom: 40px;
+    }
+    .dprod_ingredients{
+        display: none;
+    }
+    .mprod_ingredients{
+        display: block;
+    }
+    .ingredients_header{
+        padding-right:1.5rem;
+        padding-left:1.5rem;
+    }
+    .prod_ingredients_wrap h1 {
+        font-size: 24px;
+        padding-bottom: 15px;
+    }
+    .mprod_ingredients {
+        padding-left:1.5rem;
+        padding-right:1.5rem;
+    }
+    .mprod_ingredients .rte {
+       padding: 20px 0;
+    }
+    .prod_ingredients_wrap a{
+        font-weight: 700;
+    }
+}
+</style>
+{% schema %}
+{
+  "name": "Product - Ingredients",
+  "tag": "section",
+  "class": "prod_ingredients spaced-section--full-width",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "background",
+      "label": "Enable Background"
+    },
+ {
+      "type": "checkbox",
+      "id": "enable_bottom_padding",
+      "label": "Enable Bottom Padding",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+        "type": "richtext",
+        "id": "text",
+        "label": "Sub Heading"
+    },
+    {
+        "type": "text",
+        "id": "all_label",
+        "label": "All Ingredients Label"
+    },
+    {
+      "type": "url",
+      "id": "all_link",
+      "label": "All Ingredients Link"
+    },
+    {
+      "type": "image_picker",
+      "id": "d_img",
+      "label": "Desktop Ingrdients Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "m_img",
+      "label": "Mobile Ingrdients Image"
+    },
+    {
+        "type": "richtext",
+        "id": "description",
+        "label": "Mobile Ingredients Text"
+    },
+    {
+        "type": "select",
+        "id": "header_width",
+        "options": [
+          {
+            "value": "small",
+            "label": "Small"
+          },
+          {
+            "value": "medium",
+            "label": "Medium"
+          },
+          {
+            "value": "large",
+            "label": "Large"
+          }
+        ],
+        "default": "small",
+        "label": "Header Width"
+    },
+    {
+        "type": "checkbox",
+        "id": "bottom_space",
+        "label": "bottom Space",
+        "default":true
+    },
+    {
+        "type": "checkbox",
+        "id": "img_full",
+        "label": "Full Width Image",
+        "default":false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product - Ingredients Section"
+    }
+  ]
+}
+{% endschema %}

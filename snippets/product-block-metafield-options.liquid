@@ -1,0 +1,86 @@
+{% comment %}
+  Product Block Metafield Options
+  This partial renders product variation options using the custom.product_variations metafield (list.product_reference type)
+  Uses the 3rd product image instead of featured image
+  
+  Compatible with schema:
+  - options_title (text): Title to display for options
+  - show_title (checkbox): Whether to show the title
+{% endcomment %}
+
+{% assign options_title = block.settings.options_title | default: "FLAVORS" %}
+
+<div class="metafield-product-variations-container">
+  {% if block.settings.show_title %}
+    <div class="metafield-variations-title text-uppercase" >
+      <p style="margin-bottom:0px;">{{ options_title }}</p>
+    </div>
+  {% endif %}
+  
+  {% if product.metafields.custom.product_variations.value != blank %}
+    <div class="metafield-variations-nav">
+      {% for variation_product in product.metafields.custom.product_variations.value %}
+        {% assign is_active = false %}
+        {% if variation_product.handle == product.handle %}
+          {% assign is_active = true %}
+        {% endif %}
+        
+        {% assign flavor_label = variation_product.title %}
+        {% if variation_product.metafields.custom.product_flavor != blank %}
+          {% assign flavor_label = variation_product.metafields.custom.product_flavor %}
+        {% endif %}
+        
+        {% comment %} Get the 3rd image if available, otherwise fallback to featured image {% endcomment %}
+        {% assign product_image = variation_product.featured_image %}
+        {% if variation_product.images[2] != blank %}
+          {% assign product_image = variation_product.images[2] %}
+        {% endif %}
+        
+        <a class="metafield-variations-item{% if is_active %} metafield-variations-active{% endif %}" 
+           href="{{ variation_product.url }}" 
+           style="background: url({{ product_image | image_url: width: 100 }}) left center no-repeat;">
+          <span>{{ flavor_label }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  {% endif %}
+</div>
+
+<style>
+  .metafield-variations-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+  }
+  .metafield-variations-item {
+    display: block;
+    align-content: center;
+    padding: 15px 15px 15px 45px;
+    border: 1px solid #0000003d;
+    color: #000;
+    border-radius: 15px;
+    font-size: 11px;
+    text-decoration: none;
+    background-blend-mode: multiply;
+    background-size: 50px !important;
+  }
+  .metafield-variations-item:hover {
+    background-color: #f3e1d7 !important;
+    cursor: pointer !important;
+  }
+  .metafield-variations-item.metafield-variations-active {
+    border: 1px solid #df6459;
+    box-shadow: 0 0 1px .5px #e15e54;
+    color: #df6459;
+    pointer-events: none;
+  }
+  @media(max-width: 550px) {
+    .metafield-variations-nav {
+      grid-template-columns: 1fr 1fr;
+    }
+    .metafield-variations-item {
+      padding: 12px 12px 12px 30px;
+      background-position: -8px center !important;
+    }
+  }
+</style>

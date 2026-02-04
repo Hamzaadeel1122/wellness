@@ -1,0 +1,448 @@
+{% comment %}
+  product: required on non-product pages, snippets only have access to globally available variables
+    by default. If the product variable is defined locally, for example inside a for each product in
+    a collection, the snippet will not have access to the product variable unless explicitly passed.
+
+  form_id: required when skio plan picker is not nested inside a form
+
+  key: optional passed in for uniqueness, defaults to product.id
+
+  start_onetime: optional to choose initial selection, defaults to true
+
+  onetime_first: optional to choose order of onetime vs subs, defaults to true
+
+  discount_format: optional, values could be 'percent' or 'absolute', defaults to 'percent'
+
+  Usage required: {% render 'skio-plan-picker' %}
+  Usage conditionally required: {% render 'skio-plan-picker', product: product, form_id: form_id %}
+  Usage optional: {% render 'skio-plan-picker', product: product, key: key, form_id: form_id, start_onetime: false, onetime_first: false, discount_format: 'absolute' %}
+{% endcomment %}
+
+{% if product.selling_plan_groups.size > 0 %}
+  {% comment %} SCRIPT {% endcomment %}
+  <script>
+    // Only loads the script if a plan picker is on the page, and only once
+    // the main element is hovered over. doesn't load multiple times if there is are multiple plan pickers.
+    // Defer loading to reduce load impact
+    if (window.skio_plan_picker_script_load === undefined) {
+      window.skio_plan_picker_script_load = true;
+
+      const script = document.createElement('script');
+      script.type = 'text/javascript';
+      script.defer = true;
+      script.src = '{{ 'skio-plan-picker.js' | asset_url }}';
+
+      window.SkioLoadJS = (e) => {
+        document.head.append(script);
+
+        document.querySelectorAll('fieldset[skio-plan-picker], [name="id"]').forEach(el =>
+          el.removeEventListener('mouseover', window.SkioLoadJS));
+      }
+
+      window.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('fieldset[skio-plan-picker], [name="id"]').forEach(el =>
+          el.addEventListener('mouseover', window.SkioLoadJS));
+      });
+    }
+
+    // Handling async load of skio-plan-picker.liquid
+    if (window.SkioPlanPicker) {
+      // Auto init
+      const autoInitPlanPickerEls = document.querySelectorAll(
+        '[skio-plan-picker][skio-auto-init]'
+      );
+      autoInitPlanPickerEls.forEach(autoInitPlanPickerEl => {
+        if (!autoInitPlanPickerEl.skio)
+          window.SkioPlanPicker({ planPickerEl: autoInitPlanPickerEl });
+      });
+    } else {
+      document.querySelectorAll('fieldset[skio-plan-picker], [name="id"]').forEach(el =>
+        el.addEventListener('mouseover', window.SkioLoadJS));
+    }
+  </script>
+
+  {{ 'skio-plan-picker.css' | asset_url | stylesheet_tag }}
+
+  {% liquid
+    assign current_variant = product.selected_or_first_available_variant
+    unless key
+      assign key = product.id
+    endunless
+    if start_onetime == null
+      assign start_onetime = false
+    endif
+    if product.requires_selling_plan
+      assign start_onetime = false
+    endif
+    if product.selected_selling_plan
+      assign start_onetime = false
+    endif
+    if onetime_first == null
+      assign onetime_first = false
+    endif
+    if discount_format == null
+      assign discount_format = 'percent'
+    endif
+  %}
+
+  <fieldset
+    class="skio-plan-picker"
+    skio-plan-picker="{{ key }}"
+    skio-auto-init
+    skio-discount-format="{{ discount_format }}"
+  >
+    {% comment %} PRODUCT JSON {% endcomment %}
+    <script type="text/json" skio-product-json>
+      {{ product | json }}
+    </script>
+
+    {% comment %} SELLING PLAN {% endcomment %}
+    {% liquid
+      if product.selected_selling_plan
+        assign selected_selling_plan_id = product.selected_selling_plan.id
+      else
+        assign selected_selling_plan_id = product.selling_plan_groups.first.selling_plans.first
+      endif
+    %}
+    <input
+      name="selling_plan"
+      type="hidden"
+      value="{% unless start_onetime %}{{ selected_selling_plan_id }}{% endunless %}"
+      {% if form_id %}
+        form="{{ form_id }}"
+      {% endif %}
+    >
+
+    {% liquid
+      if product.selected_selling_plan
+        assign price_adjustment = product.selected_selling_plan.price_adjustments.first
+      elsif start_onetime == false
+        assign price_adjustment = product.selling_plan_groups.first.selling_plans.first.price_adjustments.first
+      endif
+      if price_adjustment
+        case price_adjustment.value_type
+          when 'percentage'
+            assign discount_percent = price_adjustment.value | round
+            assign discount_absolute = current_variant.price | times: price_adjustment.value | divided_by: 100.0
+          when 'fixed_amount'
+            assign discount_percent = price_adjustment.value | times: 1.0 | divided_by: current_variant.price | times: 100.0 | round
+            assign discount_absolute = price_adjustment.value
+          when 'price'
+            assign discount_percent = current_variant.price | minus: price_adjustment.value | times: 1.0 | divided_by: current_variant.price | times: 100.0 | round
+            assign discount_absolute = current_variant.price | minus: price_adjustment.value
+        endcase
+        if discount_percent == 0
+          assign discount_text = ''
+        elsif discount_format == 'percent' or discount_format == blank
+          assign discount_text = discount_percent | append: '%'
+        else
+          assign discount_text = discount_absolute | money
+        endif
+      endif
+    %}
+    <input
+      name="properties[Discount]"
+      type="hidden"
+      value="{{ discount_text }}"
+      {% if start_onetime %}
+        disabled
+      {% endif %}
+      {% if form_id %}
+        form="{{ form_id }}"
+      {% endif %}
+    >
+
+    {% comment %} ONE TIME {% endcomment %}
+    {% capture onetimeHTML %}
+        {% unless product.requires_selling_plan %}
+          <label class="one-time-main skio-group-container skio-group-container--available{% if start_onetime %} skio-group-container--selected{% endif %}" skio-group-container>
+            <div class="input-label">
+                <input id="skio-one-time-{{ key }}" class="skio-group-input" name="skio-group-{{ key }}" 
+                type="radio" value="" skio-one-time {% if start_onetime %}checked{% endif %}>
+                <label class="skio-group-label" for="skio-one-time-{{ key }}">
+                <div class="skio-radio-svg__container">
+                    <svg class="skio-radio-svg skio-radio-svg--unchecked" height="18" width="18" viewBox="0 0 24 24" aria-hidden="true" aria-label="" role="img"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm0 22.2C6.45 22.2 1.8 17.7 1.8 12 1.8 6.3 6.3 1.8 12 1.8c5.7 0 10.2 4.5 10.2 10.2 0 5.7-4.65 10.2-10.2 10.2z"></path></svg>
+                    <svg class="skio-radio-svg skio-radio-svg--checked" height="18" width="18" viewBox="0 0 24 24" aria-hidden="true" aria-label="" role="img"><path d="M12 0a12 12 0 100 24 12 12 0 000-24zM6.37 11.61a1.25 1.25 0 011.76 0l2.37 2.36 5.37-5.35a1.25 1.25 0 011.76 1.76L10.5 17.5l-4.13-4.13a1.25 1.25 0 010-1.76z"></path></svg>
+                </div>
+                
+                <div>
+                    Buy Once
+                    <span skio-onetime-price>{{ current_variant.price | money }}</span>
+                </div>
+                </label>
+            </div>
+          </label>
+        {% endunless %}
+      {% endcapture %}
+
+    {% comment %} SUBSCRIPTIONS {% endcomment %}
+    {% capture subscriptionHTML %}
+        {% assign firstSelected = false %}
+        {% for group in product.selling_plan_groups %}
+          {% comment %} TODO: replace with check for app_id {% endcomment %}
+          {% if group.name == 'Subscription' or group.name == 'Prepaid' %}
+            {% comment %} SELLING PLAN GROUP {% endcomment %}
+            {% liquid
+              assign group_available = false
+              for allocation in current_variant.selling_plan_allocations
+                if allocation.selling_plan_group_id == group.id
+                  assign group_available = true
+                endif
+              endfor
+  
+              assign group_selected = false
+              unless start_onetime
+                if product.selected_selling_plan
+                  if group.selling_plan_selected
+                    assign group_selected = true
+                  endif
+                elsif firstSelected == false and group_available == true
+                  assign group_selected = true
+                  assign firstSelected = true
+                endif
+              endunless
+            %}
+            <label class="save-main skio-group-container{%- if group_available %} skio-group-container--available{% endif -%}
+              {%- if group_selected or start_onetime == true %} skio-group-container--selected{% endif %}" skio-group-container>
+             <div class="input-label">
+              <input id="skio-selling-plan-group-{{ forloop.index }}-{{ key }}" class="skio-group-input"
+                name="skio-group-{{ key }}"
+                type="radio" value="{{ group.id }}" {% if group_selected %}checked{% endif %}
+                skio-selling-plan-group="{{ group.id }}">
+              <label class="skio-group-label" for="skio-selling-plan-group-{{ forloop.index }}-{{ key }}">
+                <div class="skio-radio-svg__container">
+                  <svg class="skio-radio-svg skio-radio-svg--unchecked" height="18" width="18" viewBox="0 0 24 24" aria-hidden="true" aria-label="" role="img"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0zm0 22.2C6.45 22.2 1.8 17.7 1.8 12 1.8 6.3 6.3 1.8 12 1.8c5.7 0 10.2 4.5 10.2 10.2 0 5.7-4.65 10.2-10.2 10.2z"></path></svg>
+                  <svg class="skio-radio-svg skio-radio-svg--checked" height="18" width="18" viewBox="0 0 24 24" aria-hidden="true" aria-label="" role="img"><path d="M12 0a12 12 0 100 24 12 12 0 000-24zM6.37 11.61a1.25 1.25 0 011.76 0l2.37 2.36 5.37-5.35a1.25 1.25 0 011.76 1.76L10.5 17.5l-4.13-4.13a1.25 1.25 0 010-1.76z"></path></svg>
+                </div>
+                <div class="skio-text-content__container">
+                  <span>
+                    {%- if group.name == 'Subscription' -%}
+                      Subscribe & Save
+                    {%- else -%}
+                      Prepay & Save
+                    {%- endif -%}
+                  </span>
+      
+                  {% comment %} 
+                    Discount logic should match the logic in skio-plan-picker.js and probably 
+                    should match skio-cart-label.liquid
+                  {% endcomment %}
+                  {% liquid 
+                    for selling_plan in group.selling_plans
+                      assign selected = false
+                      if group.selling_plan_selected
+                        if product.selected_selling_plan.id == selling_plan.id
+                          assign selected = true
+                        endif
+                      elsif forloop.first
+                        assign selected = true
+                      endif
+      
+                      if selected
+                        assign price_adjustment = selling_plan.price_adjustments.first
+                        case price_adjustment.value_type
+                          when 'percentage'
+                            assign discount_percent = price_adjustment.value | round
+                            assign discount_absolute = current_variant.price | times: price_adjustment.value | divided_by: 100.0
+                          when 'fixed_amount'
+                            assign discount_percent = price_adjustment.value | times: 1.0 | divided_by: current_variant.price | times: 100.0 | round
+                            assign discount_absolute = price_adjustment.value
+                          when 'price'
+                            assign discount_percent = current_variant.price | minus: price_adjustment.value | times: 1.0 | divided_by: current_variant.price | times: 100.0 | round
+                            assign discount_absolute = current_variant.price | minus: price_adjustment.value
+                        endcase
+                        if discount_percent == 0
+                          assign discount_text = ''
+                        elsif discount_format == 'percent' or discount_format == blank
+                          assign discount_text = discount_percent | append: '%'
+                        else
+                          assign discount_text = discount_absolute | money
+                        endif
+      
+                        assign price = current_variant.price | minus: discount_absolute
+                      endif
+                    endfor
+                  %}
+                  <span class="skio-discount-badge">
+                    Save <span skio-discount> {{ discount_text }}</span>
+                  </span>
+                  <span class="skio-discount-price" skio-subscription-price>{{ price | money }}</span>
+      
+                  <div class="skio-frequency">
+                    <div class="delivery-text">
+                      Delivery {% if group.selling_plans.size == 1 %}{{ group.selling_plans[0].options[0].value | downcase }}{% endif %}
+                    </div>
+                    <select class="delivery-input" skio-selling-plans="{{ group.id }}" {% if group.selling_plans.size == 1 %}style="display: none;"{% endif %}>
+                      {% for plan in group.selling_plans %}
+                        {% liquid 
+                          assign selected = false
+                          if product.selected_selling_plan
+                            if product.selected_selling_plan.id == plan.id
+                              assign selected = true
+                            endif
+                          elsif forloop.first
+                            assign selected = true
+                          endif
+                        %}
+                        <option class="{% if plan.options[0].value contains "4 month" or plan.options[0].value contains "5 month" or plan.options[0].value contains "6 month" %} hidden{% endif %}" value="{{ plan.id }}" {% if selected %}selected{% endif %}>Delivered {{ plan.options[0].value | downcase }}</option>
+                      {% endfor %}
+                    </select>
+                    <svg class="custom-dropdown-icon" aria-hidden="true" focusable="false" role="presentation" viewBox="0 0 10 6">
+                      <path fill-rule="evenodd" clip-rule="evenodd" d="M9.354.646a.5.5 0 00-.708 0L5 4.293 1.354.646a.5.5 0 00-.708.708l4 4a.5.5 0 00.708 0l4-4a.5.5 0 000-.708z" fill="currentColor"></path>
+                    </svg>
+                  </div>
+                </div>
+              </label>
+            </div>
+              <ul class="delivery-list first-item-row"> 
+                <div class="combination-list">
+                    <div class="icon">
+                      {% if benefit_image_one != blank %}
+                        <img src="{{ benefit_image_one.src | image_url: width: 100}}" height="auto" width="auto">
+                      {% else %}
+                        <svg width="25" height="35" viewBox="0 0 314 314" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M117.888 26.6367C96.4424 26.6367 78.7774 44.3018 78.7774 65.7478C78.7774 70.3349 79.7414 74.6796 81.2218 78.7849H54.3329C40.4355 78.7849 27.8007 88.9256 26.7056 102.771C25.8843 113.279 31.3486 122.467 39.6663 127.317V248.266C39.6663 262.607 51.3996 274.34 65.7403 274.34H143.963V143.97C143.963 136.774 149.803 130.933 157 130.933C164.196 130.933 170.037 136.774 170.037 143.97V274.34H248.259C262.6 274.34 274.333 262.607 274.333 248.266V127.317C282.651 122.467 288.115 113.279 287.294 102.771C286.198 88.9256 273.564 78.7849 259.666 78.7849H232.777C234.258 74.6796 235.222 70.3349 235.222 65.7478C235.222 44.3018 217.557 26.6367 196.111 26.6367C186.09 26.6367 176.99 30.6017 170.037 36.8983V36.6182L168.509 38.146L157 49.6552L145.49 38.146L143.963 36.6182V36.8983C137.009 30.6017 127.909 26.6367 117.888 26.6367ZM117.888 52.7108C125.243 52.7108 130.926 58.3933 130.926 65.7478C130.926 73.1024 125.243 78.7849 117.888 78.7849C110.534 78.7849 104.851 73.1024 104.851 65.7478C104.851 58.3933 110.534 52.7108 117.888 52.7108ZM196.111 52.7108C203.465 52.7108 209.148 58.3933 209.148 65.7478C209.148 73.1024 203.465 78.7849 196.111 78.7849C188.756 78.7849 183.074 73.1024 183.074 65.7478C183.074 58.3933 188.756 52.7108 196.111 52.7108Z" fill="#E15E54"/>
+                        </svg>
+                      {% endif %}
+                    </div>              
+                    
+                    <li class="delivery-item first">{{ benefit_text_one }} </li>
+                </div>
+                <div class="combination-list">
+                    <div class="icon">
+                      {% if benefit_image_two != blank %}
+                        <img src="{{ benefit_image_two.src | image_url: width: 100}}" height="auto" width="auto">
+                      {% else %}
+                        <svg width="25" height="35" viewBox="0 0 313 314" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M156.5 13.582C144.963 13.582 134.707 18.6752 127.548 26.6191H104.377C95.4727 26.6191 89.186 35.3461 92.002 43.7811L97.8075 61.2742C98.694 63.9337 101.218 65.7302 104.02 65.7302H156.5H208.979C211.782 65.7302 214.28 63.9337 215.166 61.2742L220.997 43.7811C223.826 35.3461 217.527 26.6191 208.622 26.6191H185.451C178.293 18.6752 168.036 13.582 156.5 13.582ZM104.351 91.8043C104.351 91.8043 26.1293 131.098 26.1293 222.175C26.1293 233.061 27.4705 242.726 29.9996 251.304C36.4008 272.998 57.0586 287.36 79.6779 287.36H233.321C255.941 287.36 276.598 272.998 283 251.304C285.529 242.726 286.87 233.061 286.87 222.175C286.87 131.111 208.648 91.8043 208.648 91.8043H104.351ZM160.676 114.135H160.752C164.037 114.135 166.71 116.808 166.71 120.094V131.45C169.878 132.05 185.102 135.512 190.213 154.494C192.09 161.482 186.664 168.32 179.442 168.32C174.279 168.32 169.715 164.759 168.62 159.714C166.756 151.018 162.045 149.427 159.555 149.427C157.091 149.427 150.592 149.826 150.592 163.228C150.592 186.616 191.715 179.331 191.715 217.464C191.715 245.155 168.982 248.886 164.953 249.395V259.249C164.953 262.534 162.28 265.207 158.995 265.207C155.71 265.207 153.037 262.534 153.037 259.249V249.395C149.895 248.964 131.485 246.92 125.944 225.383C124.158 218.447 129.609 211.735 136.766 211.735H136.791C141.928 211.735 146.569 215.207 147.639 220.239C150.103 231.803 157.589 231.214 158.919 231.214C160.666 231.214 169.257 230.888 169.257 217.617C169.257 191.099 128.108 202.876 128.108 163.126C128.108 135.879 150.689 131.628 154.717 131.119V120.094C154.717 116.808 157.39 114.135 160.676 114.135Z" fill="#E15E54"/>
+                        </svg>
+                      {% endif %}
+                    </div>              
+                    <li class="delivery-item second">{{ benefit_text_two }} </li>  
+                </div>
+                <div class="combination-list">
+                    <div class="icon">
+                      {% if benefit_image_three != blank %}
+                        <img src="{{ benefit_image_three.src | image_url: width: 100}}" height="auto" width="auto">
+                      {% else %}
+                        <svg width="25" height="35" viewBox="0 0 314 314" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M157 26.6367C85.296 26.6367 26.6293 85.3034 26.6293 157.007C26.6293 228.711 85.296 287.377 157 287.377C228.703 287.377 287.37 228.711 287.37 157.007C287.37 85.3034 228.703 26.6367 157 26.6367ZM218.274 200.029C223.489 205.244 223.489 213.066 218.274 218.281C215.666 220.889 213.059 222.192 209.148 222.192C205.237 222.192 202.629 220.889 200.022 218.281L157 175.259L113.977 218.281C111.37 220.889 108.763 222.192 104.852 222.192C100.94 222.192 98.333 220.889 95.7256 218.281C90.5108 213.066 90.5108 205.244 95.7256 200.029L138.748 157.007L95.7256 113.985C90.5108 108.77 90.5108 100.948 95.7256 95.733C100.94 90.5182 108.763 90.5182 113.977 95.733L157 138.755L200.022 95.733C205.237 90.5182 213.059 90.5182 218.274 95.733C223.489 100.948 223.489 108.77 218.274 113.985L175.252 157.007L218.274 200.029Z" fill="#E15E54"/>
+                        </svg>
+                      {% endif %}
+                    </div> 
+          
+                    <li class="delivery-item third">{{ benefit_text_three }}</li>         
+                </div>    
+      </ul> 
+
+            </label>
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+
+    {% if onetime_first == true %}
+      {{ onetimeHTML }}
+      {{ subscriptionHTML }}
+    {% else %}
+      {{ onetimeHTML }}
+      {{ subscriptionHTML }}
+    {% endif %}
+  </fieldset>
+{% endif %}
+
+{% style %}
+  .delivery-list {
+    display: flex;
+    column-gap: 5px;
+    flex-direction: row;
+  }
+  .delivery-list li {
+    text-align: start;
+    padding-left: 0px;
+    width: 100%;
+    list-style: none !important;
+    padding-bottom: 0;
+    padding-top: 6px !important;
+    position: unset;
+  }
+  .delivery-list .combination-list {
+    display: flex;
+    column-gap: 5px;
+  }
+  .subscription_area .delivery-list.first-item-row {
+    width: 100%;
+    margin-top: 0%;
+    margin-bottom: 2%;
+    margin-left: 4%;
+    position: relative !important;
+    padding: 0;
+    column-gap: 20px;
+  }
+  .skio-group-container--available .skio-radio-svg__container {
+    display: none;
+  }
+
+  .skio-group-container--selected .skio-radio-svg__container {
+    display: none;
+  }
+  .skio-group-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .skio-group-input {
+    display: block;
+  }
+
+  .input-label {
+    display: flex;
+    gap: 20px;
+    align-items: baseline;
+  }
+  input[type='radio']:checked {
+    accent-color: #e15e54 !important;
+  }
+
+  .skio-group-container--available {
+    position: relative;
+    border: 1px solid #0000003d;
+    padding: 20px 30px;
+    min-width: 200px;
+    border-radius: 15px;
+    display: block;
+    font-size: 15px;
+    display: flex;
+    padding: 15px 15px 15px 15px;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  #shopify-section-{{ section.id }} .save-main.skio-group-container--selected{
+    background-color: {{ selected-plan-background-color }};
+  }
+  #shopify-section-{{ section.id }} .one-time-main.skio-group-container--selected{
+  border: 1px solid #e15e54;
+  }
+  .skio-frequency .delivery-text {
+    display: none;
+  }
+  .skio-frequency .delivery-input {
+    width: 320px !important;
+    margin-left: 4%;
+    cursor: pointer;
+    padding-left: 12px;
+    padding-top: 2px;
+    height: 33px !important;
+    background: #fff 0% 0% no-repeat padding-box;
+    box-shadow: 0 0 #e15e54;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    opacity: 1;
+    position: relative;
+    right: 18px;
+  }
+{% endstyle %}
+
+                      

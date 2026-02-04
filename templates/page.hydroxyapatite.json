@@ -1,0 +1,158 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "page_content_tY8WW6": {
+      "type": "page-content",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "768",
+        "text_align": "text-center",
+        "show_title": false,
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_JRXRKM": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_GpcTjD": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Your teeth are made of hydroxyapatite. Your toothpaste should be, too.",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Hydroxyapatite is what makes teeth and bones resistant to bending or breaking. Fun fact: your teeth are tougher than your bones, thanks to enamel being loaded with hydroxyapatite. That’s the kind of power you want in your toothpaste.Hydroxyapatite toothpaste is a natural, biomimetic alternative to fluoride, making it a safer, smarter choice for the whole family. Fluoride isn’t the only way to protect your teeth anymore.<\/p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_U34t7B": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify:\/\/shop_images\/Rectangle_19260.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify:\/\/shop_images\/Rectangle_19260_02042d48-789b-48a0-a83a-791b0455b8ee.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": "img-thumbnail"
+          }
+        }
+      },
+      "block_order": [
+        "text_GpcTjD",
+        "image_U34t7B"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1\/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_hRKUQp": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_RVjE76": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify:\/\/shop_images\/Frame_11.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify:\/\/shop_images\/Frame_11.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": "img-thumbnail"
+          }
+        },
+        "text_4mkair": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "What Is Micro-Hydroxyapatite?",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>It’s a natural mineral your teeth already know and love. Micro-hydroxyapatite is a natural, biomimetic mineral and it’s actually what your teeth are made of. It makes up about 97% of your enamel, helping teeth stay strong, smooth, and healthy.The “micro” part means the particles are tiny, so they can easily fill in the microscopic cracks and crevices in the teeth and help rebuild enamel where it needs it most.<\/p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_RVjE76",
+        "text_4mkair"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1\/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    }
+  },
+  "order": [
+    "page_content_tY8WW6",
+    "image_with_text_JRXRKM",
+    "image_with_text_hRKUQp"
+  ]
+}

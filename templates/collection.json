@@ -1,0 +1,99 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+ {
+  "sections": {
+    "template-collection": {
+      "type": "template-collection",
+      "settings": {
+        "container": "container",
+        "text_align": "text-center",
+        "limit": 42,
+        "enable_infinite_pagination": true,
+        "infinite_pagination_trigger": "scroll",
+        "show_filters": false,
+        "filters_btn_color": "btn-outline-secondary",
+        "filters_expanded": false,
+        "show_sort_by": true,
+        "show_scroll_top_btn": true,
+        "scroll_top_btn_color": "btn-secondary",
+        "show_breadcrumbs": true,
+        "hide_out_of_stock_products": true,
+        "show_collection_img": false,
+        "img_opacity": 0.3,
+        "img_blur": 0,
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 9,
+        "show_collection_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "collections_menu": "",
+        "collections_menu_img_orientation": "landscape",
+        "collections_menu_align": "justify-content-center",
+        "breakpoint_xs": 2,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3
+      }
+    },
+    "faq_widget_dPpdG7": {
+      "type": "faq-widget",
+      "blocks": {
+        "text_bjqaJ4": {
+          "type": "text",
+          "settings": {
+            "faq_heading": "faq 1",
+            "faq_content": "<p>bjk gui guyguy fuyfuygj</p>"
+          }
+        },
+        "text_kaFLq4": {
+          "type": "text",
+          "settings": {
+            "faq_heading": "test 2",
+            "faq_content": "<p>ghjug ug guii </p>"
+          }
+        },
+        "text_H9YeLy": {
+          "type": "text",
+          "settings": {
+            "faq_heading": "test 3",
+            "faq_content": "<p>gig uiui</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_bjqaJ4",
+        "text_kaFLq4",
+        "text_H9YeLy"
+      ],
+      "disabled": true,
+      "settings": {
+        "vertical_offset": 270,
+        "accordion_style": "accordion-fancy",
+        "open_first_item": true,
+        "popup_btn_text": "faq",
+        "faq_popup_title": "testing",
+        "faq_title_font_size_mobile": 4,
+        "faq_title_font_size_desktop": 4,
+        "detail": "<p>reviewhjkhjkhjjk</p>",
+        "faq_description_font_size_mobile": 2,
+        "faq_description_font_size_desktop": 2,
+        "show_stars": true,
+        "view_more_text": "",
+        "view_more_link": ""
+      }
+    }
+  },
+  "order": [
+    "template-collection",
+    "faq_widget_dPpdG7"
+  ]
+}

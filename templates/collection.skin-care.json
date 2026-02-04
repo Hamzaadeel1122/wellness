@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-collection": {
+      "type": "template-collection",
+      "settings": {
+        "add-collection-img-width": true,
+        "container": "container",
+        "text_align": "text-center",
+        "limit": 42,
+        "enable_infinite_pagination": true,
+        "infinite_pagination_trigger": "scroll",
+        "show_filters": false,
+        "filters_btn_color": "btn-outline-secondary",
+        "filters_expanded": false,
+        "show_sort_by": true,
+        "show_scroll_top_btn": true,
+        "scroll_top_btn_color": "btn-secondary",
+        "show_breadcrumbs": true,
+        "hide_out_of_stock_products": true,
+        "show_collection_img": false,
+        "img_opacity": 0.3,
+        "img_blur": 0,
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 9,
+        "show_collection_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "collections_menu": "",
+        "collections_menu_img_orientation": "square",
+        "collections_menu_align": "justify-content-center",
+        "breakpoint_xs": 2,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 2,
+        "breakpoint_xl": 2,
+        "breakpoint_xxl": 2
+      }
+    },
+    "c0d30568-1387-4780-a544-0eb43df127be": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "About Our Skin Care Collection",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 7,
+        "description": "<p>The Wellnesse Skin Care collection includes a few products designed to support a healthy and balanced skin microbiome. The best-selling Mineral Deodorant is gentle, yet effective, and is crafted with natural ingredients that neutralize odor without disrupting the skin microbiome. Deodorants that use aluminum or large amounts of baking soda can cause clogged pores and underarm irritation. The Mineral Deodorant, on the other hand, works to nourish the skin with coconut oil, shea butter, jojoba oil, and aloe vera. Additional ingredients such as Tapioca Starch and Zinc Ricinoleate work to naturally absorb the moisture and allow the sweat ducts to function normally while keeping the skin dry. Why opt for conventional toxic deodorants when our Mineral Deodorant works just as hard to offer a clean, natural solution for long-lasting freshness?</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 10,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "template-collection",
+    "c0d30568-1387-4780-a544-0eb43df127be"
+  ]
+}

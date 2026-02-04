@@ -1,0 +1,163 @@
+{% schema %}
+{
+  "name": "Fluoride Free Promo",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "promo_image",
+      "label": "Promo Image"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Help your patients make the right choice. Fluoride-free, effective, and gentle."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "You'll appreciate having a fluoride-free option on hand for patients who ask you for a recommendation. Try it today and experience the benefits first hand—because the best recommendations come from personal experience."
+    },
+    {
+      "type": "textarea",
+      "id": "post_description",
+      "label": "Post Description"
+    },
+    {
+      "type": "textarea",
+      "id": "post_link_description",
+      "label": "Post Link Description"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Link URL"
+    },
+    {
+      "type": "text",
+      "id": "link_text",
+      "label": "Link Text",
+      "default": "Wholesale form"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#0f4c5c"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#fff"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#e63946"
+    },
+    {
+      "type": "color",
+      "id": "link_color",
+      "label": "Link Color",
+      "default": "#e63946"
+    }
+  ],
+  "presets": [
+        {
+            "name": "custom-promo",
+            "category": "custom-promo"
+        }
+    ]
+}
+{% endschema %}
+
+<style>
+.fluoride-free-promo {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: {{ section.settings.background_color }};
+  color: {{ section.settings.text_color }};
+  height: auto;
+  min-height: 300px;
+  justify-content: end;
+}
+
+.promo-text {
+  flex: 1;
+  margin-right: 20px;
+  max-width: 800px;
+  padding-left: 50px;
+  padding-top: 33px;
+}
+
+.fluoride-free-promo p {
+  font-size: 16px;
+}
+
+.promo-text h2 {
+  color: #e15e54;
+  font-size: 28px;
+}
+
+.promo-text a {
+  color: {{ section.settings.link_color }};
+  text-decoration: underline;
+}
+
+.promo-image {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  justify-content: center;
+}
+
+.promo-image img {
+  max-width: 100%;
+  height: 300px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .fluoride-free-promo {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    padding: 20px;
+  }
+  .promo-text h2
+  {
+  font-size: 23px;
+  }
+
+  .promo-text {
+    margin-right: 0;
+    max-width: 100%;
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .promo-image img {
+    height: auto;
+  }
+}
+</style>
+
+<div class="fluoride-free-promo">
+  <div class="promo-text">
+    <h2>{{ section.settings.heading }}</h2>
+    <p>{{ section.settings.description }}</p>
+    <p></p>
+    <p>{{ section.settings.post_description }} <a href="{{ section.settings.link }}">{{ section.settings.link_text }}</a>{{section.settings.post_link_description}} </p>
+  </div>
+  <div class="promo-image">
+    <img src="{{ section.settings.promo_image | img_url: '600x' }}" alt="Dentist holding toothpaste" width="600" height="auto">
+  </div>
+</div> 
+
+
+

@@ -1,0 +1,2179 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "promo_about_pfMiNt": {
+      "type": "promo-about",
+      "custom_css": [
+        "@media screen and (min-width: 768px) {h2 {text-align: center; vertical-align: middle; }}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "container": "container",
+        "title": "Our Commitment to Safe & Transparent Oral Care",
+        "seo_heading": "h1",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 8,
+        "subtitle": "",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "image": "shopify://shop_images/1x_1cde6634-c323-402e-b8aa-af82085209b3.webp",
+        "img_width": "1200",
+        "img_height": "600",
+        "img_crop": "center",
+        "video": "",
+        "autoplay": true,
+        "loop": true,
+        "muted": false,
+        "controls": true,
+        "description_left": "<p>At Wellnesse, we believe that trust begins with transparency. As a family-founded business, we understand how important it is to find products that are safe for the whole family. That’s why we prioritize frequent and rigorous testing on our toothpaste and oral care products and share those results with those who matter the most - You!</p>",
+        "description_left_color": "#000000",
+        "description_left_alignment_mobile": "center",
+        "description_right": "",
+        "description_right_color": "#000000",
+        "description_right_alignment_mobile": "left",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 3,
+        "access_guests": true,
+        "access_members": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_list_BderJD": {
+      "type": "image-list",
+      "blocks": {
+        "item_XY7HpW": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/1_55e721b0-8f19-4b81-ae58-09f95ba256ac.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Whitening Toothpaste",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_qHB66J": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/2_0609a8a3-a232-4ae2-b1a6-a96c7f31a54d.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Strawberry Toothpaste",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_4KTkrC": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/4_685c62db-a8c2-44e5-8f0a-d8060749c330.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Charcoal Toothpaste",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_Ri7Ctw": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/3_db35c1f4-d2ae-4bed-b710-275819181e34.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Cinnamint Toothpaste",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_3H4xfj": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/5_f78134f4-921e-4f30-9b8e-9b05007482bb.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Mint Oral Probiotics",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_P9NVdp": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/6_47ce4a23-6894-449b-a1dc-f0b016b034d1.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Raspberry Lemonade Oral Probiotics",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_9CCGDK": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/7_0977b6f0-0a10-4740-ab73-f07ed59644d0.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Balance Mouth Blend",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        }
+      },
+      "block_order": [
+        "item_XY7HpW",
+        "item_qHB66J",
+        "item_4KTkrC",
+        "item_Ri7Ctw",
+        "item_3H4xfj",
+        "item_P9NVdp",
+        "item_9CCGDK"
+      ],
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Review Test Results by Product",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Simply select the product you'd like to review below.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "animation": "animate__fadeInRight",
+        "animation_speed": "animate__fast",
+        "breakpoint_xs": 2,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 4,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "gap_xs": 4,
+        "gap_sm": 6,
+        "gap_lg": 8,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0,
+        "link_behavior": "button"
+      }
+    },
+    "image_with_text_7XYinb": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_CrghtU": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Wellnesse_Toothpaste_and_Mints-2.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/unnamed-04_1_34620c49-6542-474f-bd07-e60a71658e70.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_cMrUYL": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Why Testing Matters",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Your health and well-being are our top priorities. Many oral care products on the market may contain harmful contaminants that go unnoticed. To ensure that every product we offer is safe for you and your family, we conduct thorough testing for:</p><ul><li><strong>Heavy Metals</strong>: Trace metals like lead and mercury can often be present in raw materials as they exist in our natural environment. To ensure that our products meet (and exceed!) all FDA and EU regulations, we send all new products for testing.</li><li><strong>PFAs</strong>: This has been a growing sector of testing and has been receiving more attention over the past few years. Because PFAs is found worldwide, we test our products to ensure any levels are zero and/or non-detectable. </li><li><strong>Mold & Microbial Contaminants</strong>: We screen for mold, yeast, e.coli, salmonella, and other harmful bacteria to guarantee product purity.</li><li><strong>Additional Contaminants</strong>: We continuously review industry best practices to test for any emerging concerns.</li></ul>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_CrghtU",
+        "text_cMrUYL"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 7,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "richtext_8K3WaH": {
+      "type": "richtext",
+      "custom_css": [],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-start",
+        "title": "Our Testing Process",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>We partner with independent, accredited laboratories to perform third-party testing on all product regularly. </p><p><strong>Our Promise to You</strong></p><p>We are committed to full transparency, and we make our test results available to our customers. You can view our latest batch reports below to see exactly what goes into the products you and your family use every day.</p><p>By choosing Wellnesse, you’re choosing an oral care brand that prioritizes safety, honesty, and quality above all else. Thank you for trusting us with your family’s health.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_collapse_TaF4fV": {
+      "type": "richtext-collapse",
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "max_width": "768",
+        "btn_text": "See Full Text of ecomify",
+        "btn_color": "btn-primary",
+        "btn_size": "",
+        "description": "<p>Take your e-commerce game to the next level with Ecomify™ - where convenience and innovation come together.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 4,
+        "description_color": "#000000",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 6,
+        "pb": 3,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_rYYDLq": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_kRYHAE": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Whitening Toothpaste",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_zQFxrQ": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu/gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu/gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_wU46Cg": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_ncWwLR": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_3zEwKg": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_W7Pa6L": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_fNyjTW": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_xNbNK3": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.35 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_QqnkAy": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "< 0.08 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_bTt9j4": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_BcT7kJ": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_kRYHAE",
+        "item_zQFxrQ",
+        "item_wU46Cg",
+        "item_ncWwLR",
+        "item_3zEwKg",
+        "item_W7Pa6L",
+        "item_fNyjTW",
+        "item_xNbNK3",
+        "item_QqnkAy",
+        "item_bTt9j4",
+        "item_BcT7kJ"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Whitening Toothpaste Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_MrwKBz": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_6hpNqL": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Strawberry Toothpaste",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_MWGkkx": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu/gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu/gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_JyakGP": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_DXpqdQ": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_6QNa3U": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_7wiYbP": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_RBCeWA": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_gz7WhD": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.21 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_TQVGT3": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "0.10 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_9UjaUQ": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_6GrRDx": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_6hpNqL",
+        "item_MWGkkx",
+        "item_JyakGP",
+        "item_DXpqdQ",
+        "item_6QNa3U",
+        "item_7wiYbP",
+        "item_RBCeWA",
+        "item_gz7WhD",
+        "item_TQVGT3",
+        "item_9UjaUQ",
+        "item_6GrRDx"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Strawberry Toothpaste Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_HViPYB": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_yBtcyq": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Charcoal Toothpaste",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_tBftqf": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu/gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu/gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_z4ppAh": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_gyzAnN": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_AFGnBh": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_cxMEGE": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_tyNt3b": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_BBfBBc": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.439 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_b7pcbA": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "<0.1 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_XhdWYb": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "<0.05 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_biJjaa": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "<0.05 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_yBtcyq",
+        "item_tBftqf",
+        "item_z4ppAh",
+        "item_gyzAnN",
+        "item_AFGnBh",
+        "item_cxMEGE",
+        "item_tyNt3b",
+        "item_BBfBBc",
+        "item_b7pcbA",
+        "item_XhdWYb",
+        "item_biJjaa"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Charcoal Toothpaste Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_wTXwba": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_Ab4Xqy": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Cinnamint Toothpaste",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_DkLEcy": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu / gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu / gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_FXXaYf": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_tqCBiB": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_4fgMBw": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_pn4W4r": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_zEdekg": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_mGyWJN": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.488 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_ncKNeB": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "0.157 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_nBcYWr": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "<0.05 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_KixLnH": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "<0.05 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_Ab4Xqy",
+        "item_DkLEcy",
+        "item_FXXaYf",
+        "item_tqCBiB",
+        "item_4fgMBw",
+        "item_pn4W4r",
+        "item_zEdekg",
+        "item_mGyWJN",
+        "item_ncKNeB",
+        "item_nBcYWr",
+        "item_KixLnH"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Cinnamint Toothpaste Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_KNMVpE": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_xy8qpG": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Mint Oral Probiotics",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_XUW6wM": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu / gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu / gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_DqY4NY": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_C7zVmT": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_8UeKPb": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_hnf9Kb": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_6cUmyz": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_t3BQ6i": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.0984 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_3XHJ7b": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_qeUqne": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_8N8dHp": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_xy8qpG",
+        "item_XUW6wM",
+        "item_DqY4NY",
+        "item_C7zVmT",
+        "item_8UeKPb",
+        "item_hnf9Kb",
+        "item_6cUmyz",
+        "item_t3BQ6i",
+        "item_3XHJ7b",
+        "item_qeUqne",
+        "item_8N8dHp"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Mint Flavored Oral Probiotics Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_EArX3a": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_DY4Q3n": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Raspberry Lemonade Oral Probiotics",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_agbfQj": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "< 10 cfu / gm",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu / gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_A3tDpi": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_QrahTH": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_DKkGn3": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_cifiT7": {
+          "type": "item",
+          "settings": {
+            "title": "PFAS",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_3arggy": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "None Detected",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_7QNQC7": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.0125 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_dD8i64": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_zqKEMV": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_6Gy4ET": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "< 0.01 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_DY4Q3n",
+        "item_agbfQj",
+        "item_A3tDpi",
+        "item_QrahTH",
+        "item_DKkGn3",
+        "item_cifiT7",
+        "item_3arggy",
+        "item_7QNQC7",
+        "item_dD8i64",
+        "item_zqKEMV",
+        "item_6Gy4ET"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "text_align": "text-center",
+        "title": "Raspberry Lemonade Flavored Oral Probiotics Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_89HDq9": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_XGRKn7": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Balanced Mouth Blend",
+            "cell_3": "Test Limit",
+            "cell_4": "",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_hehywc": {
+          "type": "item",
+          "settings": {
+            "title": "Yeast / Mold",
+            "cell_2": true,
+            "cell_2_text": "None detected",
+            "cell_3": true,
+            "cell_3_text": "< 20 cfu / gm",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_gwKb9z": {
+          "type": "item",
+          "settings": {
+            "title": "E. Coli",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_UdefNU": {
+          "type": "item",
+          "settings": {
+            "title": "Staphylococcus aureus",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_HwXq44": {
+          "type": "item",
+          "settings": {
+            "title": "Salmonella",
+            "cell_2": true,
+            "cell_2_text": "Absent",
+            "cell_3": true,
+            "cell_3_text": "Absent",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_zqbH4U": {
+          "type": "item",
+          "settings": {
+            "title": "PFOS",
+            "cell_2": true,
+            "cell_2_text": "< 3.0 PPB",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_byiEHJ": {
+          "type": "item",
+          "settings": {
+            "title": "PFOA",
+            "cell_2": true,
+            "cell_2_text": "< 3.0 PPB",
+            "cell_3": true,
+            "cell_3_text": "0.025 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_NmTcRW": {
+          "type": "item",
+          "settings": {
+            "title": "Lead",
+            "cell_2": true,
+            "cell_2_text": "0.026 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_tmQMrT": {
+          "type": "item",
+          "settings": {
+            "title": "Arsenic",
+            "cell_2": true,
+            "cell_2_text": "0.008 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.5 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_W6iLNe": {
+          "type": "item",
+          "settings": {
+            "title": "Cadmium",
+            "cell_2": true,
+            "cell_2_text": "0.002 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_fraKB7": {
+          "type": "item",
+          "settings": {
+            "title": "Mercury",
+            "cell_2": true,
+            "cell_2_text": "0.043 PPM",
+            "cell_3": true,
+            "cell_3_text": "0.1 PPM",
+            "cell_4": false,
+            "cell_4_text": "",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_XGRKn7",
+        "item_hehywc",
+        "item_gwKb9z",
+        "item_UdefNU",
+        "item_HwXq44",
+        "item_zqbH4U",
+        "item_byiEHJ",
+        "item_NmTcRW",
+        "item_tmQMrT",
+        "item_W6iLNe",
+        "item_fraKB7"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Balanced Mouth Blend Test Results",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>A comprehensive look at our clinical test results.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-body text-body",
+        "table_bordered": true,
+        "table_border_color": "",
+        "table_thead_color": "",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "advanced_image_with_text_LNQXNY": {
+      "type": "advanced-image-with-text",
+      "blocks": {
+        "item_d6ecRj": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/we_re-real-graphics_2x_11zon_f5fc665a-fc6c-4034-8229-ef7c79c0d3fa.png",
+            "img_width": "1000",
+            "img_height": "1000",
+            "img_thumbnail": "",
+            "shadow": "shadow-none"
+          }
+        }
+      },
+      "block_order": [
+        "item_d6ecRj"
+      ],
+      "custom_css": [
+        "h4 {color: #df6459;}"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_image_desktop": "shopify://shop_images/real-bg-image_2x_12016f48-1b57-4a5d-a595-8aa9fbfad533.png",
+        "bg_image_mobile": "shopify://shop_images/real-bg-image_2x_11zon.png",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "media_align": "flex-row",
+        "text_align_mobile": "text-center",
+        "text_align_desktop": "text-lg-start",
+        "subtitle": "",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<h4><strong>Reliable</strong></h4><p>Only the best ingredients will do.</p><h4><strong>Empathetic</strong></h4><p>To our customers' wellbeing and true needs.</p><h4><strong>Accountable</strong></h4><p>We never create a product that we don't believe in.</p><h4><strong>Loyal</strong></h4><p>To our people & to our planet.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 3,
+        "btn_text": "SHOP NOW",
+        "btn_url": "shopify://collections/oral-care",
+        "btn_color": "btn-primary",
+        "btn_size": "",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "eg_counter_UNmac8": {
+      "type": "eg-counter",
+      "blocks": {
+        "word_cMiwNB": {
+          "type": "word",
+          "settings": {
+            "text": "MORE"
+          }
+        },
+        "word_A3dehf": {
+          "type": "word",
+          "settings": {
+            "text": "THAN A"
+          }
+        },
+        "word_c7bCRm": {
+          "type": "word",
+          "settings": {
+            "text": "MILLION"
+          }
+        },
+        "word_yRbm6n": {
+          "type": "word",
+          "settings": {
+            "text": "TUBES"
+          }
+        },
+        "word_gBfRXF": {
+          "type": "word",
+          "settings": {
+            "text": "SOLD"
+          }
+        }
+      },
+      "block_order": [
+        "word_cMiwNB",
+        "word_A3dehf",
+        "word_c7bCRm",
+        "word_yRbm6n",
+        "word_gBfRXF"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Our Best-Selling Whitening Toothpaste",
+        "heading_custom": true,
+        "heading_font": "poppins_n4",
+        "heading_size": 48,
+        "heading_size_mobile": 32,
+        "heading_height": 130,
+        "heading_align": "center",
+        "counter_mt": 32,
+        "counter_delay": 3.5,
+        "counter_card_radius": 16,
+        "counter_card_radius_mobile": 10,
+        "counter_custom": true,
+        "counter_font": "poppins_n4",
+        "text": "At Wellnesse, we create safe, high quality and responsibly sourced personal care products, with the goal of maximizing economic, environmental, and social value for our customers, communities, and planet.",
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 22,
+        "text_size_mobile": 20,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 32,
+        "heading_color": "#000000",
+        "card_bg_color": "#333232",
+        "card_text_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#e9ecef",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "featured_products_3X7iwB": {
+      "type": "featured-products",
+      "blocks": {
+        "block_WazecF": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "charcoal-toothpaste",
+              "toothpaste",
+              "concentrated-mouthwash",
+              "floss-picks",
+              "probiotic-mints"
+            ],
+            "collection": "",
+            "limit": 6,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_WazecF"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-center",
+        "title": " MOST POPULAR ",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 2,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "promo_about_pfMiNt",
+    "image_list_BderJD",
+    "image_with_text_7XYinb",
+    "richtext_8K3WaH",
+    "richtext_collapse_TaF4fV",
+    "comparison_table_rYYDLq",
+    "comparison_table_MrwKBz",
+    "comparison_table_HViPYB",
+    "comparison_table_wTXwba",
+    "comparison_table_KNMVpE",
+    "comparison_table_EArX3a",
+    "comparison_table_89HDq9",
+    "advanced_image_with_text_LNQXNY",
+    "eg_counter_UNmac8",
+    "featured_products_3X7iwB"
+  ]
+}

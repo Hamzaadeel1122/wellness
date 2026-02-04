@@ -1,0 +1,247 @@
+<link href="{{ 'offer-banner-style.css' | asset_url }}" rel="stylesheet">
+
+{% style %}
+  {% if section.settings.use_bg_color != blank %}
+    .toothpaste-banner__slider {
+      background-color: {{ section.settings.bg_color }};
+    }
+  {% elsif section.settings.bg != blank %}
+    .toothpaste-banner__slider{
+      background-image: url({{ section.settings.bg | img_url: '1800x' }});
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+    }
+  {% endif %}
+  {% if section.settings.banner_style_2 %}
+    .toothpaste-banner__slider img {
+      border-radius: 40px;
+    }
+  {% endif %}
+  {% comment %} end if style no.2 is checked {% endcomment %}
+  @media screen and (max-width: 767px){
+    {% if section.settings.use_bg_color != blank %}
+      .toothpaste-banner__slider {
+        background-color:{{ section.settings.mobile_bg_color }};
+      }
+    {% endif %}
+  }
+{% endstyle %}
+
+{% if section.blocks.size > 1 %}
+  <div class="toothpaste_slider_wrap ">
+{% endif %}
+
+{%- for block in section.blocks -%}
+  <div class="hero_slider_item">
+    <div class="hero_slider_item_inner {% if section.settings.banner_style_2 %} banner--style_2 {% endif %}">
+      <div class="custom-hero-banner-offer toothpaste-banner_content">
+        <h5>{{ block.settings.sub_heading }}</h5>
+        {% if block.settings['add-built-in-banner-heading'] %}
+          <h1>{{ block.settings.heading }}</h1>
+        {% endif %}
+        {% if block.settings['add-custom-banner-heading'] %}
+          <div class="custom-heading-main">
+            <span class="banner-pre-heading">{{ block.settings['banner-pre-heading'] }}</span>
+            <span class="banner-post-heading">{{ block.settings['banner-post-heading'] }}</span>
+          </div>
+        {% endif %}
+        <p>{{ block.settings.text }}</p>
+        <div class="hero_slider_btns">
+          {% if block.settings.link1 != blank %}
+            <a href="{{ block.settings.link1 }}" class="btn btn-primary">{{ block.settings.button_label1 }}</a>
+          {% endif %}
+          {% if block.settings.link2 != blank %}
+            <a href="{{ block.settings.link2 }}">{{ block.settings.button_label2 }}</a>
+          {% endif %}
+        </div>
+      </div>
+      <div
+        class="hero_slider_img"
+        style="max-width: {% if section.settings.make_text_full_width and block.settings.image == blank and block.settings.m_image == blank %}0{% else %}{{block.settings.image_max_width}}{% endif %}px;"
+      >
+        <picture>
+          {% assign img = block.settings.image %}
+          <source
+            media="(min-width:750px)"
+            srcset="
+              {%- if img.width >= 375 -%}{{ img | image_url: width: 375 }} 375w,{%- endif -%}
+              {%- if img.width >= 550 -%}{{ img | image_url: width: 550 }} 550w,{%- endif -%}
+              {%- if img.width >= 750 -%}{{ img | image_url: width: 750 }} 750w,{%- endif -%}
+              {%- if img.width >= 1100 -%}{{ img | image_url: width: 1100 }} 1100w,{%- endif -%}
+              {%- if img.width >= 1500 -%}{{ img | image_url: width: 1500 }} 1500w,{%- endif -%}
+              {%- if img.width >= 1780 -%}{{ img | image_url: width: 1780 }} 1780w,{%- endif -%}
+              {%- if img.width >= 2000 -%}{{ img | image_url: width: 2000 }} 2000w,{%- endif -%}
+              {%- if img.width >= 3000 -%}{{ img | image_url: width: 3000 }} 3000w,{%- endif -%}
+              {%- if img.width >= 3840 -%}{{ img | image_url: width: 3840 }} 3840w,{%- endif -%}
+              {{ img | image_url }} {{ img.width }}w
+            "
+
+            sizes="(min-width: {{ settings.page_width }}px) {{ settings.page_width | minus: 100 | divided_by: 2 }}px, (min-width: 750px) calc(50vw - 130px), calc(100vw - 55px)"
+            alt="{{ img.alt | escape }}"
+            width="{{ img.width }}"
+            height="{{ img.width | divided_by: img.aspect_ratio }}"
+            src="{{ img | image_url }}"
+          >
+          {% if block.settings.m_image != blank %}
+            <img
+              alt="{{ block.settings.m_image.alt | escape }}"
+              width="{{ block.settings.m_image.width }}"
+              height="{{ block.settings.m_image.width | divided_by: block.settings.m_image.aspect_ratio }}"
+              src="{{ block.settings.m_image | image_url }}"
+            >
+          {% endif %}
+        </picture>
+      </div>
+    </div>
+  </div>
+{%- endfor -%}
+{% if section.blocks.size > 1 %}
+  </div>
+{% endif %}
+{% schema %}
+{
+  "name": "Toothpaste-banner",
+  "tag": "section",
+  "class": "hero_slider toothpaste-banner__slider spaced-section spaced-section--full-width",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "bg",
+      "label": "Background Image"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_bg_color",
+      "label": "Use Background Color",
+      "default": false
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background Color"
+    },
+    {
+      "type": "color",
+      "id": "mobile_bg_color",
+      "label": "Mobile Background Color"
+    },
+    {
+      "type": "checkbox",
+      "id": "banner_style_2",
+      "label": "Banner Style 2",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "make_text_full_width",
+      "label": "Make text full width",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "slide",
+      "limit": 5,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "m_image",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "range",
+          "id": "image_max_width",
+          "min": 300,
+          "max": 1400,
+          "step": 25,
+          "unit": "px",
+          "label": "Image Max Width",
+          "default": 1400
+        },
+        {
+          "type": "text",
+          "id": "sub_heading",
+          "default": "Sub Heading",
+          "label": "Sub Heading"
+        },
+        {
+          "type": "checkbox",
+          "id": "add-built-in-banner-heading",
+          "default": true,
+          "label": "Add built-in banner heading"
+        },
+        {
+          "type": "textarea",
+          "id": "heading",
+          "default": "Heading",
+          "label": "Heading"
+        },
+        {
+          "type": "checkbox",
+          "id": "add-custom-banner-heading",
+          "default": false,
+          "label": "Add custom banner heading"
+        },
+        {
+          "type": "text",
+          "id": "banner-pre-heading",
+          "label": "Banner pre heading"
+        },
+        {
+          "type": "text",
+          "id": "banner-post-heading",
+          "label": "Banner post heading"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "default": "Tell your brand's story through images",
+          "label": "Text Area"
+        },
+        {
+          "type": "text",
+          "id": "button_label1",
+          "default": "Button label1",
+          "label": "Button Label ",
+          "info": "First Button label"
+        },
+        {
+          "type": "url",
+          "id": "link1",
+          "label": "Button Link"
+        },
+        {
+          "type": "text",
+          "id": "button_label2",
+          "default": "Button label",
+          "label": "Button Label 2",
+          "info": "Second Button label"
+        },
+        {
+          "type": "url",
+          "id": "link2",
+          "label": "Button Link"
+        }
+      ],
+      "limit": 5
+    }
+  ],
+  "presets": [
+    {
+      "name": "Toothpaste-banner",
+      "blocks": [
+        {
+          "type": "slide"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

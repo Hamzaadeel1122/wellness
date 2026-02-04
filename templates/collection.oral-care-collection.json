@@ -1,0 +1,952 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-collection": {
+      "type": "template-collection",
+      "disabled": true,
+      "settings": {
+        "add-collection-img-width": false,
+        "container": "container",
+        "text_align": "text-center",
+        "limit": 42,
+        "enable_infinite_pagination": true,
+        "infinite_pagination_trigger": "scroll",
+        "show_filters": false,
+        "filters_btn_color": "btn-outline-secondary",
+        "filters_expanded": false,
+        "show_sort_by": true,
+        "show_scroll_top_btn": true,
+        "scroll_top_btn_color": "btn-secondary",
+        "show_breadcrumbs": true,
+        "hide_out_of_stock_products": true,
+        "show_collection_img": false,
+        "img_opacity": 0.3,
+        "img_blur": 0,
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 9,
+        "show_collection_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "collections_menu": "",
+        "collections_menu_img_orientation": "landscape",
+        "collections_menu_align": "justify-content-center",
+        "breakpoint_xs": 2,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3
+      }
+    },
+    "hero_banner_QX3AmY": {
+      "type": "hero-banner",
+      "blocks": {
+        "slide_XJqKyR": {
+          "type": "slide",
+          "settings": {
+            "left_margin_percentage": 2,
+            "right_margin_percentage": 30,
+            "img_mobile": "shopify://shop_images/wellnesse-whitening.png",
+            "img_mobile_height": 450,
+            "img_mobile_opacity": 1,
+            "img_mobile_blur": 0,
+            "caption_position_mobile": "carousel-caption-mobile-center",
+            "caption_text_align_mobile": "text-start",
+            "img_desktop": "shopify://shop_images/Untitled_design_-_2024-12-17T113113.280.png",
+            "img_desktop_height": 600,
+            "img_desktop_opacity": 1,
+            "img_desktop_blur": 0,
+            "caption_position_desktop": "carousel-caption-desktop-left",
+            "caption_text_align_desktop": "text-lg-start",
+            "caption_max_width": "400",
+            "caption_color": "#000000",
+            "caption_animation": "animate__bounceIn",
+            "caption_animation_speed": "animate__fast",
+            "subtitle": "Loved by millions",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Oral Care",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Each formulation originally created by a mom who decided to take her health and her family’s health into her own hands.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "btn_secondary_text": "",
+            "btn_secondary_url": "",
+            "btn_secondary_color": "btn-primary",
+            "btn_secondary_size": "btn-md",
+            "slide_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_XJqKyR"
+      ],
+      "name": "Hero banner",
+      "settings": {
+        "bg_color": "bg-dark",
+        "container": "",
+        "lazyload": false,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_list_CYTEDf": {
+      "type": "image-list",
+      "blocks": {
+        "item_HCAr9Q": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/business_insider_logo_2x-min_1_2_22d76a5b-263c-4d0c-9410-26df98294a4b.webp",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_wfmWcE": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/Untitled_design_-_2024-08-11T192803.527.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_N6dYpY": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/New_York_Mag_2x_61a0f336-4a81-4d37-b680-da6345eac9c4_3_-min_1_1.webp",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_MNYqhj": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/skinny_confidential_2x_63339187-cf2f-486a-9f54-048adb784576-min_1.webp",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_KbtrnU": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/hola_usa_2x_08bc974f-e51b-4bae-b799-47ffad758c53_2_-min.webp",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        }
+      },
+      "block_order": [
+        "item_HCAr9Q",
+        "item_wfmWcE",
+        "item_N6dYpY",
+        "item_MNYqhj",
+        "item_KbtrnU"
+      ],
+      "name": "Image List",
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Featured In",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "animation": "animate__fadeInRight",
+        "animation_speed": "animate__fast",
+        "breakpoint_xs": 3,
+        "breakpoint_sm": 3,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 6,
+        "breakpoint_xl": 6,
+        "breakpoint_xxl": 6,
+        "gap_xs": 4,
+        "gap_sm": 6,
+        "gap_lg": 8,
+        "pt": 9,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "link_behavior": "button"
+      }
+    },
+    "image_with_text_URCcN9": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_yRbXTn": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/toothpastewebsite_0a14b38b-f25b-4988-b46d-b536e53accf2.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify://shop_images/toothpastewebsite_2x_edb06bfa-537b-4ba5-b440-de0aed8effa4.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_bVLx3Q": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "Hydroxyapatite Anticavity",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Whitening Toothpaste",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p><strong>1 MILLION TUBES SOLD!</strong><em><strong><br/></strong></em><br/>These fluoride-free toothpastes are formulated with micro-hydroxyapatite to support enamel remineralization</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "shopify://collections/fluoride-free-toothpaste",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_yRbXTn",
+        "text_bVLx3Q"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 10,
+        "mb": 12,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "featured_products_U6xxRW": {
+      "type": "featured-products",
+      "blocks": {
+        "block_K3d9Wb": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "toothpaste",
+              "charcoal-toothpaste",
+              "cinnamint-toothpaste",
+              "strawberry-toothpaste",
+              "travel-toothpaste-3pack"
+            ],
+            "collection": "",
+            "limit": 8,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_K3d9Wb"
+      ],
+      "name": "Toothpastes",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-start",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 10
+      }
+    },
+    "tiktok_slider_zjVHcg": {
+      "type": "tiktok-slider",
+      "blocks": {
+        "slide_LFJWqf": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Brittany Seal- TT.mp4",
+            "title": "My Teeth Whitening Secret",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "",
+            "product_title_truncate": ""
+          }
+        },
+        "slide_n6Ym3q": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Oshin Salmon Morris - muamisss_shin.mp4",
+            "title": "Why 1M People LOVE This Toothpaste",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "",
+            "product_title_truncate": ""
+          }
+        },
+        "slide_MVUPHA": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video Jun 17 2024, 4 16 59 PM (1).mp4",
+            "title": "",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "",
+            "product_title_truncate": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_LFJWqf",
+        "slide_n6Ym3q",
+        "slide_MVUPHA"
+      ],
+      "custom_css": [
+        "a {color: #000000;}"
+      ],
+      "name": "TikTok Slider",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Not Your Ordinary Toothpaste",
+        "title_font_size_desktop": 8,
+        "title_font_size_mobile": 6,
+        "description": "<p><a href=\"/pages/faqs-ingredients-integrity\" title=\"FAQs - INGREDIENTS & INTEGRITY\">Non-toxic</a> • Fluoride-Free • Sustainably Sourced • Remineralizes Tooth Enamel • Safe for the Entire Family</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_icon_show": false,
+        "ratio": "ratio-9x16",
+        "carousel_arrows": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 1,
+        "carousel_per_move": "0",
+        "carousel_rewind": false,
+        "carousel_gap": 10,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_m7MGeP": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_cMz9VH": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Oral Probiotics",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Items supporting overall oral microbiome balance and freshness</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "shopify://collections/oral-care",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_pgTQJt": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/probioticscarousel.jpg",
+            "mobile_img_orientation": "landscape-16x9",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify://shop_images/probioticscarousel.jpg",
+            "desktop_img_orientation": "landscape-16x9",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_cMz9VH",
+        "image_pgTQJt"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 10,
+        "mb": 12,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "featured_products_dLYeg4": {
+      "type": "featured-products",
+      "blocks": {
+        "block_U3QFL7": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "concentrated-mouthwash",
+              "probiotic-mints",
+              "raspberry-lemonade-probiotic"
+            ],
+            "collection": "",
+            "limit": 8,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_U3QFL7"
+      ],
+      "name": "Oral Probiotics",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-start",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 10
+      }
+    },
+    "testimonials_gxUMKH": {
+      "type": "testimonials",
+      "blocks": {
+        "item_3JNtUC": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/dr-meghan-thomas_2x_5d3a9d5f-3594-4489-9719-3929101f164a_webp.png",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. MEGHAN THOMAS, DMD",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6>\"I use Wellnesse toothpaste and recommend it to my patients.</h6><p>It contains hydroxyapatite, a naturally occurring mineral that helps support tooth enamel to keep teeth strong. Ingredients like neem and green tea to support a healthy oral microbiome, and keep your breath fresh. Wellnesse toothpaste gets your teeth just as white (if not whiter) than everything else--without all the chemicals. Why would anyone NOT switch?”</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_pRYFP6": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/Dr_Porter_Headshot_1_jpg.webp",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. RYAN PORTER, DDS",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6>\"I highly recommend it for all my patients. It's simply much healthier and reparative.</h6><p>Wellnesse is amazing! Not only do I use Wellnesse for my personal care, I highly recommend it for all my patients. It's simply much healthier and reparative.\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_94UaEz": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/Mask_Group_98096_2x-min_png.webp",
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "CHELSEA PULEO",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6>\"I love their philosophy as well as their clean ingredient list.</h6><p>Finding a toothpaste with clean ingredients that actually works has been a challenge for me. When I discovered Wellnesse, I knew it was the right fit for us…As someone who is always trying to make better choices for my family, I love their philosophy as well as their clean ingredient list. Plus my children love the kids strawberry toothpaste so it’s a win for the whole family!\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_3JNtUC",
+        "item_pRYFP6",
+        "item_94UaEz"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "What Experts Say About Our Oral Care",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 10,
+        "pb": 7,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_kNYchc": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_itUGGg": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Edit_specific_section_22-_THERE_S_NO_REASON_NOT_TO_SWITCH22_to_Tongue_Scraper.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify://shop_images/copper-tongue-scraper-749201.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_g94jCC": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Oral Care Tools",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Devices designed to enhance daily oral hygiene routines</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "shopify://collections/oral-care",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_itUGGg",
+        "text_g94jCC"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 10,
+        "mb": 12,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "featured_products_G9f6yJ": {
+      "type": "featured-products",
+      "blocks": {
+        "block_DzzfcG": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "silk-floss",
+              "floss-picks",
+              "water-flosser",
+              "tongue-scraper"
+            ],
+            "collection": "",
+            "limit": 8,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_DzzfcG"
+      ],
+      "name": "Oral Care Tools",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-start",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 10
+      }
+    },
+    "image_with_text_Yy9Ger": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_6mPkYY": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Toothbrushes",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description": "<p>Eco-friendly toothbrush options designed for various preferences</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "shopify://collections/toothbrushes",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_DkQGbY": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Toothpaste_on_Brush_32_of_2.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "img-thumbnail",
+            "desktop_img": "shopify://shop_images/Toothpaste_on_Brush_32_of_2.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_6mPkYY",
+        "image_DkQGbY"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 10,
+        "mb": 12,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "featured_products_9n67Ba": {
+      "type": "featured-products",
+      "blocks": {
+        "block_9NE83X": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "toothbrush",
+              "childrens-toothbrushes",
+              "feather-bristle-toothbrush",
+              "charcoal-wavy-micro-bristle-toothbrush"
+            ],
+            "collection": "",
+            "limit": 8,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_9NE83X"
+      ],
+      "name": "Toothbrushes",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-start",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 10
+      }
+    }
+  },
+  "order": [
+    "template-collection",
+    "hero_banner_QX3AmY",
+    "image_list_CYTEDf",
+    "image_with_text_URCcN9",
+    "featured_products_U6xxRW",
+    "tiktok_slider_zjVHcg",
+    "image_with_text_m7MGeP",
+    "featured_products_dLYeg4",
+    "testimonials_gxUMKH",
+    "image_with_text_kNYchc",
+    "featured_products_G9f6yJ",
+    "image_with_text_Yy9Ger",
+    "featured_products_9n67Ba"
+  ]
+}

@@ -1,0 +1,78 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "template-collection": {
+      "type": "template-collection",
+      "settings": {
+        "add-collection-img-width": true,
+        "container": "container",
+        "text_align": "text-center",
+        "limit": 42,
+        "enable_infinite_pagination": true,
+        "infinite_pagination_trigger": "scroll",
+        "show_filters": false,
+        "filters_btn_color": "btn-outline-secondary",
+        "filters_expanded": false,
+        "show_sort_by": true,
+        "show_scroll_top_btn": true,
+        "scroll_top_btn_color": "btn-secondary",
+        "show_breadcrumbs": true,
+        "hide_out_of_stock_products": true,
+        "show_collection_img": false,
+        "img_opacity": 0.3,
+        "img_blur": 0,
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 9,
+        "show_collection_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "collections_menu": "",
+        "collections_menu_img_orientation": "square",
+        "collections_menu_align": "justify-content-center",
+        "breakpoint_xs": 2,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 2,
+        "breakpoint_xl": 2,
+        "breakpoint_xxl": 2
+      }
+    },
+    "c0d30568-1387-4780-a544-0eb43df127be": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "About Our Hair Care Collection",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Did you know that what you put on your skin, including your scalp, is absorbed into your bloodstream and can impact your whole body? Reading the ingredient label on hair products is essential to ensure they are free from harmful chemicals that could negatively affect your hair, scalp, and overall health. <\/p><p>The Wellnesse Restoring Shampoo and Conditioner set is carefully crafted with non-toxic, natural ingredients to cleanse, restore, and nourish your hair without exposing your body to harmful chemicals.  Many conventional shampoos contain harsh chemicals like sulfates, parabens, and synthetic fragrances, which can strip your hair of its natural oils, irritate your scalp, cause hormone imbalance, and even lead to long-term health concerns. <\/p><p>Our Wellnesse Restoring Shampoo and Conditioner are made with nourishing, plant-based ingredients that are free from harmful additives, making them safe for both your hair and your health. The shampoo gently cleanses while protecting and replenishing moisture, and the conditioner locks in hydration to leave hair softer, smoother, and healthier. By choosing non-toxic hair care products, you not only protect your hair's natural integrity but also prevent harmful chemicals from entering your body, promoting a holistic approach to both beauty and health.<\/p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 10,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "template-collection",
+    "c0d30568-1387-4780-a544-0eb43df127be"
+  ]
+}

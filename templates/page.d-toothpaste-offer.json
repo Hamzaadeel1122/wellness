@@ -1,0 +1,1008 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "toothpaste_kit_offer_banner_wA6Axe": {
+      "type": "toothpaste-kit-offer-banner",
+      "blocks": {
+        "template--15512309628981__bf4c7757-c227-4821-adfa-a6bd36b71642-168507828083a6a181-0": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/banner-image_0f2eef33-7c2c-43a4-8e9d-50a5be242b9b.png",
+            "m_image": "shopify://shop_images/banner-mobile-responsive.png",
+            "image_max_width": 1400,
+            "sub_heading": "",
+            "add-built-in-banner-heading": false,
+            "heading": "<span>Introducing Our Hydroxyapatite Toothpaste -\n</span><br>\nThe Perfect Choice for Your Patients Searching for a Fluoride-free option",
+            "add-custom-banner-heading": true,
+            "banner-pre-heading": "Introducing Our Hydroxyapatite Toothpaste - <br>",
+            "banner-post-heading": "The Perfect Choice for Your Patients Searching for a Fluoride-free option",
+            "text": "",
+            "button_label1": "BUY NOW",
+            "link1": "https://wellnesse.com/pages/dentist-offer#custom_featured",
+            "button_label2": "",
+            "link2": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--15512309628981__bf4c7757-c227-4821-adfa-a6bd36b71642-168507828083a6a181-0"
+      ],
+      "settings": {
+        "use_bg_color": true,
+        "bg_color": "#d3d4d6",
+        "mobile_bg_color": "",
+        "banner_style_2": false
+      }
+    },
+    "custom_dev_rich_itbEfn": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "heading_4Axpq6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Are you a Dentist Who Needs a Fluoride-free Toothpaste Recommendation for your Patients?",
+            "heading_size": "h1"
+          }
+        },
+        "text_3qPE7n": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a dentist, your patients trust you for the best oral care recommendations. Now, when they ask for a fluoride-free option, you can confidently offer a solution that meets their needs without compromising on oral health.</p><p>Our fluoride-free toothpaste is crafted with natural ingredients to promote healthy teeth and gums, making it an excellent choice for those seeking alternatives to traditional fluoride formulas. Here’s why you’ll love trying it for yourself:</p><p><strong>Natural Cleaning Power</strong>: Our toothpaste effectively removes plaque and keeps breath fresh with ingredients like xylitol and baking soda, ensuring a deep clean.</p><p><strong>Gentle on Teeth and Gums: </strong>Free of harsh chemicals, it’s ideal for patients with sensitivities or those who prefer more natural oral care products.</p><p><strong>Cavity Protection</strong>: Though fluoride-free, it’s still formulated to maintain a healthy pH balance in the mouth, reducing the risk of cavities and decay.</p><p><strong>Micro-Hydroxyapatite: </strong>90% of our teeth and 60% of our bones are made of hydroxyapatite. This powerhouse ingredient effectively fills in micro cracks in the tooth enamel and restores demineralized enamel surfaces.</p><p><strong>Great Taste, No Compromise</strong>: We’ve perfected a refreshing mint flavor that leaves your mouth feeling clean and invigorated, without the aftertaste of artificial additives.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4Axpq6",
+        "text_3qPE7n"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": false,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "banner_enable": true,
+        "img_width_desk": 100,
+        "img_width_mobile": 100,
+        "desk_img": "shopify://shop_images/side-flowers_2x_1_945480c2-8ecc-4294-98a3-5188992a4e97.webp",
+        "mob_img": "shopify://shop_images/side-flowers_2x_2_1_61ce499a-dca6-4ee7-a87b-a9d52350bd79.png",
+        "overflow_y": false,
+        "overflow_size": 10,
+        "overflow_size_mob": 100,
+        "add-bottom-margin": 0
+      }
+    },
+    "richtext_xpWRE3": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "af278674-cb24-445c-b967-724bcba83324": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "Introducing Our Hydroxyapatite Toothpaste",
+            "heading_size": "h1"
+          }
+        },
+        "1645538940bff73cdf-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Are you a Dentist Who Needs a Fluoride-free Toothpaste Recommendation for your Patients?",
+            "heading_size": "h1"
+          }
+        },
+        "1645538940bff73cdf-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a dentist, your patients trust you for the best oral care recommendations. Now, when they ask for a fluoride-free option, you can confidently offer a solution that meets their needs without compromising on oral health.</p><p>Our fluoride-free toothpaste is crafted with natural ingredients to promote healthy teeth and gums, making it an excellent choice for those seeking alternatives to traditional fluoride formulas. Here’s why you’ll love trying it for yourself:</p><p><strong>Natural Cleaning Power</strong>: Our toothpaste effectively removes plaque and keeps breath fresh with ingredients like xylitol and baking soda, ensuring a deep clean.</p><p><strong>Gentle on Teeth and Gums: </strong>Free of harsh chemicals, it’s ideal for patients with sensitivities or those who prefer more natural oral care products.</p><p><strong>Cavity Protection</strong>: Though fluoride-free, it’s still formulated to maintain a healthy pH balance in the mouth, reducing the risk of cavities and decay.</p><p><strong>Micro-Hydroxyapatite: </strong>90% of our teeth and 60% of our bones are made of hydroxyapatite. This powerhouse ingredient effectively fills in micro cracks in the tooth enamel and restores demineralized enamel surfaces.</p><p><strong>Great Taste, No Compromise</strong>: We’ve perfected a refreshing mint flavor that leaves your mouth feeling clean and invigorated, without the aftertaste of artificial additives.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "af278674-cb24-445c-b967-724bcba83324",
+        "1645538940bff73cdf-0",
+        "1645538940bff73cdf-1"
+      ],
+      "custom_css": [
+        "p {text-align: left;}"
+      ],
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": false,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "banner_enable": true,
+        "img_width_desk": 100,
+        "img_width_mobile": 100,
+        "desk_img": "shopify://shop_images/side-flowers_2x_1.png",
+        "mob_img": "shopify://shop_images/side-flowers_2x_2.png",
+        "overflow_y": true,
+        "overflow_size": 100,
+        "overflow_size_mob": 100,
+        "add-bottom-margin": 0
+      }
+    },
+    "single_product_XcVGBF": {
+      "type": "single-product",
+      "blocks": {
+        "title_tA39RK": {
+          "type": "title",
+          "settings": {
+            "title_font_size_mobile": 7,
+            "title_font_size_desktop": 8,
+            "mt": 0,
+            "mb": 3
+          }
+        },
+        "description_GzGWEr": {
+          "type": "description",
+          "settings": {
+            "title": "",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 8,
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "mt": 3,
+            "mb": 5
+          }
+        },
+        "buy_buttons_JbUJyi": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_qty_field": true,
+            "qty_field_position": "above",
+            "show_buy_btn": true,
+            "show_dynamic_buttons": false,
+            "atc_btn_show_price": true,
+            "mt": 3,
+            "mb": 3
+          }
+        }
+      },
+      "block_order": [
+        "title_tA39RK",
+        "description_GzGWEr",
+        "buy_buttons_JbUJyi"
+      ],
+      "settings": {
+        "product": "whitening-toothpaste-2-pack-offer",
+        "collection": "",
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "max_width": "",
+        "text_align": "text-start",
+        "hide_thumbnails": true,
+        "gallery_img_orientation": "adapt",
+        "gallery_img_thumbnail": "",
+        "gallery_mobile_full_width": true,
+        "gallery_show_thumbnails_mobile": false,
+        "btn_text": "",
+        "btn_color": "btn-outline-primary",
+        "btn_size": "btn-md",
+        "pt": 12,
+        "pb": 12,
+        "mt": 0,
+        "mb": 0,
+        "remove-top-mobile-padding": true,
+        "skio-selected-purchase-background": "",
+        "skio-selected-radio-btn-color": "",
+        "skio-save-benefit-text-one": "",
+        "skio-save-benefit-text-two": "",
+        "skio-save-benefit-text-three": ""
+      }
+    },
+    "fluoride_free_promo_78ejyG": {
+      "type": "fluoride-free-promo",
+      "settings": {
+        "promo_image": "shopify://shop_images/IMG_1458.png",
+        "heading": "Help your patients make the right choice. Fluoride-free, effective, and gentle.",
+        "description": "You'll appreciate having a fluoride-free option on hand for patients who ask you for a recommendation. Try it today and experience the benefits first hand—because the best recommendations come from personal experience.",
+        "post_description": "If your Dental office is interested in stocking our Hydroxyapatite Toothpaste for patients to purchase, simply fill out our",
+        "post_link_description": "&nbsp and our team will reach out with next steps and pricing for you.",
+        "link": "https://wellnesse.com/pages/wholesale",
+        "link_text": "Wholesale form",
+        "background_color": "#005155",
+        "text_color": "#ffffff",
+        "heading_color": "#e63946",
+        "link_color": "#e63946"
+      }
+    },
+    "image_text_image_FkRzdm": {
+      "type": "image-text-image",
+      "blocks": {
+        "richtext_G86jec": {
+          "type": "richtext",
+          "settings": {
+            "title": "Help your patients make the right choice. Fluoride-free, effective, and gentle.",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "title_color": "#df6459",
+            "description": "<p>You’ll appreciate having a fluoride-free option on hand for patients who ask you for a recommendation. Try it today and experience the benefits first hand—because the best recommendations come from personal experience.</p><p>If your Dental office is interested in stocking our Hydroxyapatite Toothpaste for patients to purchase, simply fill out our <a href=\"https://wellnesse.com/pages/wholesale\"><span style=\"text-decoration:underline\">Wholesale form </span></a>and our team will reach out with next steps and pricing for you.</p>",
+            "html": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_color": "#ffffff"
+          }
+        },
+        "image_486WfJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1458.png",
+            "img_width": "700",
+            "img_thumbnail": "",
+            "img_height": "700"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_G86jec",
+        "image_486WfJ"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "container": "container",
+        "align_center_desktop": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "row_xs": 1,
+        "row_sm": 2,
+        "row_lg": 2,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "show_guests": true,
+        "show_members": true,
+        "mb": 0
+      }
+    },
+    "custom_image_with_text_gjAPCH": {
+      "type": "custom-image-with-text",
+      "blocks": {
+        "eb5b494a-7d80-4b0a-8da2-3ce62b8025a1": {
+          "type": "Subheading",
+          "settings": {
+            "subheading": "Help your patients make the right choice. Fluoride-free, effective, and gentle."
+          }
+        },
+        "text_pi77Rd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You’ll appreciate having a fluoride-free option on hand for patients who ask you for a recommendation. Try it today and experience the benefits first hand—because the best recommendations come from personal experience.</p><p>If your Dental office is interested in stocking our Hydroxyapatite Toothpaste for patients to purchase, simply fill out our <a href=\"https://wellnesse.com/pages/wholesale\"><span style=\"text-decoration:underline\">Wholesale form </span></a>and our team will reach out with next steps and pricing for you.</p>",
+            "text_style": "body"
+          }
+        },
+        "164968307500746f6d-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "eb5b494a-7d80-4b0a-8da2-3ce62b8025a1",
+        "text_pi77Rd",
+        "164968307500746f6d-2"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "custom_bg_color": true,
+        "add-custom-text-color": true,
+        "custom-text-color": "#ffffff",
+        "custom-link-color": "#ffffff",
+        "padding_top_mob": true,
+        "enlarge_heading": false,
+        "paragraph_spacing": false,
+        "full_width_sec": true,
+        "remove_left_margin": false,
+        "remove_right_margin": true,
+        "remove_top_margin": false,
+        "bg_color": "#005155",
+        "zero_spacing": true,
+        "logo": false,
+        "enlarge_text": false,
+        "image": "shopify://shop_images/IMG_1458.png",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "accent-2",
+        "mobile_content_alignment": "center",
+        "section_css": ""
+      }
+    },
+    "image_text_image_JcAecf": {
+      "type": "image-text-image",
+      "blocks": {
+        "image_9XyPUt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_075aef3b-03ee-4b40-a8c8-4518ac058ad8.png",
+            "img_width": "700",
+            "img_thumbnail": "",
+            "img_height": "700"
+          }
+        },
+        "richtext_FX44wQ": {
+          "type": "richtext",
+          "settings": {
+            "title": "ALL SMILES. NOTHING TO HIDE.",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "title_color": "#000000",
+            "description": "<p>Non-Toxic, Sustainable, and it really works. There’s no reason not to switch. Certified By: Leaping Bunny, B Corp Certified.</p>",
+            "html": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_color": "#000000",
+            "icons": "shopify://shop_images/certified-logos_2x_93453cd0-0960-4a7c-ac93-37e83957f80a.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_9XyPUt",
+        "richtext_FX44wQ"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-light text-dark",
+        "container": "container-fluid",
+        "align_center_desktop": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "row_xs": 1,
+        "row_sm": 2,
+        "row_lg": 2,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "show_guests": true,
+        "show_members": true,
+        "mb": 9
+      }
+    },
+    "custom_image_with_text_CL4VVN": {
+      "type": "custom-image-with-text",
+      "blocks": {
+        "16496833852776ed3b-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "ALL SMILES. NOTHING TO HIDE.",
+            "heading_size": "h1"
+          }
+        },
+        "16496833852776ed3b-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><a href=\"https://wellnesse.gorgias.help/en-US\" title=\"https://wellnesse.gorgias.help/en-US\">Non-Toxic</a>, Sustainable, and it really works. There’s no reason not to switch. Certified By: Leaping Bunny, B Corp Certified.</p>",
+            "text_style": "body"
+          }
+        },
+        "ba365232-28b3-413e-a7bb-37c82dd65f8d": {
+          "type": "icons",
+          "settings": {
+            "is_single_icon": true,
+            "single_icon": "shopify://shop_images/certified-logos_8_1.png"
+          }
+        }
+      },
+      "block_order": [
+        "16496833852776ed3b-0",
+        "16496833852776ed3b-1",
+        "ba365232-28b3-413e-a7bb-37c82dd65f8d"
+      ],
+      "settings": {
+        "custom_bg_color": true,
+        "add-custom-text-color": false,
+        "custom-text-color": "",
+        "custom-link-color": "",
+        "padding_top_mob": false,
+        "enlarge_heading": false,
+        "paragraph_spacing": false,
+        "full_width_sec": true,
+        "remove_left_margin": true,
+        "remove_right_margin": true,
+        "remove_top_margin": false,
+        "bg_color": "#eeeeee",
+        "zero_spacing": true,
+        "logo": false,
+        "enlarge_text": false,
+        "image": "shopify://shop_images/2_075aef3b-03ee-4b40-a8c8-4518ac058ad8-opti.webp",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "center",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "section_css": ""
+      }
+    },
+    "richtext_with_image_fWP8Ly": {
+      "type": "richtext-with-image",
+      "disabled": true,
+      "settings": {
+        "bg_color": "",
+        "bg_color_hex": "",
+        "container": "container",
+        "main_title": "",
+        "main_title_color": "#df6459",
+        "title": "WELLNESSE WHITENING TOOTHPASTE INCLUDES THE VERY BEST, NATURAL INGREDIENTS FOR STRONGER TEETH, FRESHER BREATH, AND HEALTHIER FAMILIES",
+        "title_font_size_mobile": 6,
+        "title_color": "#000000",
+        "title_font_size_desktop": 7,
+        "description": "<p>In a time where there are literally thousands of \"all-natural\" products on store shelves, it can be hard to know who to trust. We found this out the hard way when we started doing our research... and discovered that not <strong>all \"natural\" toothpastes are created equal.</strong><br/><br/>In fact, did you know that most store-bought toothpaste is actually sabotaging your oral microbiome and destroying your teeth and gums? The more we looked into it, the more we were shocked to find that many ingredients found in all-natural toothpastes can contribute to poor oral health, cavities, and gum disease. And the few natural toothpastes that do deliver on ingredients are rarely effective or that pleasant to use. <strong>So we decided to make our own, for the health of our family - and yours.</strong></p>",
+        "description_color": "#000000",
+        "left_align_description": false,
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "#",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "img_mobile": "shopify://shop_images/wellnesse-ingredients_1.png",
+        "img_desktop": "shopify://shop_images/wellnesse-ingredients_1.png",
+        "pt": 0,
+        "pb": 20,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_9CKc6Y": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "1649758317649384e1-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "WELLNESSE WHITENING TOOTHPASTE INCLUDES THE VERY BEST, NATURAL INGREDIENTS FOR STRONGER TEETH, FRESHER BREATH, AND HEALTHIER FAMILIES",
+            "heading_size": "h1"
+          }
+        },
+        "1649758317649384e1-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>In a time where there are literally thousands of \"all-natural\" products on store shelves, it can be hard to know who to trust. We found this out the hard way when we started doing our research... and discovered that not <a href=\"https://wellnesse.gorgias.help/en-US\" title=\"https://wellnesse.gorgias.help/en-US\"><strong>all \"natural\" toothpastes</strong></a><strong> are created equal.</strong><br/><br/>In fact, did you know that most store-bought toothpaste is actually sabotaging your oral microbiome and destroying your teeth and gums? The more we looked into it, the more we were shocked to find that many ingredients found in all-natural toothpastes can contribute to poor oral health, cavities, and gum disease. And the few natural toothpastes that do deliver on ingredients are rarely effective or that pleasant to use. <strong>So we decided to make our own, for the health of our family - and yours.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "1649758317649384e1-0",
+        "1649758317649384e1-1"
+      ],
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": false,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "banner_enable": true,
+        "img_width_desk": 100,
+        "img_width_mobile": 100,
+        "desk_img": "shopify://shop_images/wellnesse-ingredients_1.png",
+        "mob_img": "shopify://shop_images/wellnesse-ingredients_1.png",
+        "overflow_y": true,
+        "overflow_size": 30,
+        "overflow_size_mob": 100,
+        "add-bottom-margin": 0
+      }
+    },
+    "affiliate_page_toothpaste_DJniNp": {
+      "type": "affiliatePage-toothpaste",
+      "settings": {
+        "fifty_percent": false,
+        "bg_color": "#eeeeee",
+        "heading": "THE WELLNESSE DIFFERENCE",
+        "text": "<p>We knew there had to be a way to create a toothpaste that was not only free from harmful ingredients, but that was also packed with natural compounds and minerals to help remineralize, whiten, and protect teeth. Our toothpaste evolved from years of research and thousands of hours tweaking recipes in our home kitchen. <br/><br/><strong>The result? </strong><br/><br/>In both ingredients and performance, Wellnesse Whitening Toothpaste stands out from the rest. Unlike other <a href=\"https://wellnesse.gorgias.help/en-US\" title=\"https://wellnesse.gorgias.help/en-US\">“all-natural”</a> toothpastes, ours is truly free from harmful additives like glycerin, fluoride, and carrageenan. <br/><br/>Plus, our toothpaste isn’t just free from harmful chemicals -- it’s also packed with alternative natural ingredients that actually strengthen and protect your teeth. (And they clean just as well as the not-so-natural stuff.)</p>",
+        "btn_label": "TRY IT FOR YOURSELF",
+        "btn_link": "https://wellnesse.com/pages/dentist-offer#custom_featured",
+        "btn_style": true,
+        "image": "shopify://shop_images/image-05_4c75f488-8306-48f6-8c4d-b07dbc49ab7d.png",
+        "img_bg": "",
+        "img_bg_mobile": ""
+      }
+    },
+    "look_book_wxxGQY": {
+      "type": "look-book",
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "860",
+        "text_align": "text-center",
+        "title": "A TOOTHPASTE EVERYONE CAN AGREE ON",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>With Wellnesse toothpaste, you don’t have to sacrifice any quality or effectiveness. The minty flavor keeps your breath fresh all day, and the natural properties make your smile whiter and brighter with every brush. Kids (and picky spouses) love it. No odd flavor or gritty consistency. It performs and feels just like “regular” toothpaste.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "mobile_image": "shopify://shop_images/image-07-responsive.png",
+        "desktop_image": "shopify://shop_images/image-07.png",
+        "img_thumbnail": "",
+        "point_color": "--bs-primary",
+        "point_diameter": 1,
+        "pt": 10,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_i7ArNN": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "9a32e74f-9c39-4da2-80fd-4bd8adf846ca": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "subheading": "-- THERE’S NO REASON NOT TO SWITCH. --",
+            "heading_size": "h1"
+          }
+        },
+        "1649760372e4da5199-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "A TOOTHPASTE EVERYONE CAN AGREE ON",
+            "heading_size": "h1"
+          }
+        },
+        "1649760372e4da5199-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>With Wellnesse toothpaste, you don’t have to sacrifice any quality or effectiveness. The minty flavor keeps your breath fresh all day, and the natural properties make your smile whiter and brighter with every brush. Kids (and picky spouses) love it. No odd flavor or gritty consistency. It performs and feels just like “regular” toothpaste.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "9a32e74f-9c39-4da2-80fd-4bd8adf846ca",
+        "1649760372e4da5199-0",
+        "1649760372e4da5199-1"
+      ],
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": false,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "",
+        "color_scheme": "background-1",
+        "full_width": false,
+        "banner_enable": true,
+        "img_width_desk": 50,
+        "img_width_mobile": 90,
+        "desk_img": "shopify://shop_images/image-07.png",
+        "mob_img": "shopify://shop_images/image-07-responsive.png",
+        "overflow_y": false,
+        "overflow_size": 10,
+        "overflow_size_mob": 10,
+        "add-bottom-margin": 70
+      }
+    },
+    "image_text_image_xqJJwY": {
+      "type": "image-text-image",
+      "blocks": {
+        "richtext_A33QKb": {
+          "type": "richtext",
+          "settings": {
+            "title": "A BRAND YOU CAN TRUST (MADE WITH YOUR WELLNESS IN MIND!)",
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "title_color": "#000000",
+            "description": "<p>Because we know the environment is as important to you as it is to those of us at Wellnesse, we’ve made our tubes compostable. Which means every time you use our toothpaste, it’s a reminder you’re giving back to the planet. In fact, compared to other consumer products, Wellnesse has a negative carbon footprint--and that’s truly something to smile about. A fan-favorite creation originally whipped up in the kitchen of Wellness Mama creator (and mom of six), Katie Wells.</p>",
+            "html": "",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_color": "#333333"
+          }
+        },
+        "image_HxqmKW": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image-08.png",
+            "img_width": "700",
+            "img_thumbnail": "",
+            "img_height": "700"
+          }
+        }
+      },
+      "block_order": [
+        "richtext_A33QKb",
+        "image_HxqmKW"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-secondary text-white",
+        "container": "container-fluid",
+        "align_center_desktop": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "row_xs": 1,
+        "row_sm": 2,
+        "row_lg": 2,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "show_guests": true,
+        "show_members": true,
+        "mb": 9
+      }
+    },
+    "custom_image_with_text_REEG87": {
+      "type": "custom-image-with-text",
+      "blocks": {
+        "f9a26d7b-d300-4db6-8305-5c9b1d271f64": {
+          "type": "heading",
+          "settings": {
+            "heading": "A BRAND YOU CAN TRUST (MADE WITH YOUR WELLNESS IN MIND!)",
+            "heading_size": "h1"
+          }
+        },
+        "bfddd5a5-c642-496f-b51b-d8345a197f45": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Because we know the environment is as important to you as it is to those of us at Wellnesse, we’ve made our tubes compostable. Which means every time you use our toothpaste, it’s a reminder you’re giving back to the planet. In fact, compared to other consumer products, Wellnesse has a negative carbon footprint--and that’s truly something to smile about. A fan-favorite creation originally whipped up in the kitchen of Wellness Mama creator (and mom of six), Katie Wells.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "f9a26d7b-d300-4db6-8305-5c9b1d271f64",
+        "bfddd5a5-c642-496f-b51b-d8345a197f45"
+      ],
+      "settings": {
+        "custom_bg_color": true,
+        "add-custom-text-color": false,
+        "custom-text-color": "",
+        "custom-link-color": "",
+        "padding_top_mob": true,
+        "enlarge_heading": false,
+        "paragraph_spacing": false,
+        "full_width_sec": true,
+        "remove_left_margin": false,
+        "remove_right_margin": true,
+        "remove_top_margin": false,
+        "bg_color": "#85d0c3",
+        "zero_spacing": true,
+        "logo": false,
+        "enlarge_text": false,
+        "image": "shopify://shop_images/image-08.png",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "color_scheme": "background-1",
+        "mobile_content_alignment": "center",
+        "section_css": ""
+      }
+    },
+    "testimonials_4Tahag": {
+      "type": "testimonials",
+      "blocks": {
+        "item_zYCdft": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "border-secondary",
+            "border_width": 1,
+            "img": "shopify://shop_images/dr-meghan-thomas_2x_5d3a9d5f-3594-4489-9719-3929101f164a_webp.png",
+            "img_width": "150",
+            "img_height": "150",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. MEGHAN THOMAS, DMD",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6>\"I use Wellnesse toothpaste and recommend it to my patients.</h6><p>It contains hydroxyapatite, a naturally occurring mineral that helps support tooth enamel to keep teeth strong. Ingredients like neem and green tea to support a healthy oral microbiome, and keep your breath fresh. Wellnesse toothpaste gets your teeth just as white (if not whiter) than everything else--without all the chemicals. Why would anyone NOT switch?”</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_AKLCB3": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "border-secondary",
+            "border_width": 1,
+            "img": "shopify://shop_images/Dr_Porter_Headshot_1_jpg.webp",
+            "img_width": "150",
+            "img_height": "150",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. RYAN PORTER, DDS",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6>\"I highly recommend it for all my patients. It's simply much healthier and reparative.</h6><p>Wellnesse is amazing! Not only do I use Wellnesse for my personal care, I highly recommend it for all my patients. It's simply much healthier and reparative.\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_QLzXLi": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "border-secondary",
+            "border_width": 1,
+            "img": "shopify://shop_images/Mask_Group_98096_2x-min_png.webp",
+            "img_width": "150",
+            "img_height": "150",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "CHELSEA PULEO",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#78dad2",
+            "description": "<h6><strong>\"I love their philosophy as well as their clean ingredient list.</strong></h6><p>Finding a toothpaste with clean ingredients that actually works has been a challenge for me. When I discovered Wellnesse, I knew it was the right fit for us…As someone who is always trying to make better choices for my family, I love their philosophy as well as their clean ingredient list. Plus my children love the kids strawberry toothpaste so it’s a win for the whole family!\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_zYCdft",
+        "item_AKLCB3",
+        "item_QLzXLi"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "What Experts Are Saying...",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "btn_show": true,
+        "btn_text": "Read all reviews",
+        "btn_url": "shopify://pages/reviews",
+        "btn_color": "btn-primary",
+        "pt": 10,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "product_reviews_section_ireRRa": {
+      "type": "product-reviews-section",
+      "blocks": {
+        "c0f51235-e08c-4911-8820-c0d6ac5c47da": {
+          "type": "review",
+          "settings": {
+            "author_img": "shopify://shop_images/toothpaste1_1.png",
+            "author": "MARIA S.",
+            "review": "“This is the perfect toothpaste for people who want to transition to natural, because it still feels like normal toothpaste.”"
+          }
+        },
+        "05d83236-e687-453f-b91b-0760b1b2a083": {
+          "type": "review",
+          "settings": {
+            "author_img": "shopify://shop_images/toothpaste2_1_1.png",
+            "author": "SAVANNAH",
+            "review": "“I have been using this product for two weeks. My teeth are visibly whiter but the main difference is that my teeth feel less sensitive. I think it’s working!!!”"
+          }
+        },
+        "e122e19d-041a-45f2-9336-f2f14dc07ed5": {
+          "type": "review",
+          "settings": {
+            "author_img": "shopify://shop_images/toothpaste5_1.png",
+            "author": "SARAH",
+            "review": "\"I have made Wellness Mama’s DIY toothpaste before and loved it but I don’t always have all the ingredients or the time to make it.\""
+          }
+        }
+      },
+      "block_order": [
+        "c0f51235-e08c-4911-8820-c0d6ac5c47da",
+        "05d83236-e687-453f-b91b-0760b1b2a083",
+        "e122e19d-041a-45f2-9336-f2f14dc07ed5"
+      ],
+      "settings": {
+        "enable_images": true,
+        "heading": "-- OTHER TESTIMONIALS FROM REAL CUSTOMERS! --",
+        "review_img": "shopify://shop_images/5-stars.png",
+        "more_label": "",
+        "more_link": ""
+      }
+    },
+    "affiliates_page_ingredients_nWetK7": {
+      "type": "affiliatesPage-ingredients",
+      "settings": {
+        "heading": "WHAT'S INSIDE OUR WHITENING TOOTHPASTE?",
+        "d_img": "shopify://shop_images/image-09.png",
+        "m_img": "shopify://shop_images/image-09-responsive.png",
+        "text": "<p><strong>HYDROXYAPATITE</strong> <br/>A naturally occurring mineral that makes up tooth enamel and strengthens teeth</p><p><strong>ALOE VERA</strong> <br/>Eliminates disease-causing bacteria, whitens teeth and reduces staining</p><p><strong>GREEN TEA POWDER</strong> <br/>Combats bad breath, eliminates bacteria and is anti-inflammatory</p>"
+      }
+    },
+    "affiliate_page_image_text_overlay_VGUwk8": {
+      "type": "affiliatePage-Image-text-overlay",
+      "settings": {
+        "image": "shopify://shop_images/image-10.webp",
+        "heading": "GIVE BACK TO THE EARTH WITH EVERY TUBE",
+        "text": "<p>Each Wellnesse Whitening Toothpaste tube is <a href=\"https://wellnesse.gorgias.help/en-US\" title=\"https://wellnesse.gorgias.help/en-US\">compostable</a>, which means you’re giving back to the planet every time you brush... and that’s truly something to smile about.</p>",
+        "text_left": true,
+        "text_color": "#000000",
+        "bg_color": "#b2dafa"
+      }
+    },
+    "richtext_c6fdYd": {
+      "type": "rich-text-landing",
+      "blocks": {
+        "3094f6b3-1a67-4503-a708-34f2476c3ae7": {
+          "type": "logo",
+          "settings": {
+            "logo": "shopify://shop_images/logo_2x_29df0cff-1d2a-473b-9373-31a17cc0b378.png"
+          }
+        },
+        "4e04fbbb-f76f-437f-8896-0c6111ce20ae": {
+          "type": "subheading",
+          "settings": {
+            "subheading": "-- Nothing To Lose – Everything To Gain --",
+            "heading_size": "h1"
+          }
+        },
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "No Regrets Allowed! Try Wellnesse Risk-Free With Our Happiness Guarantee",
+            "heading_size": "h1"
+          }
+        },
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Wellnesse, we believe everything should be this good. That's why we're making it risk-free for you to try! If you're not happy with your purchase for whatever reason, just contact our customer service team within 30 days and we'll make sure you're happy.</p>"
+          }
+        },
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "ADD TO CART",
+            "button_link": "https://wellnesse.com/pages/dentist-offer#custom_featured",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "3094f6b3-1a67-4503-a708-34f2476c3ae7",
+        "4e04fbbb-f76f-437f-8896-0c6111ce20ae",
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-0",
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-1",
+        "template--15512309628981__f0747ca2-d5c6-4261-8fad-ac00c330221a-1685342079274c562b-2"
+      ],
+      "custom_css": [
+        "h1 {font-size: 25px; text-transform: capitalize;}",
+        "h4 {font-size: 40px; text-transform: none;}"
+      ],
+      "settings": {
+        "product": "",
+        "product_atc": false,
+        "custom_bg_color": true,
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "center_align": false,
+        "bg_color": "#f8f8f8",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "banner_enable": true,
+        "img_width_desk": 100,
+        "img_width_mobile": 100,
+        "desk_img": "shopify://shop_images/side-flowers_2x_1_1_c9914e54-d34f-4730-8f1f-80083fffa010.png",
+        "mob_img": "shopify://shop_images/side-flowers_2x_2_1_61ce499a-dca6-4ee7-a87b-a9d52350bd79.png",
+        "overflow_y": false,
+        "overflow_size": 0,
+        "overflow_size_mob": 80,
+        "add-bottom-margin": 0
+      }
+    }
+  },
+  "order": [
+    "toothpaste_kit_offer_banner_wA6Axe",
+    "custom_dev_rich_itbEfn",
+    "richtext_xpWRE3",
+    "single_product_XcVGBF",
+    "fluoride_free_promo_78ejyG",
+    "image_text_image_FkRzdm",
+    "custom_image_with_text_gjAPCH",
+    "image_text_image_JcAecf",
+    "custom_image_with_text_CL4VVN",
+    "richtext_with_image_fWP8Ly",
+    "richtext_9CKc6Y",
+    "affiliate_page_toothpaste_DJniNp",
+    "look_book_wxxGQY",
+    "richtext_i7ArNN",
+    "image_text_image_xqJJwY",
+    "custom_image_with_text_REEG87",
+    "testimonials_4Tahag",
+    "product_reviews_section_ireRRa",
+    "affiliates_page_ingredients_nWetK7",
+    "affiliate_page_image_text_overlay_VGUwk8",
+    "richtext_c6fdYd"
+  ]
+}

@@ -1,0 +1,641 @@
+{{ 'section-carousel.css' | asset_url | stylesheet_tag: preload: true }}
+
+{% style %}
+  {% for block in section.blocks %}
+    {% if block.type == 'slide' %}
+       @media screen and (max-width: 767px){
+        .section-{{ section.id }} .custom-carousel-caption-main{
+           left: {{ block.settings.left_margin_percentage }}% !important;
+           right: {{ block.settings.right_margin_percentage }}% !important;
+       }
+     }
+    {% endif %}
+  {% endfor %}
+{% endstyle %}
+
+{% liquid
+  assign mt = section.settings.mt | prepend: 'mt-'
+  assign mb = section.settings.mb | prepend: 'mb-'
+
+  if customer
+    assign show_section = section.settings.access_members
+  else
+    assign show_section = section.settings.access_guests
+  endif
+%}
+
+{% if show_section %}
+  <section
+    id="carousel-{{ section.id }}"
+    class="
+      section-{{ section.id }}
+      carousel enter-view
+      {{ section.settings.bg_color }}
+      {{ section.settings.animation }}
+      {{ mt }} {{ mb }}
+    "
+  >
+    <div class="{{ section.settings.container }}">
+      <div class="carousel-inner">
+        {% for block in section.blocks %}
+          {% capture caption %}
+            {% unless block.settings.title == blank %}
+                <div 
+                    class="custom-carousel-caption-main carousel-caption {{ block.settings.caption_position_mobile }} {{ block.settings.caption_position_desktop }}" 
+                    style="--caption-color: {{ block.settings.caption_color }};">
+                    <div 
+                        class="carousel-caption-content {{ block.settings.caption_text_align_mobile }} {{ block.settings.caption_text_align_desktop }}" 
+                        style="--caption-max-width: {{ block.settings.caption_max_width }}px">
+                        {% unless block.settings.subtitle == blank %}
+                            <div 
+                                class="{% unless block.settings.caption_animation == '' %}animate__animated opacity-0 {{ block.settings.caption_animation_speed }}{% endunless %} carousel-animation-delay-400"
+                                data-animate-class="{{ block.settings.caption_animation }}">
+                                <div class="subtitle mb-3 {{ block.settings.subtitle_font_size_mobile | prepend: 'fs-' }} {{ block.settings.subtitle_font_size_desktop | prepend: 'fs-lg-' }}">
+                                    {{ block.settings.subtitle }}
+                                </div>
+                            </div>
+                        {% endunless %}
+                        <div 
+                            class="{% unless block.settings.caption_animation == '' %}animate__animated opacity-0 {{ block.settings.caption_animation_speed }}{% endunless %} carousel-animation-delay-600"
+                            data-animate-class="{{ block.settings.caption_animation }}">
+                            {% if request.page_type == 'index' %}
+                            <h1 class="title mb-4 {{ block.settings.title_font_size_mobile | prepend: 'fs-' }} {{ block.settings.title_font_size_desktop | prepend: 'fs-lg-' }}">
+                                {{ block.settings.title }}
+                            </h1>
+                            {% else %}
+                            <h3 class="title mb-4 {{ block.settings.title_font_size_mobile | prepend: 'fs-' }} {{ block.settings.title_font_size_desktop | prepend: 'fs-lg-' }}">
+                                {{ block.settings.title }}
+                            </h3>
+                            {% endif %}
+                        </div>
+                        {% unless block.settings.description == blank %}
+                            <div 
+                                class="{% unless block.settings.caption_animation == '' %}animate__animated opacity-0 {{ block.settings.caption_animation_speed }}{% endunless %} carousel-animation-delay-800"
+                                data-animate-class="{{ block.settings.caption_animation }}">
+                                <div class="description rte mb-6 {{ block.settings.description_font_size_mobile | prepend: 'fs-' }} {{ block.settings.description_font_size_desktop | prepend: 'fs-lg-' }}">
+                                    {{ block.settings.description }}
+                                </div>
+                            </div>
+                        {% endunless %}
+                        <div 
+                            class="{% unless block.settings.caption_animation == '' %}animate__animated opacity-0 {{ block.settings.caption_animation_speed }}{% endunless %} carousel-animation-delay-1000"
+                            data-animate-class="{{ block.settings.caption_animation }}">
+                            {% unless block.settings.btn_text == blank %}
+                                <a 
+                                    class="btn m-2 {{ block.settings.btn_color }} {{ block.settings.btn_size }}"  
+                                    href="{{ block.settings.btn_url }}">
+                                    {{ block.settings.btn_text }}
+                                </a>
+                            {% endunless %}
+                            {% unless block.settings.btn_secondary_text == blank %}
+                                <a 
+                                    class="btn m-2 {{ block.settings.btn_secondary_color }} {{ block.settings.btn_secondary_size }}"  
+                                    href="{{ block.settings.btn_secondary_url }}">
+                                    {{ block.settings.btn_secondary_text }}
+                                </a>
+                            {% endunless %}
+                        </div>
+                       
+                    </div>
+                </div>
+            {% endunless %}
+          {% endcapture %}
+          {% if block.type == 'slide' %}
+            <div
+              class="carousel-item {% if forloop.first == true %}active{% endif %}"
+              data-index="{{ forloop.index0 }}"
+              {{ block.shopify_attributes }}
+            >
+              {% unless block.settings.slide_link == blank %}
+                <a href="{{ block.settings.slide_link }}" class="carousel-item-link">
+              {% endunless %}
+              {% if block.settings.img_mobile == blank and block.settings.img_desktop == blank %}
+                {% capture current %}{% cycle 1, 2 %}{% endcapture %}
+                {{ 'lifestyle-' | append: current | placeholder_svg_tag: 'bg-secondary' }}
+              {% else %}
+                {{
+                  block.settings.img_mobile
+                  | image_url: width: 300
+                  | image_tag:
+                    class: 'carousel-item-img d-lg-none',
+                    loading: loading,
+                    fetchpriority: fetchpriority,
+                    alt: block.settings.img_mobile.alt,
+                    widths: '100,200,300',
+                    sizes: '(max-width: 991px) calc(100vw - 30px), 1px'
+                }}
+                {{
+                  block.settings.img_desktop
+                  | image_url: width: 1400
+                  | image_tag:
+                    class: 'carousel-item-img d-none d-lg-block',
+                    loading: loading,
+                    fetchpriority: fetchpriority,
+                    alt: block.settings.img_desktop.alt,
+                    widths: '400,600,800,1000,1200,1400',
+                    sizes: '(min-width: 992px) calc(100vw - 30px), 1px'
+                }}
+              {% endif %}
+              {% if block.settings.img_mobile_blur > 0 or block.settings.img_desktop_blur %}
+                <div
+                  class="carousel-item-blur d-lg-none"
+                  style="--blur-amount: {{ block.settings.img_mobile_blur }}px;"
+                ></div>
+                <div
+                  class="carousel-item-blur d-none d-lg-block"
+                  style="--blur-amount: {{ block.settings.img_desktop_blur }}px;"
+                ></div>
+              {% endif %}
+              {{ caption }}
+              {% unless block.settings.slide_link == blank %}
+                </a>
+              {% endunless %}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Hero banner",
+  "settings": [
+    {
+      "type": "header",
+      "content": "General"
+    },
+    {
+      "type": "select",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "bg-dark",
+      "options": [
+        { "group": "Light", "value": "bg-body", "label": "Body" },
+        { "group": "Light", "value": "bg-white", "label": "White" },
+        { "group": "Light", "value": "bg-light", "label": "Light" },
+        { "group": "Dark", "value": "bg-primary", "label": "Primary" },
+        { "group": "Dark", "value": "bg-secondary", "label": "Secondary" },
+        { "group": "Dark", "value": "bg-dark", "label": "Dark" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "container",
+      "label": "Container",
+      "default": "",
+      "options": [
+        { "value": "container", "label": "Container" },
+        { "value": "container-fluid", "label": "Fluid" },
+        { "value": "", "label": "Full-width" }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "lazyload",
+      "label": "Load-load images",
+      "info": "Not recommended to lazyload images if the carousel is positioned above the fold",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "range",
+      "id": "mt",
+      "label": "Margin top",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "mb",
+      "label": "Margin bottom",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Access"
+    },
+    {
+      "type": "checkbox",
+      "id": "access_guests",
+      "label": "Guests",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "access_members",
+      "label": "Members",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Image",
+      "settings": [
+        {
+          "type": "range",
+          "id": "left_margin_percentage",
+          "label": "Left margin percentage",
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "default": 15
+        },
+        {
+          "type": "range",
+          "id": "right_margin_percentage",
+          "label": "right margin percentage",
+          "min": 1,
+          "max": 40,
+          "step": 1,
+          "default": 15
+        },
+        {
+          "type": "header",
+          "content": "Mobile image"
+        },
+        {
+          "type": "image_picker",
+          "id": "img_mobile",
+          "label": "Image",
+          "info": "Suggested image for mobile 900px by 1200px"
+        },
+        {
+          "type": "range",
+          "id": "img_mobile_height",
+          "label": "Image height (px)",
+          "info": "Select '0' to show the whole image",
+          "min": 0,
+          "max": 1000,
+          "step": 50,
+          "default": 500
+        },
+        {
+          "type": "range",
+          "id": "img_mobile_opacity",
+          "label": "Opacity",
+          "min": 0,
+          "max": 1,
+          "step": 0.1,
+          "default": 0.7
+        },
+        {
+          "type": "range",
+          "id": "img_mobile_blur",
+          "label": "Blur",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "select",
+          "id": "caption_position_mobile",
+          "label": "Caption position",
+          "options": [
+            { "value": "carousel-caption-mobile-top", "label": "Top" },
+            { "value": "carousel-caption-mobile-center", "label": "Center" },
+            { "value": "carousel-caption-mobile-bottom", "label": "Bottom" }
+          ],
+          "default": "carousel-caption-mobile-center"
+        },
+        {
+          "type": "select",
+          "id": "caption_text_align_mobile",
+          "label": "Caption text-align",
+          "options": [
+            { "value": "text-start", "label": "Left" },
+            { "value": "text-center", "label": "Center" },
+            { "value": "text-end", "label": "Right" }
+          ],
+          "default": "text-center"
+        },
+        {
+          "type": "header",
+          "content": "Desktop image"
+        },
+        {
+          "type": "image_picker",
+          "id": "img_desktop",
+          "label": "Image",
+          "info": "Suggested image for desktop 1920px by 650px"
+        },
+        {
+          "type": "range",
+          "id": "img_desktop_height",
+          "label": "Image height (px)",
+          "info": "Select '0' to show the whole image",
+          "min": 0,
+          "max": 1000,
+          "step": 50,
+          "default": 800
+        },
+        {
+          "type": "range",
+          "id": "img_desktop_opacity",
+          "label": "Opacity",
+          "min": 0,
+          "max": 1,
+          "step": 0.1,
+          "default": 0.7
+        },
+        {
+          "type": "range",
+          "id": "img_desktop_blur",
+          "label": "Blur",
+          "min": 0,
+          "max": 10,
+          "step": 1,
+          "default": 0
+        },
+        {
+          "type": "select",
+          "id": "caption_position_desktop",
+          "label": "Caption position",
+          "options": [
+            { "value": "carousel-caption-desktop-left", "label": "Left" },
+            { "value": "carousel-caption-desktop-center", "label": "Center" },
+            { "value": "carousel-caption-desktop-right", "label": "Right" },
+            { "value": "carousel-caption-desktop-bottom", "label": "Bottom" }
+          ],
+          "default": "carousel-caption-desktop-bottom"
+        },
+        {
+          "type": "select",
+          "id": "caption_text_align_desktop",
+          "label": "Caption text-align",
+          "options": [
+            { "value": "text-lg-start", "label": "Left" },
+            { "value": "text-lg-center", "label": "Center" },
+            { "value": "text-lg-end", "label": "Right" }
+          ],
+          "default": "text-lg-center"
+        },
+        {
+          "type": "header",
+          "content": "Caption"
+        },
+        {
+          "type": "text",
+          "id": "caption_max_width",
+          "label": "Caption max-width (px)",
+          "default": "600"
+        },
+        {
+          "type": "color",
+          "id": "caption_color",
+          "label": "Caption color",
+          "default": "#fff"
+        },
+        {
+          "type": "select",
+          "id": "caption_animation",
+          "label": "Caption animation",
+          "default": "animate__fadeInUp",
+          "options": [
+            { "group": "Disabled", "value": "", "label": "No animation" },
+            { "group": "Fade", "value": "animate__fadeIn", "label": "Fade In" },
+            { "group": "Fade", "value": "animate__fadeInDown", "label": "Fade-in-down" },
+            { "group": "Fade", "value": "animate__fadeInLeft", "label": "Fade-in-left" },
+            { "group": "Fade", "value": "animate__fadeInRight", "label": "Fade-in-right" },
+            { "group": "Fade", "value": "animate__fadeInUp", "label": "Fade-in-up" },
+            { "group": "Zoom", "value": "animate__zoomIn", "label": "Zoom-in" },
+            { "group": "Zoom", "value": "animate__zoomInDown", "label": "Zoom-in-down" },
+            { "group": "Zoom", "value": "animate__zoomInLeft", "label": "Zoom-in-left" },
+            { "group": "Zoom", "value": "animate__zoomInRight", "label": "Zoom-in-right" },
+            { "group": "Zoom", "value": "animate__zoomInUp", "label": "Zoom-in-up" },
+            { "group": "Back", "value": "animate__backInDown", "label": "Back-in-down" },
+            { "group": "Back", "value": "animate__backInLeft", "label": "Back-in-left" },
+            { "group": "Back", "value": "animate__backInRight", "label": "Back-in-right" },
+            { "group": "Back", "value": "animate__backInUp", "label": "Back-in-up" },
+            { "group": "Bounce", "value": "animate__bounceIn", "label": "Bounce-in" },
+            { "group": "Bounce", "value": "animate__bounceInDown", "label": "Bounce-in-down" },
+            { "group": "Bounce", "value": "animate__bounceInLeft", "label": "Bounce-in-left" },
+            { "group": "Bounce", "value": "animate__bounceInRight", "label": "Bounce-in-right" },
+            { "group": "Bounce", "value": "animate__bounceInUp", "label": "Bounce-in-up" },
+            { "group": "LightSpeed", "value": "animate__lightSpeedInLeft", "label": "LightSpeed-in-left" },
+            { "group": "LightSpeed", "value": "animate__lightSpeedInRight", "label": "LightSpeed-in-right" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "caption_animation_speed",
+          "label": "Caption animation speed",
+          "default": "",
+          "options": [
+            { "value": "animate__slower", "label": "Slower" },
+            { "value": "animate__slow", "label": "Slow" },
+            { "value": "", "label": "Normal" },
+            { "value": "animate__fast", "label": "Fast" },
+            { "value": "animate__faster", "label": "Faster" }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle",
+          "info": "It will show above the title. Leave empty to disable"
+        },
+        {
+          "type": "range",
+          "id": "subtitle_font_size_mobile",
+          "label": "Subtitle font-size | mobile",
+          "min": 1,
+          "max": 12,
+          "default": 2
+        },
+        {
+          "type": "range",
+          "id": "subtitle_font_size_desktop",
+          "label": "Subtitle font-size | desktop",
+          "min": 1,
+          "max": 12,
+          "default": 2
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "info": "Leave empty to disable captions"
+        },
+        {
+          "type": "range",
+          "id": "title_font_size_mobile",
+          "label": "Title font-size | mobile",
+          "min": 1,
+          "max": 12,
+          "default": 6
+        },
+        {
+          "type": "range",
+          "id": "title_font_size_desktop",
+          "label": "Title font-size | desktop",
+          "min": 1,
+          "max": 12,
+          "default": 8
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description",
+          "info": "Leave empty to disable"
+        },
+        {
+          "type": "range",
+          "id": "description_font_size_mobile",
+          "label": "Description font-size | mobile",
+          "min": 1,
+          "max": 12,
+          "default": 2
+        },
+        {
+          "type": "range",
+          "id": "description_font_size_desktop",
+          "label": "Description font-size | desktop",
+          "min": 1,
+          "max": 12,
+          "default": 3
+        },
+        {
+          "type": "header",
+          "content": "Primary button"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button text",
+          "info": "Leave empty to disable"
+        },
+        {
+          "type": "url",
+          "id": "btn_url",
+          "label": "Button URL"
+        },
+        {
+          "type": "select",
+          "id": "btn_color",
+          "label": "Button color",
+          "default": "btn-primary",
+          "options": [
+            { "group": "Normal", "value": "btn-link", "label": "Link" },
+            { "group": "Normal", "value": "btn-white", "label": "White" },
+            { "group": "Normal", "value": "btn-light", "label": "Light" },
+            { "group": "Normal", "value": "btn-dark", "label": "Dark" },
+            { "group": "Normal", "value": "btn-primary", "label": "Primary" },
+            { "group": "Normal", "value": "btn-secondary", "label": "Secondary" },
+            { "group": "Normal", "value": "btn-success", "label": "Success" },
+            { "group": "Normal", "value": "btn-danger", "label": "Danger" },
+            { "group": "Normal", "value": "btn-warning", "label": "Warning" },
+            { "group": "Normal", "value": "btn-info", "label": "Info" },
+            { "group": "Outline", "value": "btn-outline-light", "label": "Light Outline" },
+            { "group": "Outline", "value": "btn-outline-dark", "label": "Dark Outline" },
+            { "group": "Outline", "value": "btn-outline-primary", "label": "Primary Outline" },
+            { "group": "Outline", "value": "btn-outline-secondary", "label": "Secondary Outline" },
+            { "group": "Outline", "value": "btn-outline-success", "label": "Success Outline" },
+            { "group": "Outline", "value": "btn-outline-danger", "label": "Danger Outline" },
+            { "group": "Outline", "value": "btn-outline-warning", "label": "Warning Outline" },
+            { "group": "Outline", "value": "btn-outline-info", "label": "Info Outline" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "btn_size",
+          "label": "Button size",
+          "default": "btn-md",
+          "options": [
+            { "value": "btn-sm", "label": "Small" },
+            { "value": "btn-md", "label": "Normal" },
+            { "value": "btn-lg", "label": "Large" }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Secondary button"
+        },
+        {
+          "type": "text",
+          "id": "btn_secondary_text",
+          "label": "Button text",
+          "info": "Leave empty to disable"
+        },
+        {
+          "type": "url",
+          "id": "btn_secondary_url",
+          "label": "Button URL"
+        },
+        {
+          "type": "select",
+          "id": "btn_secondary_color",
+          "label": "Button color",
+          "default": "btn-primary",
+          "options": [
+            { "group": "Normal", "value": "btn-link", "label": "Link" },
+            { "group": "Normal", "value": "btn-white", "label": "White" },
+            { "group": "Normal", "value": "btn-light", "label": "Light" },
+            { "group": "Normal", "value": "btn-dark", "label": "Dark" },
+            { "group": "Normal", "value": "btn-primary", "label": "Primary" },
+            { "group": "Normal", "value": "btn-secondary", "label": "Secondary" },
+            { "group": "Normal", "value": "btn-success", "label": "Success" },
+            { "group": "Normal", "value": "btn-danger", "label": "Danger" },
+            { "group": "Normal", "value": "btn-warning", "label": "Warning" },
+            { "group": "Normal", "value": "btn-info", "label": "Info" },
+            { "group": "Outline", "value": "btn-outline-light", "label": "Light Outline" },
+            { "group": "Outline", "value": "btn-outline-dark", "label": "Dark Outline" },
+            { "group": "Outline", "value": "btn-outline-primary", "label": "Primary Outline" },
+            { "group": "Outline", "value": "btn-outline-secondary", "label": "Secondary Outline" },
+            { "group": "Outline", "value": "btn-outline-success", "label": "Success Outline" },
+            { "group": "Outline", "value": "btn-outline-danger", "label": "Danger Outline" },
+            { "group": "Outline", "value": "btn-outline-warning", "label": "Warning Outline" },
+            { "group": "Outline", "value": "btn-outline-info", "label": "Info Outline" }
+          ]
+        },
+        {
+          "type": "select",
+          "id": "btn_secondary_size",
+          "label": "Button size",
+          "default": "btn-md",
+          "options": [
+            { "value": "btn-sm", "label": "Small" },
+            { "value": "btn-md", "label": "Normal" },
+            { "value": "btn-lg", "label": "Large" }
+          ]
+        },
+        {
+          "type": "header",
+          "content": "Other settings"
+        },
+        {
+          "type": "url",
+          "id": "slide_link",
+          "label": "Slide link",
+          "info": "Use this option if you prefer linking the whole slide and not through the button settings above."
+        }
+      ],
+      "limit": 1
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero banner",
+      "blocks": [
+        {
+          "type": "slide",
+          "settings": {
+            "title": "Caption for the 1st slide"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

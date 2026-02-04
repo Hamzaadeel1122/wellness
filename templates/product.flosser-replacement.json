@@ -1,0 +1,995 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "zp-product-header-content": {
+      "type": "product-header-content-zipifypages",
+      "settings": {}
+    },
+    "template-product": {
+      "type": "template-product",
+      "blocks": {
+        "15f00db4-48cd-4392-91c0-aaf0c622dd42": {
+          "type": "title",
+          "settings": {
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 7,
+            "mt": 0,
+            "mb": 2
+          }
+        },
+        "12d9314a-c9b3-4c19-bdc1-96fbed9e107a": {
+          "type": "price",
+          "settings": {
+            "font_size_mobile": 4,
+            "font_size_desktop": 4,
+            "mt": 0,
+            "mb": 5
+          }
+        },
+        "product_switcher_j7gKUt": {
+          "type": "product_switcher",
+          "disabled": true,
+          "settings": {
+            "metafield": "ecomify.product_switcher",
+            "title": "Select Product",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "title_truncate": "text-truncate",
+            "selector_style": "buttons",
+            "mt": 5,
+            "mb": 5
+          }
+        },
+        "skio_subscriptions_yc_s20_app_block_F3WPTC": {
+          "type": "shopify://apps/skio-subscriptions-yc-s20/blocks/app-block/de50f7a4-0bb0-4d4c-84e2-c03dce83436d",
+          "disabled": true,
+          "settings": {
+            "form_id": "product-form-{{section.id}}",
+            "start_onetime": "false",
+            "onetime_first": "false",
+            "default_subscription": "",
+            "group_border_radius": 5,
+            "group_border_shadow": true,
+            "group_border_selected_color": "#78dad2",
+            "onetime_title": "One Time",
+            "subscription_title": "Subscribe",
+            "prepaid_title": "",
+            "discount_format": "percent",
+            "discount_style": "bubble",
+            "discount_prefix": "Save",
+            "discount_suffix": "",
+            "discount_color": "#174a50"
+          }
+        },
+        "subscription_widget_iaL6xH": {
+          "type": "subscription_widget",
+          "settings": {}
+        },
+        "ee812500-3080-4131-9bc9-08fe223ec0c0": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_qty_field": true,
+            "qty_field_position": "inline",
+            "show_buy_btn": false,
+            "show_dynamic_buttons": false,
+            "atc_btn_show_price": false,
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "1012e638-6dbc-4f7d-8d1f-74689a11b8f3": {
+          "type": "qty_breaks",
+          "disabled": true,
+          "settings": {
+            "title": "Buy more & save up to 40%",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "metafield": "ecomify.qty_breaks",
+            "save_badge_color": "bg-success text-white",
+            "preferred_option": "2",
+            "preferred_option_text": "Most Popular",
+            "price_logic": "item",
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "28c4bace-a705-4813-8902-7359da7b2c43": {
+          "type": "accordion",
+          "settings": {
+            "accordion_style": "accordion-flush",
+            "open_first_item": false,
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "title_1": "DESCRIPTION",
+            "description_1": "<p>Maintain optimal oral hygiene with our Water Flosser Replacement Heads. Designed specifically for the Wellnesse Water Flosser, these replacement heads ensure a consistent and effective cleaning experience. </p><p>Water Flosser users find it useful to have extra replacement heads on hand—perfect for families sharing one water flosser and equally convenient for keeping one packed and ready to go when you travel. This pack contains two of the main water flosser heads.</p>",
+            "html_content_1": "",
+            "description_1_is_desc": false,
+            "icon_1": "",
+            "title_2": "WHY REPLACE?",
+            "description_2": "<p>Just like your toothbrush, flosser heads should be replaced for optimal performance. Regular replacement ensures a steady, effective stream of water pressure, helping you maintain healthy gums, fresh breath, and a cleaner mouth—without missing a beat. Having multiple flosser heads also allows you to share the device among family members or to use for travel.</p>",
+            "html_content_2": "",
+            "icon_2": "",
+            "title_3": "WHAT'S INCLUDED",
+            "description_3": "<p>2 Replacement Water Flosser heads: Compatible with the Wellnesse Water Flosser, these tips are easy to install and designed for comfort and control. (Water flosser not included)</p>",
+            "html_content_3": "",
+            "icon_3": "",
+            "title_4": "HOW TO CLEAN",
+            "description_4": "<p>To Clean: Mix equal parts warm (not hot) water and vinegar to fill up the flosser reservoir. Run the mix through the flosser for about 30 seconds and leave the remaining solution in the reservoir for about 5 minutes. Empty the solution, then fill the flosser back up with warm water and rinse thoroughly to remove any remaining vinegar.</p><p>Suggested cleaning schedule is once per week with the vinegar solution.</p><p><br/>After each regular use, empty the reservoir of any remaining water and leave open to prevent bacteria growth.</p><p>Kind reminder: Please be sure to close the charging port when cleaning to prevent water from entering and causing equipment malfunction.</p>",
+            "html_content_4": "",
+            "icon_4": "",
+            "title_5": "",
+            "description_5": "",
+            "html_content_5": "",
+            "icon_5": "",
+            "title_6": "",
+            "description_6": "",
+            "html_content_6": "",
+            "icon_6": "",
+            "mt": 3,
+            "mb": 7
+          }
+        },
+        "6013329c-a6f0-468d-b01b-b2faf3421650": {
+          "type": "trust_badges",
+          "disabled": true,
+          "settings": {
+            "label": "Trust badges list",
+            "max_width": "560",
+            "col_size": "col-4",
+            "img_size": "35",
+            "text_1": "No Compromises <br> In Quality",
+            "text_2": "100% Satisfaction <br> Guarantee",
+            "text_3": "Free Shipping <br> Over $100",
+            "text_4": "",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "16019ab6-f8d7-43bf-b3d8-b80dd76021c3": {
+          "type": "delivery_info",
+          "settings": {
+            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"currentColor\" class=\"bi bi-truck\" viewbox=\"0 0 16 16\"><path d=\"M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5v-7zm1.294 7.456A1.999 1.999 0 0 1 4.732 11h5.536a2.01 2.01 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456zM12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12v4zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z\"></path></svg>",
+            "title": "Delivery Info",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p><strong>Domestic</strong>: 2-3 days; <strong>International</strong>: 7-10 days</p>",
+            "delivery_start_days": 3,
+            "delivery_end_days": 10,
+            "delivery_message": "Order within the next 23 hours 11 minutes to receive it. Estimated delivery is between",
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "f706cec8-65d0-451f-a7e2-aab03ef5b5e0": {
+          "type": "bought_together",
+          "settings": {
+            "title": "Pairs Well With",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "metafield": "ecomify.upsell",
+            "limit": 1,
+            "img_orientation": "square",
+            "img_thumbnail": "img-thumbnail",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "marquee_iTtLnL": {
+          "type": "marquee",
+          "settings": {
+            "bg_color": "bg-dark text-white",
+            "link": "",
+            "bg_gradient": false,
+            "text": "Water Pulse Technology, Customizable Settings, Safe and Effective, Large Water Tank, Easy to Charge, Compact & Portable Design, Designed for Essential Oil Use",
+            "font_size_mobile": 3,
+            "font_size_desktop": 3,
+            "text_transform": "text-capitalize",
+            "list_label": "Promotional Features",
+            "animation_duration": 20,
+            "marquee_direction": "left",
+            "separator": "separator-dot",
+            "gap": 6,
+            "pt": 2,
+            "pb": 2,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "testimonial_QRdpy7": {
+          "type": "testimonial",
+          "settings": {
+            "show_verified_badge": true,
+            "show_below_gallery_desktop": true,
+            "testimonial_1": "<p>“These replacement heads are just what I needed. Easy to swap out and keep my flosser working like new!”</p>",
+            "author_1": "Jamie L.",
+            "testimonial_2": "<p>“Great value for a 2-pack. I like having extras on hand for the whole family.”</p>",
+            "author_2": "Alex M.",
+            "testimonial_3": "",
+            "author_3": "GINA",
+            "mt": 5,
+            "mb": 5
+          }
+        }
+      },
+      "block_order": [
+        "15f00db4-48cd-4392-91c0-aaf0c622dd42",
+        "12d9314a-c9b3-4c19-bdc1-96fbed9e107a",
+        "product_switcher_j7gKUt",
+        "skio_subscriptions_yc_s20_app_block_F3WPTC",
+        "subscription_widget_iaL6xH",
+        "ee812500-3080-4131-9bc9-08fe223ec0c0",
+        "1012e638-6dbc-4f7d-8d1f-74689a11b8f3",
+        "28c4bace-a705-4813-8902-7359da7b2c43",
+        "6013329c-a6f0-468d-b01b-b2faf3421650",
+        "16019ab6-f8d7-43bf-b3d8-b80dd76021c3",
+        "f706cec8-65d0-451f-a7e2-aab03ef5b5e0",
+        "marquee_iTtLnL",
+        "testimonial_QRdpy7"
+      ],
+      "settings": {
+        "show_breadcrumbs": false,
+        "show_share_btn": false,
+        "product_promo_background_color": "#ee1882",
+        "product_promo_font_color": "#ffffff",
+        "jump_to_variant": true,
+        "gallery_img_orientation": "square",
+        "gallery_img_thumbnail": "",
+        "gallery_mobile_full_width": true,
+        "gallery_show_thumbnails_mobile": true,
+        "gallery_enable_lightbox": true,
+        "gallery_arrows": "thumbs-slider",
+        "prev_next_show": true,
+        "prev_next_img_orientation": "square",
+        "prev_next_img_thumbnail": "",
+        "pt": 9,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "skio-selected-purchase-background": "#f3e1d7",
+        "skio-selected-radio-btn-color": "#f3e1d7",
+        "skio-save-benefit-text-one": "Free gift on 3rd + 6th orders",
+        "skio-save-benefit-text-two": "Locked in lowest price",
+        "skio-save-benefit-text-three": "No commitment, cancel anytime"
+      }
+    },
+    "16724093711e2e0ee2": {
+      "type": "apps",
+      "settings": {}
+    },
+    "richtext_YKPGMr": {
+      "type": "richtext",
+      "custom_css": [],
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Nothing To Lose – Everything To Gain",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<h4>No Regrets Allowed! Try Wellnesse Risk-Free With Our Happiness Guarantee</h4><h1></h1><p>At Wellnesse, we believe everything should be this good. That's why we're making it risk-free for you to try! If you're not happy with your purchase for whatever reason, just contact our customer service team within 30 days and we'll make sure you're happy.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 10,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_CEmV3y": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_BV4cAP": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 3,
+            "subtitle_font_size_desktop": 3,
+            "title": "​​Gentle on Gums. Tough on Plaque.",
+            "title_font_size_mobile": 7,
+            "title_font_size_desktop": 6,
+            "description": "<p>Whether you're focused on reducing gum sensitivity, battling bad breath, or just aiming for that squeaky-clean feeling between dental visits, our replacement heads help you get there—without harsh chemicals or rough floss.</p><p>Pair the water flosser with the Balance Mouth Blend for next-level clean.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_raUBNX": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/IMG_0434.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/IMG_0434.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_BV4cAP",
+        "image_raUBNX"
+      ],
+      "custom_css": [
+        "h2 {color: #000000;}",
+        "p {color: #000000;}",
+        "div {color: #000000;}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_nkcHeE": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_7Lqteg": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Water_Head_Replacements-10_1.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Water_Head_Replacements-10_1.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_KggebU": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Keep Your Clean Routine Flowing",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Over time, tips can harbor bacteria, mold, and mineral deposits—especially if they’re not dried properly or cleaned regularly.</p><p><br/>Even with regular rinsing, some microorganisms can accumulate, potentially reintroducing bacteria into your mouth.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_7Lqteg",
+        "text_KggebU"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "testimonials_HTYWyx": {
+      "type": "testimonials",
+      "blocks": {
+        "item_4UcaGD": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Monika",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#779896",
+            "description": "<p>\"An absolute MUST for my daughter who is struggling to get a deep clean with braces. We add the Mouth Oil so she gets a fresh, clean feel that flossing alone can't provide. Love this water flosser!\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_UhxGEx": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Genna",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#779896",
+            "description": "<p>\"Leaves my gums feeling healthier than ever. This water flosser gets deeper into my teeth and gums and removes bacteria that my other oral health tools cannot reach. I add a few drops of the Balanced Mouth Blend to the water flosser and it leaves my mouth feeling healthier than it ever has.\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_Rp7Ac6": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img_width": "70",
+            "img_height": "70",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "Kaelie",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "show_stars": true,
+            "star_color": "#779896",
+            "description": "<p>\"Paired with the Balance Mouth Blend, this water flosser gives you the freshest breath with a clean mouth feel that lasts all day. It's so good.\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_4UcaGD",
+        "item_UhxGEx",
+        "item_Rp7Ac6"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "SOME OF OUR CUSTOMER REVIEWS",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "media_with_text_icons_dVM3a4": {
+      "type": "media-with-text-icons",
+      "blocks": {
+        "feature_PW6yby": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_11_c0c0710a-72ff-4d5a-9009-38fcf0a2f177.png",
+            "feature_title": "98% of users claim",
+            "feature_title_font_size_mobile": 4,
+            "feature_title_font_size_desktop": 5,
+            "feature_description": "Wellnesse Whitening Toothpaste improves the health of their teeth",
+            "feature_description_font_size_mobile": 2,
+            "feature_description_font_size_desktop": 3,
+            "icon_position": "top",
+            "feature_text_align": "text-center"
+          }
+        },
+        "feature_WYmQyt": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_11_2.png",
+            "feature_title": "79% of users claim",
+            "feature_title_font_size_mobile": 4,
+            "feature_title_font_size_desktop": 5,
+            "feature_description": "Their gums appear healthier and breath smells better",
+            "feature_description_font_size_mobile": 2,
+            "feature_description_font_size_desktop": 3,
+            "icon_position": "top",
+            "feature_text_align": "text-center"
+          }
+        },
+        "feature_NKzN4B": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/Group_13_1.png",
+            "feature_title": "82% of users claim",
+            "feature_title_font_size_mobile": 4,
+            "feature_title_font_size_desktop": 5,
+            "feature_description": "They feel more confident going to their dental appointments",
+            "feature_description_font_size_mobile": 2,
+            "feature_description_font_size_desktop": 3,
+            "icon_position": "top",
+            "feature_text_align": "text-center"
+          }
+        },
+        "feature_EWAh6j": {
+          "type": "feature",
+          "settings": {
+            "icon": "shopify://shop_images/lav.png",
+            "feature_title": "95% of users claim",
+            "feature_title_font_size_mobile": 4,
+            "feature_title_font_size_desktop": 5,
+            "feature_description": "Their teeth are whiter after consistent use",
+            "feature_description_font_size_mobile": 2,
+            "feature_description_font_size_desktop": 3,
+            "icon_position": "top",
+            "feature_text_align": "text-center"
+          }
+        }
+      },
+      "block_order": [
+        "feature_PW6yby",
+        "feature_WYmQyt",
+        "feature_NKzN4B",
+        "feature_EWAh6j"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-info text-white",
+        "bg_gradient": false,
+        "main_image": "shopify://shop_images/Untitled_design_-_2024-08-21T211144.883.png",
+        "video": "",
+        "autoplay": false,
+        "loop": false,
+        "muted": false,
+        "controls": false,
+        "img_border": "",
+        "center_text_mobile": true,
+        "title": "Clinically Proven Micro-Hydroxyapetite",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "When it comes to both preventing cavities and reducing sensitivity of teeth, hydroxyapatite is incredibly effective at re-mineralizing teeth, which in turn leads to stronger teeth that are more resistant to cavity-causing foods and drinks. It may also help reverse small cavities.",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "content_align": "flex-md-row",
+        "container": "container",
+        "max_width": "",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_fEqDGE": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_4WYUjT": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "When Two Amazing Products Come Together...",
+            "title_font_size_mobile": 7,
+            "title_font_size_desktop": 6,
+            "description": "<p>Pairing our Mouth Blend with a water flosser can enhance oral health by reducing inflammation, soothe irritated gums, and fight harmful bacteria in the mouth. Add approximately 10 drops to the Water Flosser tank to experience an exceptional clean.</p><p>The Mouth Blend leaves a refreshing taste, giving you cleaner, fresher breath. Some essential oils are known for their analgesic qualities, which may offer mild relief from toothaches or gum pain when added to your water flosser. </p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "SHOP THE BALANCE MOUTH BLEND",
+            "btn_url": "shopify://products/concentrated-mouthwash",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_W8Bk4p": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Wellnesse_Water_Flosser-11.jpg",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Wellnesse_Water_Flosser-11.jpg",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_4WYUjT",
+        "image_W8Bk4p"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: #000000;}",
+        "p {color: #000000;}"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-warning text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "featured_products_3JEtMg": {
+      "type": "featured-products",
+      "blocks": {
+        "block_GNnxYN": {
+          "type": "block",
+          "settings": {
+            "products": [],
+            "collection": "oral-care",
+            "limit": 8,
+            "tab_title": ""
+          }
+        }
+      },
+      "block_order": [
+        "block_GNnxYN"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Complete Your Oral Care Routine",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 7,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 8,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "d167404f-6e0f-4b9a-9302-986b992f1537": {
+      "type": "sticky-atc",
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "max_width": "600",
+        "product_img_orientation": "square",
+        "product_img_thumbnail": "img-thumbnail",
+        "show_qty_field": true
+      }
+    },
+    "animated_counters_n3XTJT": {
+      "type": "animated-counters",
+      "blocks": {
+        "item_8wEFM4": {
+          "type": "item",
+          "settings": {
+            "value": "40",
+            "suffix": "%",
+            "value_font_size_mobile": 8,
+            "value_font_size_desktop": 10,
+            "value_color": "text-primary",
+            "show_circle": true,
+            "circle_progress": 40,
+            "circle_inactive_color": "#e9ecef",
+            "circle_active_color": "#d81b60",
+            "title": "Animated Counters",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-outline-primary",
+            "btn_size": ""
+          }
+        },
+        "item_Jdy8Fk": {
+          "type": "item",
+          "settings": {
+            "value": "100",
+            "suffix": "%",
+            "value_font_size_mobile": 8,
+            "value_font_size_desktop": 10,
+            "value_color": "text-primary",
+            "show_circle": true,
+            "circle_progress": 100,
+            "circle_inactive_color": "#e9ecef",
+            "circle_active_color": "#d81b60",
+            "title": "Animated Counters",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-outline-primary",
+            "btn_size": ""
+          }
+        },
+        "item_Pqpx3c": {
+          "type": "item",
+          "settings": {
+            "value": "75",
+            "suffix": "%",
+            "value_font_size_mobile": 8,
+            "value_font_size_desktop": 10,
+            "value_color": "text-primary",
+            "show_circle": true,
+            "circle_progress": 75,
+            "circle_inactive_color": "#e9ecef",
+            "circle_active_color": "#d81b60",
+            "title": "Animated Counters",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-outline-primary",
+            "btn_size": ""
+          }
+        },
+        "item_jb9wdG": {
+          "type": "item",
+          "settings": {
+            "value": "25",
+            "suffix": "%",
+            "value_font_size_mobile": 8,
+            "value_font_size_desktop": 10,
+            "value_color": "text-primary",
+            "show_circle": true,
+            "circle_progress": 25,
+            "circle_inactive_color": "#e9ecef",
+            "circle_active_color": "#d81b60",
+            "title": "Animated Counters",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>Pair large text with an image to give focus to your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-outline-primary",
+            "btn_size": ""
+          }
+        }
+      },
+      "block_order": [
+        "item_8wEFM4",
+        "item_Jdy8Fk",
+        "item_Pqpx3c",
+        "item_jb9wdG"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "text_align": "text-center",
+        "title": "Animated Counters",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 6,
+        "description": "<p>Add on optional description to this section</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "speed": 2,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "pt": 9,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "scrolling_text_gRV3n9": {
+      "type": "scrolling-text",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "rounded": false,
+        "layout": "text_first",
+        "section_bg_color": "bg-dark text-white",
+        "section_bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "img_thumbnail": "",
+        "mobile_image_size": "small",
+        "content_text_align": "text-start",
+        "title": "Our Formulation",
+        "title_color": "#ffffff",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 12,
+        "description": "<p>Provides users with the following results...</p>",
+        "description_color": "#ffffff",
+        "description_font_size_mobile": 4,
+        "description_font_size_desktop": 3,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "scrolling_text_speed": 100,
+        "scrolling-text": "<p>Clean teeth</p><p>Corrected cavities</p><p>Faded Stains</p><p>Soothed gums</p><p>Fresh breath</p><p>Healthier smile</p><p>More confidence</p>",
+        "scrolling_text_align": "text-start",
+        "scrolling_text_weight": "fw-normal",
+        "scrolling_text_transform": "text-uppercase",
+        "text_font_size_desktop": 2,
+        "text_line_height_desktop": 4,
+        "text_font_size_mobile": 2,
+        "text_line_height_mobile": 7,
+        "content_align": "center",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "access_guests": true,
+        "access_members": true,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "17327820538497e48c": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_widget_jMjnkz": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_widget_jMjnkz"
+      ],
+      "settings": {}
+    },
+    "zp-product-footer-content": {
+      "type": "product-footer-content-zipifypages",
+      "settings": {}
+    }
+  },
+  "order": [
+    "zp-product-header-content",
+    "template-product",
+    "16724093711e2e0ee2",
+    "richtext_YKPGMr",
+    "image_with_text_CEmV3y",
+    "image_with_text_nkcHeE",
+    "testimonials_HTYWyx",
+    "media_with_text_icons_dVM3a4",
+    "image_with_text_fEqDGE",
+    "featured_products_3JEtMg",
+    "d167404f-6e0f-4b9a-9302-986b992f1537",
+    "animated_counters_n3XTJT",
+    "scrolling_text_gRV3n9",
+    "17327820538497e48c",
+    "zp-product-footer-content"
+  ]
+}

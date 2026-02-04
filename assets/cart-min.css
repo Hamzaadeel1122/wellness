@@ -1,0 +1,72 @@
+.cart-icon{position:relative}.cart-icon .badge{position:absolute;top:2px;right:0;width:18px;height:18px;display:flex;align-items:center;justify-content:center;border-radius:50%!important}#cart,#offcanvas-cart .offcanvas-body{transition:.2s ease-out}#cart.loading,#offcanvas-cart.loading .offcanvas-body{opacity:.25}#offcanvas-cart .product-item-price{flex-shrink:0;line-height:1.2}#offcanvas-cart .quantity-wrapper{max-width:100px}#offcanvas-cart .quantity-wrapper .form-control{padding-top:.25rem;padding-bottom:.25rem}#offcanvas-cart .btn[data-remove-line-item]{display:flex;color:var(--bs-body-color);opacity:.75;border:none}#cart-shipping-protection,#cart-shipping-protection-features,#offcanvas-cart-deskop-upsells,.cart-goal .progress-bar{border-radius:var(--bs-border-radius)}#offcanvas-cart .btn[data-remove-line-item]:focus,#offcanvas-cart .btn[data-remove-line-item]:hover{opacity:1}#offcanvas-cart .btn[data-remove-line-item]:focus-visible{box-shadow:0 0 0 .25rem rgba(var(--bs-primary-rgb),.25)}#offcanvas-cart .payment-icons svg{width:auto;max-height:20px}#offcanvas-cart-empty{display:flex;justify-content:center;flex-direction:column;align-items:center;height:100%}#offcanvas-cart-empty svg{animation:1s linear infinite alternate offcanvas-cart-empty-svg-animation}@keyframes offcanvas-cart-empty-svg-animation{from{transform:translateX(-.5rem)}to{transform:translateX(.5rem)}}#offcanvas-cart-deskop-upsells{position:fixed;top:0;right:415px;width:380px;height:calc(100% - 1.5rem);z-index:1045;background-color:var(--bs-body-bg);visibility:hidden;opacity:0;margin:.75rem;padding:1rem;transition:.2s ease-out;overflow:auto}#offcanvas-cart-deskop-upsells::-webkit-scrollbar{display:none}#offcanvas-cart.show+#offcanvas-cart-deskop-upsells{visibility:visible;opacity:1}#offcanvas-cart.hiding+#offcanvas-cart-deskop-upsells{visibility:hidden;opacity:0}@media (max-width:991px){#offcanvas-cart-deskop-upsells{display:none!important}}@media (min-width:992px){#offcanvas-cart #cart-upsell[data-layout=vertical]{display:none!important}}.cart-goal .progress{position:relative;overflow:visible}.cart-goal-icon{position:absolute;right:0;top:50%;transform:translateY(-50%);width:1.75rem;height:1.75rem;border-radius:50%;display:flex;align-items:center;justify-content:center;background-color:var(--bs-light-darken-5)}#cart-upsell-title{border-bottom:1px solid var(--bs-border-color);padding-bottom:.5rem}.cart-upsell-list-horizontal{display:flex;flex-wrap:nowrap;overflow:auto;padding:0 .5rem 1rem;margin:0 -1rem .75rem}.cart-upsell-list-horizontal .product-item{width:42%;flex-shrink:0}.cart-upsell-list-horizontal .product-item .spr-badge-starrating{margin:0}.cart-upsell-list-horizontal .product-item .spr-badge-caption{display:block;line-height:1}.cart-upsell-list-vertical .product-item .spr-badge{margin-bottom:.25rem}.cart-upsell-list-vertical .product-item form{display:flex;align-items:center}.cart-upsell-list-vertical .product-item form .form-select{margin-bottom:0!important;margin-right:.5rem}body .pw-route-protection{padding:0}body .pw-route-protection .pw-container:not(.legacy) .pw-row-2 .pw-price{font-size:14px;line-height:normal;color:var(--bs-body-color)}body .pw-route-protection .pw-container:not(.legacy) .pw-row-3 .capsule{padding:2px 6px;background-color:var(--bs-light)}body .pw-route-protection .pw-container:not(.legacy) .pw-row-1 .pw-toggle-wrapper .pw-switch{background-color:rgba(var(--bs-dark-rgb),.5)}body .pw-route-protection .pw-container:not(.legacy) .pw-row-1 .pw-toggle-wrapper .pw-switch[data-toggle=true]{background-color:var(--bs-dark)}body .pw-route-protection .pw-container:not(.legacy) .pw-row-1 .left .pw-title{color:var(--bs-body-color)}body .pw-route-protection .pw-container:not(.legacy) .pw-row-2 .pw-subtitle-text{color:var(--bs-body-color);opacity:.75}#cart-testimonial{position:relative;padding:.5rem;line-height:normal}#cart-testimonial.has-testimonial-img{margin-left:.75rem;padding-left:2rem}#cart-testimonial img{position:absolute;top:50%;left:0;transform:translate(-25%,-50%)}#cart-shipping-protection{padding:1rem 1rem .75rem}#cart-shipping-protection.text-white .form-check-input:checked{--bs-form-switch-bg:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23000'/%3e%3c/svg%3e");background-color:var(--bs-white);border-color:var(--bs-white)}#cart-shipping-protection-features{background-color:rgba(255,255,255,.1)}#cart-shipping-protection-features ul{list-style:none;display:flex;justify-content:space-evenly;padding:.5rem;margin:.75rem 0 0;line-height:1.1;font-size:.825rem;text-align:center}#cart-shipping-protection-features ul li{padding:.25rem}#cart-delivery-calendar .air-datepicker{width:100%}
+
+.quantity-wrapper input[readonly] {
+    text-align: center;
+    width: 50px;
+    margin: 0 5px;
+    padding: 0.375rem 0.75rem;
+}
+
+/* Hide quantity wrapper for free travel size variant */
+[data-variant-id="41867883905077"] .quantity-wrapper {
+    display: none !important;
+}
+/* OGF-Override minified css with Cart Simplification */ 
+
+.offcanvas-footer.border-top {
+    padding-top: 8px!important;
+}
+.js-progress:before {
+    content: "We're partnering with 4ocean to remove 10,000 lbs of plastic from our oceans—help us reach our goal!";
+    font-size: 12px!important;
+}
+.js-progress {
+    position: relative;
+    font-weight: 600!important;
+    font-size: 0!important;
+}
+.js-progress--bar {
+    margin: 6px 0!important;
+}
+.js-progress--filled {
+    height: 17px!important;
+}
+.js-progress--bar + div {
+    position: absolute!important;
+    width: 100%!important;
+    bottom: 9px!important;
+}
+.js-progress--bar + div > span:nth-of-type(1) {
+    display: none!important;
+}
+.js-progress--bar + div > span:nth-of-type(2) {
+    color: white!important;
+    width: 35%!important;
+}
+.js-progress--bar + div > span:nth-of-type(3) {
+    padding-right: 10px!important;
+}
+.js-progress--bar + div > span:nth-of-type(3):after {
+    content: ' goal!'!important;
+}
+.css-1kszehf {
+    margin: 0!important;
+}
+.css-19wj8w5 {
+    display: none!important;
+}
+.css-1fw5bea {
+    padding-top: 18px!important;
+    padding-bottom: 6px!important;
+}
+.css-1l4w6pd {
+    margin-top: -2px!important;
+    margin-bottom: -6px!important;
+}
+.css-1ohxbr9 {
+    margin-top: -10px!important;
+}
+.css-rvpc41 {
+    margin-top: -8px!important;
+
+}

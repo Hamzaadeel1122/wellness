@@ -1,0 +1,1231 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "zp-product-header-content": {
+      "type": "product-header-content-zipifypages",
+      "settings": {}
+    },
+    "announcement_bar_BTBfpx": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_8mFbWx": {
+          "type": "Announcement",
+          "settings": {
+            "description": "<p>THE TOOTHPASTE THAT HAS HELPED HEAL OVER 1 MILLION SMILES</p>",
+            "url": "",
+            "countdown_timer": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_8mFbWx"
+      ],
+      "custom_css": [
+        "p {font-size: 1.5rem;}"
+      ],
+      "settings": {
+        "homepage": false,
+        "sticky": false,
+        "show_close_btn": false,
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "max_width": "800",
+        "font_size_mobile": 2,
+        "font_size_desktop": 2,
+        "text_transform": "text-capitalize",
+        "animation": "animate__fadeInDown",
+        "animation_speed": "animate__fast",
+        "expiration_time": "",
+        "controls": true,
+        "autoplay": true,
+        "pt": 5,
+        "pb": 4
+      }
+    },
+    "hero_banner_mAhFb4": {
+      "type": "hero-banner",
+      "settings": {
+        "bg_color": "bg-dark",
+        "container": "",
+        "lazyload": false,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "waves_7dF6Vt": {
+      "type": "waves",
+      "settings": {
+        "wave_animation_speed": 15,
+        "wave_placement": "eg-waves-bottom",
+        "color": "#174a50",
+        "blend_wave": true,
+        "wave_blend_color": "#174a50",
+        "wave_blend_alpha": 0.5,
+        "wave_height_desktop": 3,
+        "wave_height_mobile": 5
+      }
+    },
+    "template-product": {
+      "type": "template-product",
+      "blocks": {
+        "c93963c3-bf4c-4de0-b3f8-b2cd7bc3e035": {
+          "type": "text",
+          "settings": {
+            "bg_color": "bg-body text-body",
+            "bg_gradient": false,
+            "border_size": "border border-0",
+            "border_color": "border-dark",
+            "border_radius": "rounded-0",
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 3,
+            "title_text_transform": "",
+            "description": "<p>1 MILLION TUBES SOLD</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_text_transform": "text-uppercase",
+            "text_align": "text-start",
+            "mt": 3,
+            "mb": 2,
+            "pt": 2,
+            "pb": 2
+          }
+        },
+        "15f00db4-48cd-4392-91c0-aaf0c622dd42": {
+          "type": "title",
+          "settings": {
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 7,
+            "show_extra_title": false,
+            "extra_title_text": "",
+            "mt": 0,
+            "mb": 2
+          }
+        },
+        "12d9314a-c9b3-4c19-bdc1-96fbed9e107a": {
+          "type": "price",
+          "settings": {
+            "font_size_mobile": 4,
+            "font_size_desktop": 4,
+            "mt": 0,
+            "mb": 5
+          }
+        },
+        "product_switcher_j7gKUt": {
+          "type": "product_switcher",
+          "disabled": true,
+          "settings": {
+            "metafield": "ecomify.product_switcher",
+            "title": "Select Product",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "title_truncate": "text-truncate",
+            "selector_style": "buttons",
+            "mt": 5,
+            "mb": 5
+          }
+        },
+        "skio_subscriptions_yc_s20_app_block_F3WPTC": {
+          "type": "shopify://apps/skio-subscriptions-yc-s20/blocks/app-block/de50f7a4-0bb0-4d4c-84e2-c03dce83436d",
+          "disabled": true,
+          "settings": {
+            "form_id": "product-form-{{section.id}}",
+            "start_onetime": "false",
+            "onetime_first": "false",
+            "default_subscription": "",
+            "group_border_radius": 5,
+            "group_border_shadow": true,
+            "group_border_selected_color": "#78dad2",
+            "onetime_title": "One Time",
+            "subscription_title": "Subscribe",
+            "prepaid_title": "",
+            "discount_format": "percent",
+            "discount_style": "bubble",
+            "discount_prefix": "Save",
+            "discount_suffix": "",
+            "discount_color": "#174a50"
+          }
+        },
+        "product_options_cBr3yM": {
+          "type": "product-options",
+          "settings": {
+            "options_title": "FLAVORS",
+            "product_variations_metafield": "{{ product.metafields.custom.product_variations.value }}",
+            "flavor_metafield": "{{ product.metafields.custom.product_flavor.value }}",
+            "show_title": true
+          }
+        },
+        "subscription_widget_dHMiBc": {
+          "type": "subscription_widget",
+          "settings": {}
+        },
+        "ee812500-3080-4131-9bc9-08fe223ec0c0": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_qty_field": true,
+            "qty_field_position": "inline",
+            "show_buy_btn": false,
+            "show_dynamic_buttons": false,
+            "atc_btn_show_price": false,
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "1012e638-6dbc-4f7d-8d1f-74689a11b8f3": {
+          "type": "qty_breaks",
+          "disabled": true,
+          "settings": {
+            "title": "Buy more & save up to 40%",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "metafield": "ecomify.qty_breaks",
+            "save_badge_color": "bg-success text-white",
+            "preferred_option": "2",
+            "preferred_option_text": "Most Popular",
+            "price_logic": "item",
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "28c4bace-a705-4813-8902-7359da7b2c43": {
+          "type": "accordion",
+          "settings": {
+            "accordion_style": "accordion-flush",
+            "open_first_item": false,
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "title_1": "DESCRIPTION",
+            "description_1": "",
+            "html_content_1": "",
+            "description_1_is_desc": true,
+            "icon_1": "",
+            "title_2": "INGREDIENTS",
+            "description_2": "<p><strong>Whitening Toothpaste:</strong> Calcium Carbonate, Sorbitol, Purified Water, Sodium Bicarbonate, Xylitol, Silica, Hydroxyapatite, Sodium Cocoyl Glutamate, Mentha Piperita (Peppermint) Flavor, Xanthan Gum, Stevia Rebaudiana Leaf Extract, Aloe Barbadensis Leaf Extract, Melia Azadirachta (Neem) Seed Oil, Camellia Sinensis (Green Tea) Leaf Extract</p><p><strong>Strawberry Toothpaste:</strong> Sorbitol, Calcium Carbonate, Purified Water, Xylitol, Silica, Hydroxyapatite, Natural Strawberry Flavor, Sodium Cocoyl Glutamate, Sodium Bicarbonate, Xanthan Gum, Aloe Barbadensis Leaf Extract, Stevia Rebaudiana Leaf Extract</p><p><strong>Charcoal Toothpaste: </strong>Calcium Carbonate, Sorbitol, Purified Water, Sodium Bicarbonate, Xylitol, Silica, Hydroxyapatite, Sodium Cocoyl Glutamate, Mentha Piperita (Peppermint) Oil, Activated Charcoal Powder, Xanthan Gum, Menthol, Aloe Barbadensis Leaf Extract, Stevia Rebaudiana Leaf Extract, Camellia Sinensis (Green Tea) Leaf Extract</p><p><strong>Cinnamint Toothpaste:</strong> Calcium Carbonate, Sorbitol, Purified Water, Sodium Bicarbonate, Xylitol, Hydroxyapatite, Silica, Sodium Cocoyl Glutamate, Xanthan Gum, Cinnamomum Zeylanicum (Cinnamon) Leaf Oil, Mentha Piperita (Peppermint) Oil, Stevia Rebaudiana Leaf Extract, Aloe Barbadensis Leaf Extract, Melia Azadirachta (Neem) Seed Oil, Camellia Sinensis (Green Tea) Leaf Extract.</p>",
+            "html_content_2": "",
+            "icon_2": "",
+            "title_3": "COMPOSTABLE BIOPLASTIC PACKAGING",
+            "description_3": "<p>We care about our planet. That’s why our biocompatible natural toothpaste tubes are made of 100% sugarcane bioplastic. To dispose of the tubes, we recommend compost pickup (you can also compost at home but it will take longer to break down). Our caps are also recyclable</p>",
+            "html_content_3": "",
+            "icon_3": "",
+            "title_4": "",
+            "description_4": "",
+            "html_content_4": "",
+            "icon_4": "",
+            "title_5": "",
+            "description_5": "",
+            "html_content_5": "",
+            "icon_5": "",
+            "title_6": "",
+            "description_6": "",
+            "html_content_6": "",
+            "icon_6": "",
+            "mt": 3,
+            "mb": 7
+          }
+        },
+        "6013329c-a6f0-468d-b01b-b2faf3421650": {
+          "type": "trust_badges",
+          "disabled": true,
+          "settings": {
+            "label": "Trust badges list",
+            "max_width": "560",
+            "col_size": "col-4",
+            "img_size": "35",
+            "text_1": "No Compromises <br> In Quality",
+            "text_2": "100% Satisfaction <br> Guarantee",
+            "text_3": "Free Shipping <br> Over $100",
+            "text_4": "",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "16019ab6-f8d7-43bf-b3d8-b80dd76021c3": {
+          "type": "delivery_info",
+          "settings": {
+            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"currentColor\" class=\"bi bi-truck\" viewbox=\"0 0 16 16\"><path d=\"M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5v-7zm1.294 7.456A1.999 1.999 0 0 1 4.732 11h5.536a2.01 2.01 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456zM12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12v4zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z\"></path></svg>",
+            "title": "Delivery Info",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p><strong>Domestic</strong>: 3-6 days; <strong>International</strong>: 10-14 days</p>",
+            "delivery_start_days": 5,
+            "delivery_end_days": 7,
+            "delivery_message": "Order within the next 23 hours 11 minutes to receive it. Estimated delivery is between",
+            "mt": 3,
+            "mb": 6
+          }
+        },
+        "fbdb557a-90da-432b-984d-26c8ef0ef590": {
+          "type": "upsell_modal",
+          "disabled": true,
+          "settings": {
+            "modal_title": "Heads up, before it's too late...",
+            "metafield": "ecomify.upsell",
+            "limit": 2,
+            "modal_footer_btn": "Continue with your purchase",
+            "countdown_timer": "2024-08-25 11:10am",
+            "countdown_timer_pretext": "Offer expires in:"
+          }
+        },
+        "f706cec8-65d0-451f-a7e2-aab03ef5b5e0": {
+          "type": "bought_together",
+          "disabled": true,
+          "settings": {
+            "title": "Also Consider",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "metafield": "ecomify.upsell",
+            "limit": 4,
+            "img_orientation": "square",
+            "img_thumbnail": "img-thumbnail",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "marquee_iTtLnL": {
+          "type": "marquee",
+          "settings": {
+            "bg_color": "bg-dark text-white",
+            "link": "",
+            "bg_gradient": false,
+            "text": "Fluoride-free, Glycerin-free, Natural micro-hydroxyapatite, Remineralizes tooth enamel, Sustainably sourced, Made in the USA, Safe for all ages, Trusted by Dentists and B-corp Certified",
+            "font_size_mobile": 3,
+            "font_size_desktop": 3,
+            "text_transform": "text-capitalize",
+            "list_label": "Promotional Features",
+            "animation_duration": 20,
+            "marquee_direction": "left",
+            "separator": "separator-dot",
+            "gap": 6,
+            "pt": 2,
+            "pb": 2,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "testimonial_QRdpy7": {
+          "type": "testimonial",
+          "settings": {
+            "show_verified_badge": true,
+            "show_below_gallery_desktop": true,
+            "testimonial_1": "<p>\"My teeth not only look better but feel stronger. No nerve pain or sensitive teeth anymore. It's simply the best!\"</p>",
+            "author_1": "BECKY W",
+            "testimonial_2": "<p>\"Our teeth are whiter and feel \"healthier\". I was having some tooth sensitivity and since using this toothpaste it is all gone.\"</p>",
+            "author_2": "KRISTEN P.",
+            "testimonial_3": "<p>\"We love this fluoride-free toothpaste & it has been so beneficial in avoiding cavities and remineralizing our daughters teeth.\"</p>",
+            "author_3": "KENDRA T.",
+            "mt": 5,
+            "mb": 5
+          }
+        }
+      },
+      "block_order": [
+        "c93963c3-bf4c-4de0-b3f8-b2cd7bc3e035",
+        "15f00db4-48cd-4392-91c0-aaf0c622dd42",
+        "12d9314a-c9b3-4c19-bdc1-96fbed9e107a",
+        "product_switcher_j7gKUt",
+        "skio_subscriptions_yc_s20_app_block_F3WPTC",
+        "product_options_cBr3yM",
+        "subscription_widget_dHMiBc",
+        "ee812500-3080-4131-9bc9-08fe223ec0c0",
+        "1012e638-6dbc-4f7d-8d1f-74689a11b8f3",
+        "28c4bace-a705-4813-8902-7359da7b2c43",
+        "6013329c-a6f0-468d-b01b-b2faf3421650",
+        "16019ab6-f8d7-43bf-b3d8-b80dd76021c3",
+        "fbdb557a-90da-432b-984d-26c8ef0ef590",
+        "f706cec8-65d0-451f-a7e2-aab03ef5b5e0",
+        "marquee_iTtLnL",
+        "testimonial_QRdpy7"
+      ],
+      "settings": {
+        "show_breadcrumbs": false,
+        "show_share_btn": false,
+        "product_promo_background_color": "#ee1882",
+        "product_promo_font_color": "#ffffff",
+        "jump_to_variant": true,
+        "gallery_img_orientation": "square",
+        "gallery_img_thumbnail": "",
+        "gallery_mobile_full_width": true,
+        "gallery_show_thumbnails_mobile": true,
+        "gallery_enable_lightbox": true,
+        "gallery_enable_height_constraint": false,
+        "gallery_image_height": 500,
+        "gallery_image_height_mobile": 390,
+        "gallery_image_max_height": 580,
+        "gallery_arrows": "thumbs-slider",
+        "prev_next_show": true,
+        "prev_next_img_orientation": "square",
+        "prev_next_img_thumbnail": "img-thumbnail",
+        "pt": 9,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "skio-selected-purchase-background": "#f3e1d7",
+        "skio-selected-radio-btn-color": "#f3e1d7",
+        "skio-save-benefit-text-one": "Free gift on 3rd + 6th orders",
+        "skio-save-benefit-text-two": "Locked in lowest price",
+        "skio-save-benefit-text-three": "No commitment, cancel anytime"
+      }
+    },
+    "16724093711e2e0ee2": {
+      "type": "apps",
+      "settings": {}
+    },
+    "richtext_YKPGMr": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "The Science",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 8,
+        "title_font_size_desktop": 9,
+        "description": "<p><strong>Wellnesse </strong>uses <strong>Hydroxyapatite </strong>to help <strong>remineralize teeth, heal cavities and reduce sensitivity in 98% of mouths </strong>while <strong>whitening </strong>over standard toothpaste - in just 60 days!</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 9,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_list_iNjh7i": {
+      "type": "image-list",
+      "blocks": {
+        "item_VmRiwF": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/3_16eca7fc-5a3b-42d8-ab50-695c29b9d649.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Griffin Cole",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DDS, NMD Lead Advisor</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_LgAWMY": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/2_e02918f7-5f51-49da-a143-841a4a5dee55.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Eric Roman",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DDS</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_JPaG3q": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/5_14e2ee96-11d3-46fe-ad1a-6f6b333e42d0.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Meghna Dassani",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>DMD</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        },
+        "item_4nqPnM": {
+          "type": "item",
+          "settings": {
+            "img": "shopify://shop_images/4_256b7666-c89e-4ef7-ab9b-c6ea8cc33066.png",
+            "img_alt": "",
+            "img_width": "90",
+            "img_height": "90",
+            "img_crop": "center",
+            "title": "Dr. Anthony Trovato",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p>PhD, MSACN</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-sm"
+          }
+        }
+      },
+      "block_order": [
+        "item_VmRiwF",
+        "item_LgAWMY",
+        "item_JPaG3q",
+        "item_4nqPnM"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "seo_heading": "h2",
+        "title": "Oral Care Approved by Top Dental Professionals",
+        "title_font_size_mobile": 7,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "animation": "animate__fadeInRight",
+        "animation_speed": "animate__fast",
+        "breakpoint_xs": 3,
+        "breakpoint_sm": 3,
+        "breakpoint_md": 4,
+        "breakpoint_lg": 4,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "gap_xs": 2,
+        "gap_sm": 4,
+        "gap_lg": 6,
+        "pt": 8,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "link_behavior": "button"
+      }
+    },
+    "sticky_atc_deb4NQ": {
+      "type": "sticky-atc",
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "max_width": "600",
+        "product_img_orientation": "square",
+        "product_img_thumbnail": "img-thumbnail",
+        "show_qty_field": true
+      }
+    },
+    "image_with_text_Hqm9dm": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_TRQwJ4": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/wellnesse_4_c0b9e2c7-dbb3-4917-b1b7-d38e35610471.png",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/wellnesse_4_c0b9e2c7-dbb3-4917-b1b7-d38e35610471.png",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_MH83rf": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Clinical Research Proves Hydroxyapatite is Safer and As Effective as Fluoride",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 5,
+            "description": "<p>Backed by over 40 years of clinical research, <strong>hydroxyapatite</strong>—a naturally occurring mineral that makes up 97% of tooth enamel—has been shown to <strong>remineralize enamel, reduce plaque, and improve sensitivity</strong>. In multiple peer-reviewed studies, hydroxyapatite toothpaste was found to be <strong>as effective as fluoride</strong> in preventing cavities, with added benefits for <strong>biocompatibility and safety</strong>, especially those prone to enamel erosion.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_TRQwJ4",
+        "text_MH83rf"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 6,
+        "pb": 6,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_c4VKPA": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_CKW7xC": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "In Just 60 Days Users Report:",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<ul><li>Healed cavities</li><li>Stronger, healthier teeth</li><li>Reduced sensitivity</li><li>Whiter, brighter teeth</li><li>No gum bleeding</li><li>Healthier-looking gums</li></ul>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "image_xLPpUV": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/ChatGPT_Image_May_1_2025_10_05_01_AM.png",
+            "mobile_img_orientation": "potrait-3x4",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/ChatGPT_Image_May_1_2025_10_05_01_AM.png",
+            "desktop_img_orientation": "landscape-16x9",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_CKW7xC",
+        "image_xLPpUV"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 5,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "richtext_gJdKkR": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Wellnesse Delivers Results In As Soon As 4 Weeks",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_3i3EdB": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/1_5bad5b81-3756-429c-a2fb-bc32f8481eaf.png",
+        "img_mobile_width": "1000",
+        "img_mobile_height": "600",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/1_5bad5b81-3756-429c-a2fb-bc32f8481eaf.png",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_VKUhEQ": {
+      "type": "richtext",
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "Cavity Protection, Naturally",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>Say goodbye to fluoride and hello to hydroxyapatite—a mineral that naturally remineralizes enamel, strengthens teeth, and helps prevent cavities without disrupting your oral microbiome. Our formula also includes xylitol to reduce cavity-causing bacteria, offering a comprehensive, non-toxic defense against decay</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 9,
+        "pb": 2,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_mcMCcU": {
+      "type": "image",
+      "settings": {
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/2_eb6434f0-0f8e-4fc6-9cd1-4dbaf291e7e4.png",
+        "img_mobile_width": "1000",
+        "img_mobile_height": "600",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "image_desktop": "shopify://shop_images/2_eb6434f0-0f8e-4fc6-9cd1-4dbaf291e7e4.png",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "",
+        "pt": 0,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "testimonials_tdzVJL": {
+      "type": "testimonials",
+      "blocks": {
+        "item_nma9wz": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/dr-meghan-thomas_2x_5d3a9d5f-3594-4489-9719-3929101f164a_webp.png",
+            "img_width": "80",
+            "img_height": "80",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. MEGHAN THOMAS, DMD",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "show_stars": true,
+            "star_color": "#174a50",
+            "description": "<h6>\"I use Wellnesse toothpaste and recommend it to my patients.</h6><p>It contains hydroxyapatite, that helps support tooth enamel to keep teeth strong. Wellnesse toothpaste gets your teeth just as white (if not whiter) than everything else - without all the chemicals. Why would anyone NOT switch?”</p>",
+            "description_font_size_mobile": 1,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_cgYjjw": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-sm",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/Dr_Porter_Headshot_1_jpg.webp",
+            "img_width": "80",
+            "img_height": "80",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "DR. RYAN PORTER, DDS",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "show_stars": true,
+            "star_color": "#174a50",
+            "description": "<h6>\"I highly recommend it for all my patients. It's simply much healthier and reparative.</h6><p>Wellnesse is amazing! Not only do I use Wellnesse for my personal care, I highly recommend it for all my patients. It's simply much healthier and reparative.\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        },
+        "item_WJDwhc": {
+          "type": "item",
+          "settings": {
+            "text_align": "text-start",
+            "shadow": "shadow-lg",
+            "border_color": "",
+            "border_width": 1,
+            "img": "shopify://shop_images/Mask_Group_98096_2x-min_png.webp",
+            "img_width": "80",
+            "img_height": "80",
+            "autoplay": true,
+            "loop": true,
+            "muted": true,
+            "controls": true,
+            "title": "CHELSEA PULEO",
+            "title_font_size_mobile": 3,
+            "title_font_size_desktop": 3,
+            "show_stars": true,
+            "star_color": "#174a50",
+            "description": "<h6>\"I love their philosophy as well as their clean ingredient list.</h6><p>Finding a toothpaste with clean ingredients that actually works has been a challenge for me. When I discovered Wellnesse, I knew it was the right fit for us… I love their philosophy as well as their clean ingredient list!\"</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 1,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "item_nma9wz",
+        "item_cgYjjw",
+        "item_WJDwhc"
+      ],
+      "custom_css": [
+        "div {color: #000000;}"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "fb_style": false,
+        "show_trustpilot_stars": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "What Experts Are Saying",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 7,
+        "carousel_per_move": "1",
+        "carousel_rewind": true,
+        "carousel_loop": false,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 8,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "tiktok_slider_rGHXz9": {
+      "type": "tiktok-slider",
+      "blocks": {
+        "slide_h7Kbtm": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Brittany Seal- TT.mp4",
+            "title": "My Teeth Whitening Secret",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "",
+            "product_title_truncate": ""
+          }
+        },
+        "slide_XyYU7X": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Oshin Salmon Morris - muamisss_shin.mp4",
+            "title": "Why 1M People LOVE This Toothpaste",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "toothpaste",
+            "product_title_truncate": ""
+          }
+        },
+        "slide_CDMtxU": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "video": "shopify://files/videos/Snaptik.app_7390782369738935595.mp4",
+            "title": "Only the good stuff, never filler or flouride",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "",
+            "product_title_truncate": ""
+          }
+        },
+        "slide_qF8NcQ": {
+          "type": "slide",
+          "settings": {
+            "video": "shopify://files/videos/Video Jun 17 2024, 4 16 59 PM (1).mp4",
+            "title": "",
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "product": "balanced-whitening-bundle",
+            "product_title_truncate": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_h7Kbtm",
+        "slide_XyYU7X",
+        "slide_CDMtxU",
+        "slide_qF8NcQ"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Not Your Ordinary Toothpaste",
+        "seo_heading": "h2",
+        "title_font_size_desktop": 8,
+        "title_font_size_mobile": 6,
+        "description": "<p><a href=\"/pages/faqs-ingredients-integrity\" title=\"FAQs - INGREDIENTS & INTEGRITY\">Non-toxic</a> • Fluoride-Free • Sustainably Sourced • Remineralizes Tooth Enamel • Safe for the Entire Family</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_show": false,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_icon_show": false,
+        "ratio": "ratio-9x16",
+        "carousel_arrows": true,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": true,
+        "carousel_interval": 1,
+        "carousel_per_move": "0",
+        "carousel_rewind": false,
+        "carousel_gap": 10,
+        "breakpoint_xs": 1,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 3,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 3,
+        "breakpoint_xxl": 3,
+        "pt": 7,
+        "pb": 8,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "comparison_table_KhUBkF": {
+      "type": "comparison-table",
+      "blocks": {
+        "header_LkcJHx": {
+          "type": "header",
+          "settings": {
+            "cell_1": "#",
+            "cell_2": "Wellnesse Toothpaste",
+            "cell_3": "\"Natural\" Toothpaste",
+            "cell_4": "Fluoride Toothpaste",
+            "cell_5": "",
+            "cell_6": "",
+            "cell_7": ""
+          }
+        },
+        "item_wwWMqD": {
+          "type": "item",
+          "settings": {
+            "title": "",
+            "cell_2": true,
+            "cell_2_text": "✔️ Rebuilds enamel with real hydroxyapatite",
+            "cell_3": true,
+            "cell_3_text": "✖️ Uses synthetic nano-hydroxyapatite which isn’t natural",
+            "cell_4": false,
+            "cell_4_text": "✖️ Made with fluoride, which is toxic if swallowed",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_6gMyJ7": {
+          "type": "item",
+          "settings": {
+            "title": "",
+            "cell_2": true,
+            "cell_2_text": "✔️ Fills cavities by restoring lost minerals",
+            "cell_3": true,
+            "cell_3_text": "✖️ Does not effectively repair cavities",
+            "cell_4": false,
+            "cell_4_text": "✖️ Can weaken enamel and increase risk of decay",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_VE4fih": {
+          "type": "item",
+          "settings": {
+            "title": "",
+            "cell_2": true,
+            "cell_2_text": "✔️ Safe for all ages",
+            "cell_3": false,
+            "cell_3_text": "✖️ Contains hidden additives like glycerin",
+            "cell_4": false,
+            "cell_4_text": "✖️ Contains harmful ingredients like SLS, parabens & more",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        },
+        "item_tEqph7": {
+          "type": "item",
+          "settings": {
+            "title": "",
+            "cell_2": true,
+            "cell_2_text": "✔️ Third-party tested and backed by science",
+            "cell_3": false,
+            "cell_3_text": "✖️ Not third-party tested for safety or effectiveness",
+            "cell_4": false,
+            "cell_4_text": "✖️ Not safe for young children or pregnant women",
+            "cell_5": false,
+            "cell_5_text": "",
+            "cell_6": false,
+            "cell_6_text": "",
+            "cell_7": false,
+            "cell_7_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "header_LkcJHx",
+        "item_wwWMqD",
+        "item_6gMyJ7",
+        "item_VE4fih",
+        "item_tEqph7"
+      ],
+      "custom_css": [
+        "@media screen and (max-width: 739px) {div {display: none; }}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container-fluid",
+        "text_align": "text-start",
+        "title": "How We Measure Up",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 8,
+        "description": "<p>Compare our formulation to the competition.</p>",
+        "description_font_size_mobile": 1,
+        "description_font_size_desktop": 2,
+        "table_bg_color": "bg-white text-body",
+        "table_bordered": false,
+        "table_border_color": "",
+        "table_thead_color": "table-dark",
+        "table_second_col_color": "text-primary",
+        "table_striped": true,
+        "pt": 13,
+        "pb": 13,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_8yiyzY": {
+      "type": "image",
+      "custom_css": [
+        "@media screen and (min-width: 739px) {div {display: none; }}"
+      ],
+      "settings": {
+        "bg_color": "bg-white text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "url": "",
+        "image_mobile": "shopify://shop_images/Wellnesse_Toothpaste.png",
+        "img_mobile_width": "900",
+        "img_mobile_height": "1150",
+        "img_mobile_crop": "center",
+        "img_mobile_thumbnail": "",
+        "img_desktop_width": "1600",
+        "img_desktop_height": "900",
+        "img_desktop_crop": "center",
+        "img_desktop_thumbnail": "img-thumbnail",
+        "pt": 5,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "scrolling_text_gRV3n9": {
+      "type": "scrolling-text",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "rounded": false,
+        "layout": "text_first",
+        "section_bg_color": "bg-dark text-white",
+        "section_bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "img_thumbnail": "",
+        "mobile_image_size": "small",
+        "content_text_align": "text-start",
+        "title": "Our Formulation",
+        "title_color": "#ffffff",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 12,
+        "description": "<p>Provides users with the following results...</p>",
+        "description_color": "#ffffff",
+        "description_font_size_mobile": 4,
+        "description_font_size_desktop": 3,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "bg_color": "bg-dark text-white",
+        "bg_gradient": false,
+        "scrolling_text_speed": 100,
+        "scrolling-text": "<p>Clean teeth</p><p>Corrected cavities</p><p>Faded Stains</p><p>Soothed gums</p><p>Fresh breath</p><p>Healthier smile</p><p>More confidence</p>",
+        "scrolling_text_align": "text-start",
+        "scrolling_text_weight": "fw-normal",
+        "scrolling_text_transform": "text-uppercase",
+        "text_font_size_desktop": 2,
+        "text_line_height_desktop": 4,
+        "text_font_size_mobile": 2,
+        "text_line_height_mobile": 7,
+        "content_align": "center",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "access_guests": true,
+        "access_members": true,
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "1732782127a765be5c": {
+      "type": "apps",
+      "blocks": {
+        "okendo_reviews_widget_imaQ6m": {
+          "type": "shopify://apps/okendo/blocks/reviews-widget/bb689e69-ea70-4661-8fb7-ad24a2e23c29",
+          "settings": {
+            "product": "{{product}}",
+            "widget_type": "reviews_widget"
+          }
+        }
+      },
+      "block_order": [
+        "okendo_reviews_widget_imaQ6m"
+      ],
+      "settings": {}
+    },
+    "zp-product-footer-content": {
+      "type": "product-footer-content-zipifypages",
+      "settings": {}
+    }
+  },
+  "order": [
+    "zp-product-header-content",
+    "announcement_bar_BTBfpx",
+    "hero_banner_mAhFb4",
+    "waves_7dF6Vt",
+    "template-product",
+    "16724093711e2e0ee2",
+    "richtext_YKPGMr",
+    "image_list_iNjh7i",
+    "sticky_atc_deb4NQ",
+    "image_with_text_Hqm9dm",
+    "image_with_text_c4VKPA",
+    "richtext_gJdKkR",
+    "image_3i3EdB",
+    "richtext_VKUhEQ",
+    "image_mcMCcU",
+    "testimonials_tdzVJL",
+    "tiktok_slider_rGHXz9",
+    "comparison_table_KhUBkF",
+    "image_8yiyzY",
+    "scrolling_text_gRV3n9",
+    "1732782127a765be5c",
+    "zp-product-footer-content"
+  ]
+}

@@ -1,0 +1,337 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "promo_about_pfMiNt": {
+      "type": "promo-about",
+      "custom_css": [
+        "@media screen and (min-width: 768px) {h2 {text-align: center; vertical-align: middle; }}"
+      ],
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "container": "container",
+        "title": "One Ocean, One Mission",
+        "seo_heading": "h1",
+        "title_font_size_mobile": 5,
+        "title_font_size_desktop": 8,
+        "subtitle": "Doing our part to end the ocean plastic crisis",
+        "subtitle_font_size_mobile": 2,
+        "subtitle_font_size_desktop": 2,
+        "image": "shopify://shop_images/Screenshot_2025-02-05_at_10.21.46_AM-opti.webp",
+        "img_width": "1200",
+        "img_height": "600",
+        "img_crop": "center",
+        "video": "",
+        "autoplay": true,
+        "loop": true,
+        "muted": false,
+        "controls": true,
+        "description_left": "<p>Consider adding <strong>$2 at checkout</strong> to remove <strong>1 lb of trash from the ocean</strong> through our partnership with <strong>4ocean</strong>. You'll receive updates on your impact, including real-time photos of the cleanup made possible by your donation. <strong>100% of proceeds</strong> support their mission to restore our oceans, one pound at a time.</p>",
+        "description_left_color": "#000000",
+        "description_left_alignment_mobile": "center",
+        "description_right": "",
+        "description_right_color": "#000000",
+        "description_right_alignment_mobile": "left",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 3,
+        "access_guests": true,
+        "access_members": true,
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 11,
+        "pb": 11,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "html_gtFAPR": {
+      "type": "html",
+      "settings": {
+        "html": "<a href=\"https://app.ecodrive.community/public-dashboard/808e68f9-bccc-4693-ae14-247587ec1061\">\n  <img src=\"https://ij0mlb3e7b.execute-api.us-east-1.amazonaws.com/Prod/impact-badge?businessId=808e68f9-bccc-4693-ae14-247587ec1061&orientation=horizontal&mainData=plastic&treesData=&plasticData=equivalent+bottles&kelpData=&textColor=%230E4433&iconsColor=%230E4433&statFillColor=%23FFFFFF&statStrokeColor=%23B7EFE9&backgroundColor=transparent&plasticIcon=PlasticBottle\" alt=\"Ecodrive Badge\" />\n</a>",
+        "bg_color": "bg-secondary text-white",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "",
+        "seo_heading": "h2",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "pt": 5,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "richtext_collapse_TaF4fV": {
+      "type": "richtext-collapse",
+      "disabled": true,
+      "settings": {
+        "bg_color": "bg-light text-body",
+        "max_width": "768",
+        "btn_text": "See Full Text of ecomify",
+        "btn_color": "btn-primary",
+        "btn_size": "",
+        "description": "<p>Take your e-commerce game to the next level with Ecomify™ - where convenience and innovation come together.</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 4,
+        "description_color": "#000000",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "pt": 6,
+        "pb": 3,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_7UVYBn": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_DizWCR": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/Screenshot_2025-02-05_at_10.27.17_AM.png",
+            "mobile_img_orientation": "square",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/Screenshot_2025-02-05_at_10.27.17_AM_735f8a29-3bd2-47c3-b771-a1a802f21f23.png",
+            "desktop_img_orientation": "square",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_hTXkT9": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "Join the Clean Ocean Movement",
+            "seo_heading": "h2",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 7,
+            "description": "<p>We’re on a mission to end the ocean plastic and trash crisis and need your help to make it happen</p><h5><strong>The Problem We Face</strong></h5><p>A global crisis requires a global solution: 4ocean is one of the only companies in the world that directly manages a global ocean cleanup operation and employs professional, full-time captains and crews to recover plastic and trash from the world’s oceans, rivers, and coastlines seven days a week. </p><p></p><h5><strong>The Process</strong></h5><h6><strong>Daily clean ups</strong></h6><p>4ocean is one of the only companies in the world that hires full-time captains and crews to recover plastic waste and other man-made debris directly from the open ocean and environments where plastic and trash is at high risk of entering the ocean. This includes select rivers as well as vulnerable coastal ecosystems like mangrove forests, coral reefs, estuaries, and beaches. Thanks to you, we’re out here seven days a week.</p><h6><strong>Captains and crew</strong></h6><p>We believe in taking care of the people who are taking care of the ocean. All of our captains and cleanup crews are full-time employees who receive a fair living wage. Thanks to you, we also cover all health insurance costs and provide additional benefits and bonus incentives.</p><h6><strong>Sustainable development goals supported</strong></h6><p>The 17 global goals outlined by the UN are a blueprint for businesses like ours who are working to drive positive change. When you make an impact with us, we’re making a real progress towards these goals together!</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "",
+            "btn_url": "",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-md"
+          }
+        }
+      },
+      "block_order": [
+        "image_DizWCR",
+        "text_hTXkT9"
+      ],
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 11,
+        "pb": 5,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "mp4_video_tErpyq": {
+      "type": "mp4-video",
+      "settings": {
+        "video_mobile": "shopify://files/videos/born.mp4",
+        "video_desktop": "shopify://files/videos/born.mp4",
+        "bg_color": "bg-light text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "ratio": "ratio-16x9",
+        "video_bg_color": "bg-black",
+        "autoplay": true,
+        "loop": true,
+        "muted": false,
+        "controls": true,
+        "pt": 0,
+        "pb": 10,
+        "mt": 0,
+        "mb": 0,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "eg_counter_UNmac8": {
+      "type": "eg-counter",
+      "blocks": {
+        "word_cMiwNB": {
+          "type": "word",
+          "settings": {
+            "text": "MORE"
+          }
+        },
+        "word_A3dehf": {
+          "type": "word",
+          "settings": {
+            "text": "THAN A"
+          }
+        },
+        "word_c7bCRm": {
+          "type": "word",
+          "settings": {
+            "text": "MILLION"
+          }
+        },
+        "word_yRbm6n": {
+          "type": "word",
+          "settings": {
+            "text": "TUBES"
+          }
+        },
+        "word_gBfRXF": {
+          "type": "word",
+          "settings": {
+            "text": "SOLD"
+          }
+        }
+      },
+      "block_order": [
+        "word_cMiwNB",
+        "word_A3dehf",
+        "word_c7bCRm",
+        "word_yRbm6n",
+        "word_gBfRXF"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Our Best-Selling Whitening Toothpaste",
+        "heading_custom": true,
+        "heading_font": "poppins_n4",
+        "heading_size": 48,
+        "heading_size_mobile": 32,
+        "heading_height": 130,
+        "heading_align": "center",
+        "counter_mt": 32,
+        "counter_delay": 3.5,
+        "counter_card_radius": 16,
+        "counter_card_radius_mobile": 10,
+        "counter_custom": true,
+        "counter_font": "poppins_n4",
+        "text": "At Wellnesse, we create safe, high quality and responsibly sourced personal care products, with the goal of maximizing economic, environmental, and social value for our customers, communities, and planet.",
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 22,
+        "text_size_mobile": 20,
+        "text_height": 130,
+        "text_align": "center",
+        "text_mt": 32,
+        "heading_color": "#000000",
+        "card_bg_color": "#333232",
+        "card_text_color": "#ffffff",
+        "text_color": "#000000",
+        "background_color": "#e9ecef",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "padding_top": 100,
+        "padding_bottom": 100,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "featured_products_3X7iwB": {
+      "type": "featured-products",
+      "blocks": {
+        "block_WazecF": {
+          "type": "block",
+          "settings": {
+            "products": [
+              "charcoal-toothpaste",
+              "toothpaste",
+              "concentrated-mouthwash",
+              "floss-picks",
+              "probiotic-mints"
+            ],
+            "collection": "oral-care",
+            "limit": 6,
+            "tab_title": "Best-selling"
+          }
+        }
+      },
+      "block_order": [
+        "block_WazecF"
+      ],
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "text_align": "text-center",
+        "title": "Shop Bestsellers",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "<p>and support our clean ocean initiative!</p>",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "carousel_enable": true,
+        "carousel_arrows": true,
+        "carousel_pagination": false,
+        "carousel_easing": "cubic-bezier(.42,.65,.27,.99)",
+        "carousel_speed": 400,
+        "carousel_autoplay": false,
+        "carousel_interval": 5,
+        "carousel_per_move": "0",
+        "carousel_rewind": true,
+        "breakpoint_xs": 1,
+        "breakpoint_xs_partial": true,
+        "breakpoint_sm": 2,
+        "breakpoint_md": 2,
+        "breakpoint_lg": 3,
+        "breakpoint_xl": 4,
+        "breakpoint_xxl": 4,
+        "btn_show": false,
+        "btn_text": "View more products",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "pt": 4,
+        "pb": 9,
+        "mt": 0,
+        "mb": 0
+      }
+    }
+  },
+  "order": [
+    "promo_about_pfMiNt",
+    "html_gtFAPR",
+    "richtext_collapse_TaF4fV",
+    "image_with_text_7UVYBn",
+    "mp4_video_tErpyq",
+    "eg_counter_UNmac8",
+    "featured_products_3X7iwB"
+  ]
+}

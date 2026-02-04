@@ -1,0 +1,620 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "richtext_aVGzCq": {
+      "type": "richtext",
+      "name": "Richtext",
+      "settings": {
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "{{ page.title }}Toothpaste For Your Teeth (and Overall Health!)",
+        "title_font_size_mobile": 3,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "btn_text": "",
+        "btn_url": "",
+        "btn_color": "btn-primary",
+        "btn_size": "btn-md",
+        "animation": "animate__fadeInUp",
+        "animation_speed": "animate__fast",
+        "pt": 7,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0
+      }
+    },
+    "image_with_text_RpyY3y": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_WtEEqA": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/1_cc87f339-b056-4eb6-b5ee-b6ecccbefa2b.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/1_cc87f339-b056-4eb6-b5ee-b6ecccbefa2b.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_BgmYni": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "1. Studies Show It's Safer and More Effective",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Did you know fluoride toothpaste sold in the US comes with an FDA poison warning? It’s also not recommended for pregnant women and children. Hydroxyapatite, on the other hand, is a non-toxic, evidence-based alternative that has proven to be more effective. Studies show it has no side effects (unlike fluoride, which can cause mouth ulcers and skeletal fluorosis), which means it's safe for everyone to use.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "Shop Now",
+            "btn_url": "#shopify-section-template--17896596078645__single_product_jpDygz",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        }
+      },
+      "block_order": [
+        "image_WtEEqA",
+        "text_BgmYni"
+      ],
+      "custom_css": [
+        ".btn-lg {width: 100% !important;}",
+        ".d-inline-flex {display: block !important;}"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 4,
+        "mb": 4,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_nGHaDN": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_QxVB4b": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "2. Naturally Whitens Teeth",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Everyone loves a brighter smile. Hydroxyapatite toothpaste naturally whitens teeth without any harsh abrasives or bleaching agents. Because fluoride is unable to whiten teeth, conventional toothpastes add hydrogen peroxide and carbamide peroxide to help \"bleach\" your teeth. Choosing hydroxyapatite provides a gentle yet effective solution to bring your teeth back to their natural white color. Say goodbye to stains and hello to confidence with hydroxyapatite toothpaste.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "Shop Now",
+            "btn_url": "#shopify-section-template--17896596078645__single_product_jpDygz",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        },
+        "image_Y88XW8": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/2_1.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/2_1.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_QxVB4b",
+        "image_Y88XW8"
+      ],
+      "custom_css": [
+        ".btn-lg {width: 100% !important;}",
+        ".d-inline-flex {display: block !important;}"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 4,
+        "mb": 4,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_pGVVrh": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_t9LKB9": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/3_ab44ae37-e01f-4f46-9e0b-8015c079157f.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/3_ab44ae37-e01f-4f46-9e0b-8015c079157f.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_aepkQ4": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "3. Prevents and Repairs Cavities",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Hydroxyapatite makes up 97% of tooth enamel. It’s the building block of your teeth. It remineralizes and fills in the micro cracks in your teeth, preventing and repairing cavities. Studies show that hydroxyapatite is more effective at remineralizing your teeth (and safer) than fluoride—so why risk it?</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "Shop Now",
+            "btn_url": "#shopify-section-template--17896596078645__single_product_jpDygz",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        }
+      },
+      "block_order": [
+        "image_t9LKB9",
+        "text_aepkQ4"
+      ],
+      "custom_css": [
+        ".btn-lg {width: 100% !important;}",
+        ".d-inline-flex {display: block !important;}"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 4,
+        "mb": 4,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_nHeciE": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_kkYwrY": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "4. Oral Microbiome Friendly",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Your mouth is the gateway to overall health. A healthy oral microbiome is crucial for total body wellness. Fluoride kills both good and bad bacteria, disrupting this delicate balance. Hydroxyapatite stops bad bacteria from sticking to your enamel while preserving the good bacteria, keeping your mouth and body healthier (proving that a healthy mouth truly leads to a healthy body).</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "Shop Now",
+            "btn_url": "#shopify-section-template--17896596078645__single_product_jpDygz",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        },
+        "image_F3iUyt": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/4_cd9deda1-632d-4ace-a5c5-97c86429b22f.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/4_cd9deda1-632d-4ace-a5c5-97c86429b22f.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_kkYwrY",
+        "image_F3iUyt"
+      ],
+      "custom_css": [
+        ".btn-lg {width: 100% !important;}",
+        ".d-inline-flex {display: block !important;}"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 4,
+        "mb": 4,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "image_with_text_Ec7Wir": {
+      "type": "image-with-text",
+      "blocks": {
+        "image_c7VFaa": {
+          "type": "image",
+          "settings": {
+            "mobile_img": "shopify://shop_images/5_4914f6e5-df33-4ff5-838d-9c1502603880.webp",
+            "mobile_img_orientation": "adapt",
+            "mobile_img_crop": "center",
+            "mobile_img_thumbnail": "",
+            "desktop_img": "shopify://shop_images/5_4914f6e5-df33-4ff5-838d-9c1502603880.webp",
+            "desktop_img_orientation": "adapt",
+            "desktop_img_crop": "center",
+            "desktop_img_thumbnail": ""
+          }
+        },
+        "text_6TYpJf": {
+          "type": "text",
+          "settings": {
+            "text_align_mobile": "text-start",
+            "text_align_desktop": "text-lg-start",
+            "subtitle": "",
+            "subtitle_font_size_mobile": 2,
+            "subtitle_font_size_desktop": 2,
+            "title": "5. Reduces Teeth Sensitivity",
+            "title_font_size_mobile": 5,
+            "title_font_size_desktop": 6,
+            "description": "<p>Imagine enjoying ice cream without pain. Hydroxyapatite strengthens enamel, reducing sensitivity to hot, cold, and sweet foods. Unlike fluoride, which only masks symptoms, hydroxyapatite forms a protective barrier on your teeth, repairing them from the inside out. This means you can enjoy your favorite treats without discomfort.</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 3,
+            "btn_text": "Shop Now",
+            "btn_url": "#shopify-section-template--17896596078645__single_product_jpDygz",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        }
+      },
+      "block_order": [
+        "image_c7VFaa",
+        "text_6TYpJf"
+      ],
+      "custom_css": [
+        ".btn-lg {width: 100% !important;}",
+        ".d-inline-flex {display: block !important;}"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "custom_class": "",
+        "add-custom-styling": false,
+        "bg_color": "bg-body text-body",
+        "bg_gradient": false,
+        "container": "container",
+        "max_width": "",
+        "desktop_layout": "1/2",
+        "animation": "",
+        "animation_speed": "animate__fast",
+        "pt": 0,
+        "pb": 0,
+        "mt": 4,
+        "mb": 4,
+        "access_guests": true,
+        "access_members": true
+      }
+    },
+    "html_pmXbhE": {
+      "type": "html",
+      "custom_css": [
+        "{background-color: #005155; color: white; margin: 0px 20px; border-radius: 20px; padding: 1px 0px;}",
+        ".description {color: white !important; padding-top: 20px;}",
+        "a {color: white !important;}",
+        "@media (max-width: 720px) {h1 {font-size: 18px !important; }}",
+        "h1 {font-size: 30px;}",
+        ".text-muted {opacity: 1;}"
+      ],
+      "name": "HTML/Liquid",
+      "settings": {
+        "html": "<style>.shopify-section-group-header-group, .shopify-section-group-footer-group {display:none;}.quantity-label {display:none;\n        }.product-buy-buttons .mt-4 {margin-top:0px!important;flex-grow:1;}\n@media (max-width:1000px){.skio-plan-picker .one-time-main.skio-group-container {\n  padding-top:24px;\n}}\n#ps__widget_container {display:none!important;}\n</style>",
+        "bg_color": "",
+        "bg_gradient": false,
+        "container": "container",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 3,
+        "title_font_size_desktop": 7,
+        "description": "<h1>Ready To Make The Switch To The <a href=\"/products/toothpaste\" title=\"Whitening Toothpaste\">#1 Dentist-Approved Hydroxyapatite Toothpaste?</a><br/><br/><strong>Join over 1 million happy customers who LOVE Wellnesse Whitening Toothpaste!</strong></h1>",
+        "description_font_size_mobile": 1,
+        "description_font_size_desktop": 1,
+        "pt": 0,
+        "pb": 0,
+        "mt": 11,
+        "mb": 11
+      }
+    },
+    "richtext_with_buttons_8JzmPj": {
+      "type": "richtext-with-buttons",
+      "blocks": {
+        "button_9C6URX": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "btn_text": "Shop Whitening Toothpaste",
+            "btn_url": "shopify://products/toothpaste",
+            "btn_color": "btn-primary",
+            "btn_size": "btn-lg"
+          }
+        }
+      },
+      "block_order": [
+        "button_9C6URX"
+      ],
+      "name": "Richtext with buttons",
+      "settings": {
+        "bg_color": "",
+        "max_width": "960",
+        "text_align": "text-center",
+        "title": "",
+        "title_font_size_mobile": 6,
+        "title_font_size_desktop": 8,
+        "description": "",
+        "description_font_size_mobile": 2,
+        "description_font_size_desktop": 2,
+        "list_pretext": "",
+        "visibility_xs": true,
+        "visibility_md": true,
+        "visibility_lg": true,
+        "access_guests": true,
+        "access_members": true,
+        "pt": 0,
+        "pb": 0,
+        "mt": 9,
+        "mb": 0
+      }
+    },
+    "single_product_jpDygz": {
+      "type": "single-product",
+      "blocks": {
+        "text_yJLMJN": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "title_text_transform": "text-capitalize",
+            "description": "<p>1 MILLION TUBES SOLD</p>",
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "description_text_transform": "",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "text_pX8pwg": {
+          "type": "text",
+          "settings": {
+            "title": "Hydroxyapatite Anticavity",
+            "title_font_size_mobile": 6,
+            "title_font_size_desktop": 7,
+            "title_text_transform": "text-capitalize",
+            "description": "<h5>Whitening Toothpaste</h5>",
+            "description_font_size_mobile": 5,
+            "description_font_size_desktop": 4,
+            "description_text_transform": "",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "liquid_code_hhphew": {
+          "type": "liquid_code",
+          "settings": {
+            "liquid": "<div style=\"\n  display: block;\n  font-size: 62.5%;\n  margin-top: 10px;\n  padding: 5px;\n  border-radius: 10px;\n  background-color:#174a50;\n  color: white;\n  text-align: center;\n\">\n  Helps reverse cavities &amp; remineralize tooth enamel\n</div>",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "subscription_widget_h3fz8Q": {
+          "type": "subscription_widget",
+          "settings": {}
+        },
+        "purchase_options_4i7kNd": {
+          "type": "purchase_options",
+          "disabled": true,
+          "settings": {
+            "sub_selected_first": false,
+            "title": "Purchase options",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "sub_benefits": "<ul><li>Automatically save 10%</li><li>Pause, swap or cancel anytime!</li><li>Special discounts/partnerships</li><li>Free shipping after 2nd order</li></ul>",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "buy_buttons_TEebac": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_qty_field": true,
+            "qty_field_position": "inline",
+            "show_buy_btn": true,
+            "show_dynamic_buttons": false,
+            "atc_btn_show_price": false,
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "liquid_code_bJiFwk": {
+          "type": "liquid_code",
+          "settings": {
+            "liquid": "<script>\nif (window.location.href.indexOf(\"#cart\") > -1) {\n  waitForElement('[href=\"#offcanvas-cart\"]').then(cart_trigger => {\n    setTimeout(() => {\n      cart_trigger.click();\n    }, 500);\n  }).catch(() => {});\n}\n\nwaitForElement('label.buy_type.onetime > span, label.one-time-main.skio-group-container').then(one_time => {\n\n  one_time.insertAdjacentHTML(\"beforeend\", `\n    <style>\n      [data-selected-plan] .skio-discount-badge {\n        position: absolute;\n        top: 0;\n        right: 0;\n        border-radius: 0 10px;\n        font-size: 10px;\n        background: #e15e54;\n        color: #fff;\n        padding: 6px 16px;\n        text-align: center;\n        letter-spacing: 2px;\n      }\n\n      .js-onetime,\n      .js-onetime--savings{\n        display: none;\n      }\n\n      input.once-subscription:checked ~ .subscription_area_inner_once .js-onetime--savings,\n      [data-selected-plan=\"one-time\"] .js-onetime--savings{\n        display: block;\n      }\n\n      input.once-subscription:checked{\n        margin-top: 12px;\n      }\n\n      .skio-group-container--selected,\n      .save-main.skio-group-container{\n        padding-top: 30px !important;\n      }\n\n      input.once-subscription:checked ~ .subscription-info-main,\n      [data-selected-plan=\"one-time\"] input[skio-one-time] .subscription-info-main{\n        padding-top: 27px;\n      }\n\n      input.once-subscription:checked ~ .subscription_area_inner_once .js-onetime,\n      [data-selected-plan=\"one-time\"] .js-onetime{\n        display: grid;\n        grid-template-columns: 1fr 1fr 1fr;\n        column-gap: 1.5rem;\n        width: 100%;\n        margin: 1em 2rem 1.5rem 0;\n      }\n\n      [data-selected-plan=\"one-time\"] .js-onetime{\n        margin: 1em 0 0 0;\n      }\n\n      .js-onetime label {\n        display: inline-block;\n        text-align: center;\n        cursor: pointer;\n        position: relative;\n      }\n\n      .js-onetime label input{\n        display: none;\n      }\n\n      .js-onetime label > span {\n        display: block;\n        padding: 10px;\n        border: 2px solid #ccc;\n        border-radius: 10px;\n        transition: all 0.3s ease;\n      }\n\n      .js-onetime input:checked + span {\n        background: #e15e54;\n        border-color: #e15e54;\n        color: #fff;\n      }\n\n      .js-onetime label span small {\n        display: block;\n        font-size: 12px;\n        margin: 5px 0;\n      }\n\n      .js-onetime label span h2 {\n        font-weight: 900;\n        margin: 0;\n        font-size: 18px;\n      }\n\n      [data-selected-plan] .js-onetime label span h2 {\n        font-weight: 400;\n      }\n\n      .js-button-mask{\n        position: absolute;\n        top: 3rem;\n        right: -1rem;\n        width: calc(100% - 140px);\n        height: 50px;\n        cursor: pointer;\n      }\n\n      [data-selected-plan] .js-button-mask{\n        top: 0;\n        right: 0;\n        width: calc(100% - 105px);\n        height: 100%;\n      }\n\n      @media(max-width: 768px){\n        .js-button-mask{\n          top: -5.75rem;\n        }\n        [data-selected-plan] .js-button-mask{\n          top: 0;\n        }\n      }\n    </style>\n\n    <div class=\"percentage__discount-container js-onetime--savings skio-discount-badge\">\n      <span>Save 0 %</span>\n    </div>\n\n    <div class=\"js-onetime\">\n      <label class=\"js-onetime--size\" for=\"size_one\">\n        <input class=\"once-subscription\" type=\"radio\" name=\"one_time_size\" value=\"1\" id=\"size_one\" checked>\n        <span>\n          <small>Full Price</small>\n          <h2>1</h2>\n        </span>\n      </label>\n\n      <label class=\"js-onetime--size\" for=\"size_three\">\n        <input class=\"once-subscription\" type=\"radio\" name=\"one_time_size\" value=\"3\" id=\"size_three\">\n        <span>\n          <small>Save $2</small>\n          <h2>3+</h2>\n        </span>\n      </label>\n\n      <label class=\"js-onetime--size\" for=\"size_six\">\n        <input class=\"once-subscription\" type=\"radio\" name=\"one_time_size\" value=\"6\" id=\"size_six\">\n        <span>\n          <small>Save $3</small>\n          <h2>6+</h2>\n        </span>\n      </label>\n    </div>\n  `);\n\n  observeSelector('input[name=\"purchase_type\"], input[name*=\"skio-group\"]', purchase_type_input => {\n    if(document.querySelectorAll('input[skio-one-time]').length > 0){\n      document.body.setAttribute(\"data-selected-plan\", \"subscription\");\n    }\n\n    purchase_type_input.addEventListener(\"change\", () => {\n      if(document.querySelectorAll('input[skio-one-time]').length > 0){\n        if(document.querySelector('input[skio-one-time]:checked')){\n          document.body.setAttribute(\"data-selected-plan\", \"one-time\");\n        } else {\n          document.body.setAttribute(\"data-selected-plan\", \"subscription\");\n          document.querySelector('input[name=\"one_time_size\"][value=\"1\"]').checked = true;\n        }\n      }\n    });\n  });\n\n  observeSelector('input[name=\"one_time_size\"], input[skio-one-time]', one_time_input => {\n    one_time_input.addEventListener(\"change\", () => {\n      let one_time_selection = document.querySelector('input[name=\"one_time_size\"]:checked').value;\n      document.querySelector('input[name=\"quantity\"]').value = parseInt(one_time_selection);\n\n      let price_html = `$15.00`;\n      let savings_percentage = 0;\n\n      if(one_time_selection == \"3\"){\n        price_html = `<s style=\"opacity: 0.35;\">$15.00</s> $13.00`;\n        savings_percentage = 13.3;\n      } else if(one_time_selection == \"6\"){\n        price_html = `<s style=\"opacity: 0.35;\">$15.00</s> $12.00`;\n        savings_percentage = 20;\n      }\n\n      if(document.querySelector('.buy-once-price')){\n        document.querySelector('.buy-once-price').innerHTML = price_html;\n      }\n\n      if(document.querySelector('[skio-onetime-price]')){\n        document.querySelector('[skio-onetime-price]').innerHTML = price_html;\n      }\n\n      document.querySelector('.js-onetime--savings span').innerHTML = `Save ${savings_percentage} %`;\n    });\n  });\n\n  observeSelector('product-form form button[name=\"add\"], .product-content form button[name=\"add\"]', atc => {\n    atc.parentNode.style.position = \"relative\";\n    atc.insertAdjacentHTML(\"afterend\", `<div class=\"js-button-mask\">&nbsp;</div>`);\n  });\n\n  observeSelector('.js-button-mask', js_atc => {\n    js_atc.addEventListener(\"click\", () => {\n      let one_time_selection = parseInt(document.querySelector('input[name=\"one_time_size\"]:checked').value);\n      let var_id = parseInt(document.querySelector('input[type=\"hidden\"][name=\"id\"]').value);\n      let qty = parseInt(document.querySelector('input[name=\"quantity\"]').value);\n      let selling_plan_id = parseInt(document.querySelector('input[type=\"hidden\"][name=\"selling_plan\"]')?.value || 0);\n\n      if(document.querySelector('#product-content form input[type=\"hidden\"][name=\"id\"]')){\n        var_id = parseInt(document.querySelector('#product-content form input[type=\"hidden\"][name=\"id\"]').value);\n        qty = parseInt(document.querySelector('#product-content form input[name=\"quantity\"]').value);\n        selling_plan_id = parseInt(document.querySelector('#product-content form select.delivery-input')?.value || 0);\n      }\n\n      const selected_plan = document.body.getAttribute(\"data-selected-plan\");\n      const purchase_type = document.querySelector('input[name=\"purchase_type\"]:checked')?.value;\n      \n      let payload = {\n        items: [{ id: var_id, quantity: qty }]\n      };\n\n      if (selected_plan === \"subscription\" || purchase_type === \"autodeliver\") {\n        payload.items[0].selling_plan = selling_plan_id;\n      }\n\n      fetch('/cart/add.js', {\n        method: 'POST',\n        headers: { 'Content-Type': 'application/json' },\n        body: JSON.stringify(payload),\n      })\n      .then((response) => {\n        if (response.ok) {\n          document.querySelector('[href=\"#offcanvas-cart\"]').click();\n          if (typeof refreshCartContents === \"function\") refreshCartContents();\n        } else {\n          console.error('Error adding to cart:', response);\n          alert('Failed to add product to the cart. Please try again.');\n        }\n      })\n      .catch((error) => {\n        console.error('Fetch error:', error);\n        alert('An error occurred. Please try again.');\n      });\n    });\n  });\n\n}).catch(() => {\n  console.warn(\"Skio one-time elements not found — skipping injection.\");\n});\n</script>",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "accordion_pcKGrt": {
+          "type": "accordion",
+          "settings": {
+            "accordion_style": "accordion-flush",
+            "open_first_item": false,
+            "title_font_size_mobile": 2,
+            "title_font_size_desktop": 2,
+            "description_font_size_mobile": 2,
+            "description_font_size_desktop": 2,
+            "title_1": "Description",
+            "description_1": "<p>Our remineralizing fluoride-free hydroxyapatite toothpaste is so good for your oral health your dentist will ask <em>you</em> what you've been doing.</p><p>We use hydroxyapatite and other natural ingredients to…<br/></p><ul><li>Clean teeth</li><li>Correct cavities</li><li>Remove stains</li><li>Soothe gums</li><li>Freshen breath</li></ul><p>All smiles, no harsh chemicals. Dental care you can trust!<br/><br/><strong>Pro Tip:</strong> After brushing with our Whitening Toothpaste, we recommend spitting the extra toothpaste out and <em>not</em> rinsing. This will help further remineralization! Pair it with our toothbrush for the complete set.</p>",
+            "html_content_1": "",
+            "description_1_is_desc": false,
+            "icon_1": "",
+            "title_2": "Ingredients",
+            "description_2": "<p>Calcium Carbonate, Sorbitol, Purified Water, Sodium Bicarbonate, Xylitol, Silica, Hydroxyapatite, Sodium Cocoyl Glutamate, Mentha Piperita (Peppermint) Flavor, Xanthan Gum, Stevia Rebaudiana Leaf Extract, Aloe Barbadensis Leaf Extract, Melia Azadirachta (Neem) Seed Oil, Camellia Sinensis (Green Tea) Leaf Extract</p>",
+            "html_content_2": "",
+            "icon_2": "",
+            "title_3": "Compostable Bioplastic Packaging",
+            "description_3": "<p>We care about our planet. That’s why our biocompatible natural toothpaste tubes are made of 100% sugarcane bioplastic. To dispose of the tubes, we recommend compost pickup (you can also compost at home but it will take longer to break down). Our caps are also recyclable</p>",
+            "html_content_3": "",
+            "icon_3": "",
+            "title_4": "",
+            "description_4": "",
+            "html_content_4": "",
+            "icon_4": "",
+            "title_5": "",
+            "description_5": "",
+            "html_content_5": "",
+            "icon_5": "",
+            "title_6": "",
+            "description_6": "",
+            "html_content_6": "",
+            "icon_6": "",
+            "mt": 3,
+            "mb": 3
+          }
+        },
+        "delivery_info_WPikJJ": {
+          "type": "delivery_info",
+          "settings": {
+            "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"currentColor\" class=\"bi bi-truck\" viewbox=\"0 0 16 16\"><path d=\"M0 3.5A1.5 1.5 0 0 1 1.5 2h9A1.5 1.5 0 0 1 12 3.5V5h1.02a1.5 1.5 0 0 1 1.17.563l1.481 1.85a1.5 1.5 0 0 1 .329.938V10.5a1.5 1.5 0 0 1-1.5 1.5H14a2 2 0 1 1-4 0H5a2 2 0 1 1-3.998-.085A1.5 1.5 0 0 1 0 10.5v-7zm1.294 7.456A1.999 1.999 0 0 1 4.732 11h5.536a2.01 2.01 0 0 1 .732-.732V3.5a.5.5 0 0 0-.5-.5h-9a.5.5 0 0 0-.5.5v7a.5.5 0 0 0 .294.456zM12 10a2 2 0 0 1 1.732 1h.768a.5.5 0 0 0 .5-.5V8.35a.5.5 0 0 0-.11-.312l-1.48-1.85A.5.5 0 0 0 13.02 6H12v4zm-9 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm9 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z\"></path></svg>",
+            "title": "Delivery Info",
+            "title_font_size_mobile": 4,
+            "title_font_size_desktop": 4,
+            "description": "<p><strong>Domestic</strong>: 2-3 days; <strong>International</strong>: 7-10 days</p>",
+            "delivery_start_days": 3,
+            "delivery_end_days": 10,
+            "delivery_message": "Order within the next 23 hours 11 minutes to receive it. Estimated delivery is between",
+            "mt": 3,
+            "mb": 3
+          }
+        }
+      },
+      "block_order": [
+        "text_yJLMJN",
+        "text_pX8pwg",
+        "liquid_code_hhphew",
+        "subscription_widget_h3fz8Q",
+        "purchase_options_4i7kNd",
+        "buy_buttons_TEebac",
+        "liquid_code_bJiFwk",
+        "accordion_pcKGrt",
+        "delivery_info_WPikJJ"
+      ],
+      "custom_css": [
+        ".btn-buy {background-color: #df6459; color: white; border: none;}",
+        ".btn-atc {display: none;}",
+        ".product-buy-buttons-inner {display: flex; flex-wrap: wrap; gap: 10px; align-items: center;}",
+        ".quantity-wrapper {flex: 0 0 auto; display: flex; align-items: center;}",
+        ".btn-buy {flex: 0 0 auto; white-space: nowrap;}",
+        ".js-onetime--size[for=\"size_one\"] {display: none !important;}",
+        "[data-selected-plan=\"one-time\"] .js-onetime {grid-template-columns: 1fr 1fr !important;}",
+        ".product-buy-buttons {display: flex;}"
+      ],
+      "name": "Single Product",
+      "settings": {
+        "product": "toothpaste",
+        "collection": "",
+        "bg_color": "bg-body text-body",
+        "container": "container",
+        "max_width": "",
+        "text_align": "text-start",
+        "hide_thumbnails": false,
+        "gallery_img_orientation": "square",
+        "gallery_img_thumbnail": "",
+        "gallery_mobile_full_width": false,
+        "gallery_show_thumbnails_mobile": true,
+        "btn_text": "",
+        "btn_color": "btn-outline-primary",
+        "btn_size": "btn-md",
+        "pt": 8,
+        "pb": 0,
+        "mt": 0,
+        "mb": 0,
+        "remove-top-mobile-padding": false,
+        "skio-selected-purchase-background": "#f4eee7",
+        "skio-selected-radio-btn-color": "rgba(0,0,0,0)",
+        "skio-save-benefit-text-one": "Free gift on 3rd + 6th orders",
+        "skio-save-benefit-text-two": "Locked in lowest price",
+        "skio-save-benefit-text-three": "No commitment, cancel anytime"
+      }
+    }
+  },
+  "order": [
+    "richtext_aVGzCq",
+    "image_with_text_RpyY3y",
+    "image_with_text_nGHaDN",
+    "image_with_text_pGVVrh",
+    "image_with_text_nHeciE",
+    "image_with_text_Ec7Wir",
+    "html_pmXbhE",
+    "richtext_with_buttons_8JzmPj",
+    "single_product_jpDygz"
+  ]
+}

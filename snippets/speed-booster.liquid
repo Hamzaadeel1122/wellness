@@ -1,0 +1,218 @@
+{% comment %}DO NOT MODIFY. Any changes made here may be overwritten by Hyperspeed.{% endcomment %}
+<!-- Hyperspeed:338334 -->
+<!-- hs-shared_id:92f27394 -->
+
+<script>
+  window.HS_JS_OVERRIDES =  [    
+    { load_method: 'ON_ACTION', match: 'd1npnstlfekkfz.cloudfront.net' },
+    { load_method: 'ON_ACTION', match: 'd3hw6dc1ow8pp2.cloudfront.net' },
+    { load_method: 'ON_ACTION', match: 'sdk.postscript.io' },
+    { load_method: 'ON_ACTION', match: 'sdk-api-proxy.postscript.io' },
+    { load_method: 'ON_ACTION', match: 'bicp-analytics.postscript.io' },
+    { load_method: 'ON_ACTION', match: 'cruise-control-app-proxy.heyrodeo.ai' },
+    { load_method: 'ON_ACTION', match: 'script.hotjar.com' },
+    { load_method: 'ON_ACTION', match: 'google-analytics.com' },
+    { load_method: 'ON_ACTION', match: 'www.googletagmanager.com' },
+    { load_method: 'ON_ACTION', match: 'sdk.fastbundle.co' },
+    { load_method: 'ON_ACTION', match: 'static.klaviyo.com' },
+    { load_method: 'ON_ACTION', match: 'static-tracking.klaviyo.com' },
+    { load_method: 'ON_ACTION', match: 'fast.a.klaviyo.com' },
+    { load_method: 'ON_ACTION', match: 'static.ecodrive.community' },
+    { load_method: 'ON_ACTION', match: 'postscript-mms-files.s3.amazonaws.com' },
+    { load_method: 'ON_ACTION', match: 'googleads.g.doubleclick.net' },
+    { load_method: 'ON_ACTION', match: 'td.doubleclick.net' },
+    { load_method: 'ON_ACTION', match: 'sc-static.net' },
+    { load_method: 'ON_ACTION', match: 'intg.snapchat.com' },
+    { load_method: 'ON_ACTION', match: 'tr.snapchat.com' },
+    { load_method: 'ON_ACTION', match: 'amaicdn.com' },
+    { load_method: 'ON_ACTION', match: 'analytics.google.com' },
+    { load_method: 'ON_ACTION', match: 'api.config-security.com' },
+    { load_method: 'ON_ACTION', match: 'config.gorgias.chat' },
+    { load_method: 'ON_ACTION', match: 'www.merchant-center-analytics.goog' },
+    { load_method: 'ON_ACTION', match: 'app.birdseyepost.com' },
+    { load_method: 'ON_ACTION', match: 'b.applovin.com' },
+    { load_method: 'ON_ACTION', match: 'beacon.kendall.ai' },
+    { load_method: 'ON_ACTION', match: 'storage.googleapis.com' },
+    { load_method: 'ON_ACTION', match: 'bat.bing.com' },
+    { load_method: 'ON_ACTION', match: 's.pinimg.com' },
+    { load_method: 'ON_ACTION', match: 's.afterpay.com' },
+    { load_method: 'ON_ACTION', match: 'analytics.tiktok.com' },
+    { load_method: 'ON_ACTION', match: 'static.ads-twitter.com' },
+    { load_method: 'ON_ACTION', match: 'connect.facebook.net' },
+    { load_method: 'ON_ACTION', match: 'www.wl19strk.com' },
+    { load_method: 'ON_ACTION', match: 'www.facebook.com' },
+    { load_method: 'ON_ACTION', match: 'api.fastbundle.co' },
+    { load_method: 'ON_ACTION', match: 'sdk.fastbundle.co' },
+    { load_method: 'ON_ACTION', match: 'd1u9wuqimc88kc.cloudfront.net' },
+    { load_method: 'ON_ACTION', match: 'xp2023-pix.s3.amazonaws.com' },
+    { load_method: 'ON_ACTION', match: 'js.afterpay.com' },
+    { load_method: 'ON_ACTION', match: 'p.typekit.net' },
+    { load_method: 'ON_ACTION', match: 'ct.pinterest.com' },
+    { load_method: 'ON_ACTION', match: 'pixel.tapad.com' },
+    { load_method: 'ON_ACTION', match: 'o142330.ingest.sentry.io' },
+]
+</script>
+<script>
+  !(function (e, t) {
+    if ('object' == typeof exports && 'object' == typeof module) module.exports = t();
+    else if ('function' == typeof define && define.amd) define([], t);
+    else {
+      var n = t();
+      for (var o in n) ('object' == typeof exports ? exports : e)[o] = n[o];
+    }
+  })(self, () =>
+    (() => {
+      'use strict';
+      var e = {};
+      ((e) => {
+        'undefined' != typeof Symbol &&
+          Symbol.toStringTag &&
+          Object.defineProperty(e, Symbol.toStringTag, { value: 'Module' }),
+          Object.defineProperty(e, '__esModule', { value: !0 });
+      })(e);
+      const t = 'hyperscript/defer-load',
+        n = 'ON_ACTION',
+        o = [
+          'window.Station.Apps.Tabs',
+          ".replace('no-js', 'js')",
+          'onLoadStylesheet()',
+          'window.onpageshow',
+          'spratlyThemeSettings',
+          'lazysizes',
+          'window.MinimogSettings',
+          'onloadt4relcss',
+          'asyncLoad',
+          '_bstrLocale',
+          'theme',
+        ],
+        r = window.HS_JS_OVERRIDES || [];
+      function s(e, t) {
+        const n = !e || 'string' != typeof e,
+          s = t && t.hasAttribute('hs-ignore'),
+          c = t && t.innerHTML,
+          i = (t && 'application/ld+json' === t.getAttribute('type')) || (c && o.some((e) => t.innerHTML.includes(e)));
+        if ((!t && n) || s || i) return null;
+        {
+          const n = r.find((n) => (e && e.includes(n.match)) || (c && t.innerHTML.includes(n.match)));
+          return n
+            ? (function (e, t) {
+                let n = t;
+                if (e.cdn) {
+                  n = `https://cdn.hyperspeed.me/script/${t.replace(/^(http:\/\/|https:\/\/|\/\/)/, '')}`;
+                }
+                return { load_method: e.load_method || 'default', src: n };
+              })(n, e)
+            : null;
+        }
+      }
+      window.HS_LOAD_ON_ACTION_SCRIPTS = window.HS_LOAD_ON_ACTION_SCRIPTS || [];
+      const c = document.createElement,
+        i = {
+          src: Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'src'),
+          type: Object.getOwnPropertyDescriptor(HTMLScriptElement.prototype, 'type'),
+        };
+      function l(e, n) {
+        window.HS_LOAD_ON_ACTION_SCRIPTS.push([e, n]), (e.type = t);
+        const o = function (n) {
+          e.getAttribute('type') === t && n.preventDefault(), e.removeEventListener('beforescriptexecute', o);
+        };
+        e.addEventListener('beforescriptexecute', o);
+      }
+      return (
+        (document.createElement = function (...e) {
+          if ('script' !== e[0].toLowerCase() || window.hsUnblocked) return c.bind(document)(...e);
+          const o = c.bind(document)(...e);
+          try {
+            Object.defineProperties(o, {
+              src: {
+                ...i.src,
+                set(e) {
+                  const o = s(e, null),
+                    r = o && o.load_method === n,
+                    c = o ? o.src : e;
+                  r && i.type.set.call(this, t), i.src.set.call(this, c);
+                },
+              },
+              type: {
+                ...i.type,
+                set(e) {
+                  const r = s(o.src, null);
+                  r && r.load_method === n ? i.type.set.call(this, t) : i.type.set.call(this, e);
+                },
+              },
+            }),
+              (o.setAttribute = function (e, t) {
+                'type' === e || 'src' === e ? (o[e] = t) : HTMLScriptElement.prototype.setAttribute.call(o, e, t);
+              });
+          } catch (e) {
+            console.warn(
+              'HyperScripts: unable to prevent script execution for script src ',
+              o.src,
+              '.\n',
+              'A likely cause would be because you are using a third-party browser extension that monkey patches the "document.createElement" function.'
+            );
+          }
+          return o;
+        }),
+        (window.hsScriptObserver = new MutationObserver((e) => {
+          for (let o = 0; o < e.length; o++) {
+            const { addedNodes: r } = e[o];
+            for (let e = 0; e < r.length; e++) {
+              const o = r[e];
+              if (1 === o.nodeType && 'SCRIPT' === o.tagName)
+                if (o.type === t) l(o, null);
+                else {
+                  const e = s(o.src, o);
+                  e && e.load_method === n && l(o, o.type === t ? null : o.type);
+                }
+            }
+          }
+        })),
+        window.hsScriptObserver.observe(document.documentElement, { childList: !0, subtree: !0 }),
+        e
+      );
+    })()
+  );
+</script>
+
+<!-- Third party app optimization -->
+<!-- Is an app not updating? Just click Rebuild Cache in Hyperspeed. -->
+<!-- Or, stop deferring the app by clicking View Details on App Optimization in your Theme Optimization settings. -->
+
+<script hs-ignore>
+  {% render 'hs-3p-optimize.js' %}
+</script>
+
+<!-- instant.load -->
+<script defer src="{{ 'hs-instantload.min.js' | asset_url }}"></script>
+
+<!-- defer JS until action -->
+<script async src="{{ 'hs-script-loader.min.js' | asset_url }}"></script>
+{% if request.page_type == 'product' %}
+  <style>
+    body > * {
+      visibility: hidden;
+    }
+    header:first-of-type,
+    nav:first-of-type,
+    #shopify-section-header,
+    #shopify-section-announcement,
+    #shopify-section-AnnouncementBar,
+    #shopify-section-announcement-bar,
+    #shopify-section-header-template {
+      visibility: visible;
+    }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', function () {
+      document.head.insertAdjacentHTML('beforeend', `<style>body > *{visibility:visible;}</style>`);
+    });
+  </script>
+  <noscript>
+    <style>
+      body > * {
+        visibility: visible;
+      }
+    </style>
+  </noscript>
+{% endif %}
